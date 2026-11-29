@@ -52,8 +52,7 @@ vless://c18b978e-1c4e-415c-8bea-07942b563a64@2.56.204.183:443?encryption=none&se
 trojan://telegram-id-privatevpns@52.58.33.103:22222?type=tcp&sni=trojan.burgerip.co.uk&allowInsecure=1#%E5%BE%B7%E5%9B%BD_Frankfurt%20am%20Main
 trojan://telegram-id-privatevpns@3.122.218.31:22222?type=tcp&sni=trojan.burgerip.co.uk&allowInsecure=1#%E5%BE%B7%E5%9B%BD_Frankfurt%20am%20Main
 vless://cbfdab46-e183-4cc3-bab9-df954c8c601e@104.21.67.80:8443?security=tls&sni=cdn.memoracle.ir&fp=chrome&type=ws&host=cdn.memoracle.ir&path=%2Fvless-ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.80.17:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20Frankfurt%20am%20Main%20%7C%20%E2%8F%B12989ms%20%7C%20%E2%9A%A1794KB%2Fs%20%7C%20%40NamazVPN
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.56.24:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20Frankfurt%20am%20Main%20%7C%20%E2%8F%B1341ms%20%7C%20%E2%9A%A1896KB%2Fs%20%7C%20%40NamazVPN
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.193.102.118:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20Frankfurt%20am%20Main%20%7C%20%E2%8F%B1461ms%20%7C%20%E2%9A%A1761KB%2Fs%20%7C%20%40NamazVPN
 vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@2.56.206.160:443?path=/Qv2raychannel&alpn=http/1.1,h2,h3&encryption=none&security=tls&insecure=0&allowInsecure=0&type=ws&fp=chrome&host=ar.iotreeow.ir&sni=ar.iotreeow.ir#AM  | @Raydikalx | 00A78D
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@2.56.204.183:443?security=tls&sni=shuma.ccwu.cc&type=ws&fp=chrome&allowInsecure=1&path=/&host=shuma.ccwu.cc#AM  | @Raydikalx | 6C6B4F
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@2.56.204.183:443?security=tls&sni=shuma.ccwu.cc&type=ws&fp=chrome&allowInsecure=1&path=%2F&host=shuma.ccwu.cc#AM  | @Raydikalx | 6C6B4F
