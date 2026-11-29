@@ -411,8 +411,6 @@ vless://ad295072-0049-4981-a9aa-6314c43e87e5@31.59.117.196:9443?encryption=none&
 vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:443?encryption=none&fp=&mode=auto&path=/&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&security=reality&sid=bc7b676b8ed7b300&sni=n3.fernstatic.com&type=xhttp#ID  | @Raydikalx | E69015
 vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:9443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&security=reality&sid=bc7b676b8ed7b300&sni=n3.fernstatic.com&type=tcp#ID  | @Raydikalx | E10ED1
 vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?path=/vless&security=tls&encryption=none&insecure=0&host=id1vpn.jagoanip.my.id&type=ws&allowInsecure=0&sni=id1vpn.jagoanip.my.id#ID  | @Raydikalx | AB8378
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?security=tls&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id&sni=id1vpn.jagoanip.my.id&fp=chrome#ID  | @Raydikalx | 6572F7
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?security=tls&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id&sni=id1vpn.jagoanip.my.id&fp=chrome&encryption=none#ID  | @Raydikalx | AB8378
 trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-6970
 vless://0d6b5af6-17df-4bb1-af76-e524f00602a5@172.232.248.242:2321/?type=tcp&encryption=none#[2433][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321/?type=tcp&encryption=none&flow=#[4419][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
