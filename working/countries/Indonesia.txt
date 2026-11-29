@@ -411,7 +411,8 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3d3pWbjJabkhmcVlhNmw4RVdoM2VZ@92.112.126.90:
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3d3pWbjJabkhmcVlhNmw4RVdoM2VZ@switcher-nick-croquet.freesocks.work:443#ID  | @Raydikalx | 6029CD
 vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?path=/vless&security=tls&encryption=none&insecure=0&host=id1vpn.jagoanip.my.id&type=ws&allowInsecure=0&sni=id1vpn.jagoanip.my.id#ID  | @Raydikalx | AB8378
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=chrome&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/#ID  | @Raydikalx | C6AB80
-trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7055
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?security=tls&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id&sni=id1vpn.jagoanip.my.id&fp=chrome#ID  | @Raydikalx | 6572F7
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?security=tls&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id&sni=id1vpn.jagoanip.my.id&fp=chrome&encryption=none#ID  | @Raydikalx | AB8378
 vless://0d6b5af6-17df-4bb1-af76-e524f00602a5@172.232.248.242:2321/?type=tcp&encryption=none#[2433][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321/?type=tcp&encryption=none&flow=#[4419][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321?security=none&encryption=none&headerType=none&type=tcp#[4421][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]

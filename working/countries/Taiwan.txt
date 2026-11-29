@@ -337,6 +337,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlRX5Y+w5rm+KHlvdXR1YmXpmL/kvJ/np5HmioAp
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInBlYXNvZnQtOSwxMywxNXzwn4e58J+HvF9UV1/lj7Dmub4iLA0KICAiYWRkIjogInR3OTktaGluZXQubXlub2RlczAwMS5vbmUiLA0KICAicG9ydCI6ICI0NDUiLA0KICAiaWQiOiAiNWYwNGRlODQtNmI3ZS0zNTY0LTgyYzItZDJhOTk4MDAyNjI5IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 trojan://d66013c645b93c5c@211.72.35.158:3389?allowInsecure=1#TW_AzadNet
 trojan://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.242.43:443?allowInsecure=1#TW_AzadNet%281%29
+vmess://eyJhZGQiOiAiMTY1LjE1NC4yNDYuNzEiLCAiYWlkIjogMCwgImhvc3QiOiAiMTY1LjE1NC4yNDYuNzEiLCAiaWQiOiAiMTM1ODFhZTgtNjVjOS00ZmJlLTljNzgtNzdmYWM5Y2E1MDNhIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIj9lZD0yMDQ4IiwgInBvcnQiOiA4MCwgInBzIjogIlsxNzIyNTddIC0g8J+HufCfh7wgVGFpd2FuIHwgQGZyZWVuZXR0aXIiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.152.189:50099#TW  | @Raydikalx | 882AEA
 vless://01ada9fb-fa2f-45da-a0d0-bce80cdf433b@207.56.137.51:443?security=reality&encryption=none&pbk=WNifT0qNHWrUsvC6cuvej0rzZe6qPijopbmJyRADOF0&host=JOIN_BEDE_TELEGRAM@leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=f713561d#TW  | @Raydikalx | E30390
 vless://c1c04450-bf71-4049-ad0c-9cf6d94d9f1f@59.125.69.22:443?security=tls&fp=chrome&sni=tse1.mm.bing.net&type=ws&headerType=none&host=tse1.mm.bing.net&path=/81574b6b-c9d7-44a0-b83d-dad56e8cb530#TW  | @Raydikalx | A00F2F
@@ -375,18 +376,6 @@ vless://b59bcb5b-5150-4c6b-9227-681886197014@85.237.207.221:443?security=reality
 trojan://531d9e93-53be-4f05-a9c1-33490d4da2f3@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BCTW_44%7C356KB%2Fs%7CF003-260618%20%5Bbf4dd40f1c9a%5D
 vless://531d9e93-53be-4f05-a9c1-33490d4da2f3@23.227.38.18:443?security=tls&type=ws&path=%2Fimages&host=tw1.bbusxxxh.top&packetEncoding=xudp&sni=tw1.bbusxxxh.top&fp=chrome&encryption=none#%F0%9F%87%B9%F0%9F%87%BCTW_49%7C162KB%2Fs%7CF003-260618%20%5Bd35f1a01ed1a%5D
 vless://bf14dc50-e9f2-49fd-8642-620446edeafb@83.147.14.62:8443?security=tls&type=ws&path=%2F&host=v3-duz.pages.dev&packetEncoding=xudp&sni=v3-duz.pages.dev&fp=firefox&encryption=none#%F0%9F%87%B9%F0%9F%87%BCTW_41%7C593KB%2Fs%7CM003-260806%20%5Bf4c9af1316a7%5D
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3324
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.chernovtsy.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.128.151-3382
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.cn.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3363
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.co.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-2974
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.com.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3431
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.dp.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.128.151-3168
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.if.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3088
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.ivano-frankivsk.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3212
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kiev.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3043
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kyiv.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3166
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3385
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.org.ua:8443?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3110
 vless://69693208-38c1-4e15-8f93-36ac80d69840@61.221.84.106:10000?security=none&allowInsecure=1&flow=&type=tcp&fp=&pbk=&sid=&sni=&serviceName=&path=&host=#[17378][TW][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://431fe973-a43a-4fac-bf83-2a772e0d0625@60.249.101.14:10000?security=none&encryption=none&host=%2F%3FJOIN_TELEGRAM%40MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI&headerType=none&type=tcp#[10966][TW][0][VLESS][None][v2ray1_ng][2026-08-07][2026-08-16 00:34]
 vless://f4e91fac-25eb-4d26-a14c-c82c3778a0e4@103.137.22.71:8443?&security=tls&fp=chrome&sni=s5gydl.936.us.ci&type=ws&headerType=none&host=s5gydl.936.us.ci&path=%2Fproxyip%3Dtw.william.us.ci%3Fuuid%3Df4e91fac-25eb-4d26-a14c-c82c3778a0e4#[42919][TW][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
