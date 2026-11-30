@@ -302,13 +302,8 @@ vless://70e20b2e-3b1f-4c25-9a3d-9240570391bb@89.36.161.222:2083?encryption=none&
 vless://70e20b2e-3b1f-4c25-9a3d-9240570391bb@89.36.161.222:2096?encryption=none&host=laoye.in-gect.fun&path=%2F&security=none&type=ws#LV  | @Raydikalx | A5609F
 vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?mode=packet-up&path=/SmlDER32Ja&security=tls&alpn=h2,http/1.1&encryption=none&extra={"mode":"packet-up","xPaddingBytes":"100-1000"}&insecure=0&host=slv04.subsconnect.com&fp=chrome&type=xhttp&allowInsecure=0&sni=slv04.subsconnect.com#LV  | @Raydikalx | 8A440C
 vless://eb64e036-d64e-42d7-94ac-9800d8f16b08@46.8.228.52:28329?mode=auto&path=/&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000","xPaddingObfsMode":true}&pbk=EmrdveO2Gy-rvuyzUEDtbRO7Kp0Zc5tIwoCHsMIr5Xs&fp=chrome&spx=/64450295bb9870c&type=xhttp&sni=g.co&sid=c179ed#LV  | @Raydikalx | 943219
-ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ@185.135.86.175:9086#LV  | @Raydikalx | 9531CE
-ss://YWVzLTI1Ni1jZmI6SEFWQWRFM25YaHFBNW5IcA@185.135.86.175:9017#LV  | @Raydikalx | 4FD8C6
-ss://YWVzLTI1Ni1jZmI6aGJ0dmdVejV1Tll5QjNSZg@185.135.86.175:9036#LV  | @Raydikalx | 427164
-ss://YWVzLTI1Ni1jZmI6a1NQbXZ3ZEZ6R01NVzVwWQ@185.135.86.175:9007#LV  | @Raydikalx | 9AA3D3
-ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg@185.135.86.175:9068#LV  | @Raydikalx | 1632E0
-ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ@185.135.86.175:9033#LV  | @Raydikalx | 9ADBAA
 vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#LV  | @Raydikalx | 289D87
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?flow=xtls-rprx-vision&fp=firefox&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#LV  | @Raydikalx | 87C646
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?security=reality&encryption=none&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=latvia-1.shared-download.vip&sid=6ba85179e30d4fc2#LV  | @Raydikalx | C147C0
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?flow=xtls-rprx-vision&fp=chrome&host=latvia-1.shared-download.vip&path=%2F&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#LV  | @Raydikalx | 64124B
 vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?security=reality&encryption=none&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&headerType=none&fp=chrome&type=tcp&sni=m.vk.com&sid=67ece882d65d0f1a#LV  | @Raydikalx | D611CB
@@ -345,7 +340,6 @@ ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#%F0%9F%87%B1%F0%
 ss://YWVzLTEyOC1nY206MjYzYmM5ZTNjNDFlYTcwZTFkNGQyZTg5YzhmYTgzN2E@109.248.148.138:11468#%F0%9F%87%B1%F0%9F%87%BBLV_9%7C249KB%2Fs%7CM003-260806%20%5B6d6eb0db5fab%5D
 ss://YWVzLTI1Ni1jZmI6WWc0TWJkWEZROUhGRlZZNg@185.135.86.175:9034#%F0%9F%87%B1%F0%9F%87%BBLV_3%7C279KB%2Fs%7CX001-260618%20%5Be4105bb2d4e0%5D
 ss://YWVzLTI1Ni1jZmI6NDV4Z01nbTM4NnBqV2pUeA@185.135.86.175:9082#%F0%9F%87%B1%F0%9F%87%BBLV_2%7C257KB%2Fs%7CX001-260618%20%5Be5e1c2e42c72%5D
-vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?security=tls&type=grpc&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C2.3MB%2Fs%7CGPT%E2%81%BA%7CYT-RU%7CNF%7C14%25
 ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M=@109.248.148.141:11471#%F0%9F%87%B1%F0%9F%87%BBLV-109.248.148.141-0454
 vless://20fda433-1864-433b-b3dd-8f119fe4cafd@77.73.71.103:443/?type=ws&encryption=none&host=happy.mianfeicf.lol&path=%2F&security=tls&sni=happy.mianfeicf.lol#[5220][LV][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://eab915bc-d2df-73d1-47d0-6eb240497055@31.57.27.177:2090?alpn=http/1.1&encryption=none&headerType=none&fp=chrome&type=tcp#[40385][LV][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
