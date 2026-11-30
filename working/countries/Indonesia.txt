@@ -31,9 +31,9 @@ trojan://nodes-b211f28a@node-id-1.v2sv.top:2083?type=tcp&headerType=none&securit
 trojan://idc117okt@103.226.139.201:443?security=tls#[1963][ID][0][TROJAN][None][ext_raw.githubusercontent.com][2026-11-28][2026-11-28 05:17]
 trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?security=tls#[619][ID][0][TROJAN][None][ext_raw.githubusercontent.com][2026-11-28][2026-11-28 05:17]
 trojan://idc117okt@103.176.78.153:443?security=tls#[1962][ID][0][TROJAN][None][ext_raw.githubusercontent.com][2026-11-28][2026-11-28 05:17]
-trojan://idc117okt@103.176.78.153:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.176.78.153-5182
-trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-41.216.177.41-5340
-trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7389
+trojan://idc117okt@103.176.78.153:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.176.78.153-5189
+trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-41.216.177.41-5347
+trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7437
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Channel%20id%3A%20%40ConfigV2RayNG%20%F0%9F%87%A9%F0%9F%87%AA
 vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=ws.dhafhdtjdti.site#Channel%20id%3A%20%40ConfigV2RayNG
 vless://c6771b7c-2ea6-4ced-afb5-f135cf2fd585@104.18.12.225:2087?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=fec91ad0c3dfc86bfc78ba69892385f9&allowInsecure=0&sni=a1040.o7c4pzv.com#Channel%20id%3A%20%40ConfigV2RayNG%20%F0%9F%87%BA%F0%9F%87%B8
@@ -412,6 +412,7 @@ vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:443?encryption=no
 vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:9443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&security=reality&sid=bc7b676b8ed7b300&sni=n3.fernstatic.com&type=tcp#ID  | @Raydikalx | E10ED1
 vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?path=/vless&security=tls&encryption=none&insecure=0&host=id1vpn.jagoanip.my.id&type=ws&allowInsecure=0&sni=id1vpn.jagoanip.my.id#ID  | @Raydikalx | AB8378
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=chrome&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/&encryption=none#ID  | @Raydikalx | C6AB80
+trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7389
 vless://0d6b5af6-17df-4bb1-af76-e524f00602a5@172.232.248.242:2321/?type=tcp&encryption=none#[2433][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321/?type=tcp&encryption=none&flow=#[4419][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321?security=none&encryption=none&headerType=none&type=tcp#[4421][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]

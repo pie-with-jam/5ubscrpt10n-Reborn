@@ -9,8 +9,8 @@ vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@151.123.187.198:443?encryption=none
 vless://20486037-c2ae-4c07-a459-f58ca83cf08a@mcicloudnnnn.belzema.ir:10005?security=reality&encryption=none&pbk=7aICTN0hv6bhd8bYOjNZniDYSXgD20LunZ3BW6_Zyk4&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com#[1534][AL][0][VLESS][None][ext_raw.githubusercontent.com][2026-11-28][2026-11-28 05:17]
 vless://6beee13a-f356-4a51-8e65-75f776508e8f@78.159.131.5:443?security=reality&encryption=none&pbk=su3dq3BDLDkX-jIjq3GyVUXwqzD7CNVYzKtOcO4HQ24&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=al.cdn.stun.su&sid=8051d89749e0d400#[5813][AL][0][VLESS][None][FalconPolV2rayNG][2026-02-15][2026-11-28 05:17]
 trojan://MeaDiUmPlkWbZJ2BON8tz@78.159.131.12:28259?security=tls&sni=#[1143][AL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-11-28][2026-11-28 05:17]
-trojan://MeaDiUmPlkWbZJ2BON8tz@78.159.131.12:28259?security=tls&sni=#%F0%9F%87%A6%F0%9F%87%B1AL-78.159.131.12-0885
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@31.171.153.181:989#%F0%9F%87%A6%F0%9F%87%B1AL-31.171.153.181-7865
+trojan://MeaDiUmPlkWbZJ2BON8tz@78.159.131.12:28259?security=tls&sni=#%F0%9F%87%A6%F0%9F%87%B1AL-78.159.131.12-0896
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@31.171.153.181:989#%F0%9F%87%A6%F0%9F%87%B1AL-31.171.153.181-7913
 vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@45.93.201.119:12445?&security=reality&flow=xtls-rprx-vision&pbk=G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k&sid=70a75d07aa1d1c04&fp=chrome&sni=tia.kunisosi.bid&type=tcp&headerType=none&host=tia.kunisosi.bid&path=%2F#%F0%9F%87%A6%F0%9F%87%B1%20AL_25
 vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@45.93.201.119:12445?sni=tia.kunisosi.bid&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B1%20AL_25%20%231
 ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29tQDEwOS4xMDQuMTUyLjI3OjEyMzQ1#%F0%9F%87%A6%F0%9F%87%B1_AL_%E9%98%BF%E5%B0%94%E5%B7%B4%E5%B0%BC%E4%BA%9A_11
@@ -32,8 +32,6 @@ vless://4bdeee92-97e8-414d-bef6-ec1d5e2ab73b@alda1.thewalkingded.life:443?securi
 vless://4efaf684-3e7b-47a6-9193-d8d8f3481210@45.82.13.82:443?security=reality&encryption=none&pbk=6rFjs5UBwNclLg6BscH1x_aXLxsZEaLehgjS49s8fGc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=api.github.com#%F0%9F%87%A6%F0%9F%87%B1%20Albania%2013
 vless://dabb9a19-03ab-4cdf-8963-d3c45eb0f80d@alban.freeinternat.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk&security=reality&sid=ff776ff77be48b88&sni=alban.freeinternat.com&type=tcp%23%F0%9F%AA%8689@oneclickvpnkeys#%F0%9F%87%A6%F0%9F%87%B1%20Albania%2014
 vless://f62a37f3-f7df-4673-a7c8-06a9fc72c6ea@yt.alba.xanka.best:1337?security=reality&alpn=http/1.1&encryption=none&pbk=0OajRGdqF2S2JJgKYcsq6nIF3K_ypFYCTUzCjR8Wh1o&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yt.alba.xanka.best&sid=c692a719#%F0%9F%87%A6%F0%9F%87%B1%20Albania%2012
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ==@130.49.189.158:43558#%F0%9F%87%A6%F0%9F%87%B1AL_1%7C212KB%2Fs%7CM003-260806
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ==@130.49.189.158:43558#%F0%9F%87%A6%F0%9F%87%B1AL_2%7C279KB%2Fs%7CM003-260806
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@31.171.153.181:989#%F0%9F%87%A6%F0%9F%87%B1AL-31.171.153.181-0736
 vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@45.93.201.119:12445?&security=reality&flow=xtls-rprx-vision&pbk=G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k&sid=70a75d07aa1d1c04&fp=chrome&sni=tia.kunisosi.bid&type=tcp&headerType=none&host=tia.kunisosi.bid&path=%2F#%F0%9F%87%A6%F0%9F%87%B1%20AL_18
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ@130.49.189.158:43558#AL  | @Raydikalx | 857FC7
