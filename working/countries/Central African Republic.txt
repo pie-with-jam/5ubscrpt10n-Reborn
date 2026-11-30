@@ -31,10 +31,10 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHUyNjljXHVmZTBmVGVsZWdyYW06QElQX0NGIiwiYWRkIjoiMTU3
 ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw@5.188.181.201:9025#%E2%9D%93Other_57%7C380KB%2Fs%7CM001-260618%20%5B70cf15c25da2%5D
 trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:45553?sni=ch.01.naiun.bilibili.com&allowInsecure=1#%F0%9F%87%B8%F0%9F%87%AC%20%E6%96%B0%E5%8A%A0%E5%9D%A1-1D13B0CF
 trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@104.253.175.99:443?sni=tjsp.hhxaf.cc.cd&allowInsecure=1&type=ws&host=tjsp.hhxaf.cc.cd&path=%2F#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-CF95CF01
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.15.39:8443?sni=tjsp.hhxaf.cc.cd&type=ws&host=tjsp.hhxaf.cc.cd&path=%2F#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-60CF7172
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.15.39:8443?sni=tjsp.hhxaf.cc.cd&fp=chrome&type=ws&host=tjsp.hhxaf.cc.cd&path=%2F#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-60CF7172
 trojan://humanity@104.16.174.101:443?sni=www.ignitelimit.com&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-C767CF10
 trojan://humanity@104.18.152.210:443?sni=www.ignitelimit.com&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6%20%E5%8A%A0%E6%8B%BF%E5%A4%A7-25CF3EBB
-trojan://humanity@104.19.229.21:443?sni=www.calmloud.com&allowInsecure=1&type=ws&host=www.calmloud.com&path=%2Fassignment#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-CF00D332
+trojan://humanity@104.19.229.21:443?sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome&allowInsecure=1&type=ws&host=www.calmloud.com&path=%2Fassignment#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-CF00D332
 vless://3e7cede4-721a-4807-b0a2-5fe6586af907@45.194.10.226:8443?type=tcp&security=reality&flow=xtls-rprx-vision&encryption=none&packetEncoding=xudp&sni=storage.yandex.net&fp=chrome&pbk=L3X1eh1Jq_6PKJ6LlwjgiWq0XNaDOqCVKgIElJ5nkVA&sid=2cfb5a0ae8ab0cb0#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-36E2CF5F
 vless://3e7cede4-721a-4807-b0a2-5fe6586af907@45.194.10.78:8443?type=tcp&security=reality&flow=xtls-rprx-vision&encryption=none&packetEncoding=xudp&sni=storage.yandex.net&fp=firefox&pbk=L3X1eh1Jq_6PKJ6LlwjgiWq0XNaDOqCVKgIElJ5nkVA&sid=2cfb5a0ae8ab0cb0#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-46CEA3CF
 vless://538d4749-33ba-435f-8fbb-57d7f22f996b@176.34.140.103:31660?type=tcp&security=none&encryption=none&packetEncoding=xudp#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-CF00CE1B
@@ -8948,6 +8948,7 @@ vmess://eyJhZGQiOiJjZi1sdC5zaGFyZWNlbnRyZS5vbmxpbmUiLCJhaWQiOjAsImhvc3QiOiJ1cy1l
 vless://bbc62372-5e9e-4144-de1d-0bda3b9bd2be@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#Global  | @Raydikalx | 7733CF
 vmess://eyJhZGQiOiJuc21hcnRkbnMuYXJpcHJpdmF0ZXNlcnZpY2UuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Im15a2V0LmlyIiwiaWQiOiJmZmY3YWMwYS1kY2NlLTRmYTktOWYwMS00MTJlNGVkYTU5ZWEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ4aHR0cCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjMxNTY4IiwicHMiOiJATUR2cG5TRUNcbiDaqdin2YbYp9mEINiq2YTar9ix2KfZhSDZhdinIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=vless#Global  | @Raydikalx | 5E81CF
 vless://97eb918d-fc81-4660-92c9-edb1322561db@178.105.133.160:4443?security=tls&type=ws&path=%2F%40Marisa_kristi&host=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&packetEncoding=xudp&sni=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&fp=chrome&encryption=none#%E2%9D%93Other_16%7C411KB%2Fs%7CM003-260806%20%5B5127f77cf713%5D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#%E2%9D%93Other_88%7C152KB%2Fs%7CM003-260806%20%5B378e9cf3c056%5D
 vless://ce4639ef-2a2d-4d02-9808-87083647677e@104.21.7.193:2095?encryption=none&security=none&type=ws&host=515.vannoot.workers.dev&path=%2F%3Fed%3D2560#CF%E4%B8%AD%E8%BD%AC_06152012289
 vless://f3562b04-2f2b-433a-80b4-45f60d659004@104.21.7.193:8880?encryption=none&security=none&type=ws&host=925tg.3gnc3sjz.workers.dev&path=%2F%3Fed%3D2560#CF%E4%B8%AD%E8%BD%AC_06152011894
 vless://05020a61-3c0c-4ead-b256-7851ff905a75@sweeT-coMBInATIOn.SeOtooLsFORyOU.co.Uk:80?path=%2F&security=none&encryption=none&type=ws#4Sarina-57a5cf7a44
