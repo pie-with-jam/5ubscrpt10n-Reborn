@@ -2733,6 +2733,9 @@ vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.245:8443?sni=api-v1-6b0
 vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com&fp=chrome&security=tls# RU | 201.34.129.176
 vless://80a7501b-8d1b-4e9d-bea5-903fb1053274@torless.duckdns.org:443?security=tls&sni=torless.duckdns.org&fp=random&type=ws&path=/getupdates&host=torless.duckdns.org&encryption=none# RU | 45.67.32.147
 vless://0173d52e-8e1b-4681-831e-11529677b72f@165.231.157.126:8443?security=tls&encryption=none&insecure=0&host=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-6b04608f.adhil.uk# RU | 165.231.157.126
+vless://58c02759-fa39-461e-a107-8c2703ea0d59@79.137.174.29:31443?security=reality&type=tcp&sni=aneta.kosmolet.xyz&fp=firefox&flow=xtls-rprx-vision&sid=a67894cec8a930c4&pbk=-uB8zIro9WM-NPpiSlOLWHouzZVXibfmT-MxwkacoQ0#RU
+vless://58c02759-fa39-461e-a107-8c2703ea0d59@chika.kosmolet.me:31443?security=reality&type=tcp&sni=aneta.kosmolet.xyz&fp=firefox&flow=xtls-rprx-vision&sid=a67894cec8a930c4&pbk=-uB8zIro9WM-NPpiSlOLWHouzZVXibfmT-MxwkacoQ0&encryption=none#RU
+vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@178.248.232.105:55443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo&security=reality&sid=228c1a2e913d1f05&sni=rutube.ru&type=raw#RU
 ss://YWVzLTI1Ni1nY206MWVhZGQ0ZTRhMzdiNjYwMQ@45.8.158.176:10801#RU  | @Raydikalx | B5BE9D
 ss://YWVzLTI1Ni1nY206NW1LalhBR3JsaUlBbFl3V0RlRnprQ0VNSWdRZEZRTGU=@194.87.69.12:18443#RU  | @Raydikalx | E995B0
 ss://YWVzLTI1Ni1nY206NmIzOWFlMzIzNGRmZDY4Yg==@185.22.155.162:10808#RU  | @Raydikalx | 14DA01
