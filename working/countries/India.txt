@@ -268,7 +268,7 @@ vless://e99ba96d-dec8-42eb-be53-19e71eef7cab@5.253.42.164:40443?security=reality
 vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJJTiDwn4eu8J+HsyB8IEBSYXlkaWthbHggfCAwMEU0NDMiLCJzY3kiOiJhdXRvIiwic25pIjoi8J+HrvCfh7Npbi0xNTIuNjcuOC4yMDUtMDE4MyB8IDEuMzdtYiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjlkYjRjNzA4LWFlZjgtNDM1OS04MjFiLTM4ZTQ3OTkwYmUwZCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0Ijo4MCwicHMiOiJJTiDwn4eu8J+HsyB8IEBSYXlkaWthbHggfCBFQTMxOEMiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOmZhbHNlLCJzbmkiOiIxNTIuNjcuOC4yMDUifQ==
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?path=%2F&security=tls&sni=kuruish.org&type=tcp#IN  | @Raydikalx | 49B7C1
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?security=tls&sni=kuruish.org&type=tcp#IN  | @Raydikalx | 1E5267
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?fp=chrome&security=tls&sni=kuruish.org&type=tcp#IN  | @Raydikalx | 1E5267
 vless://5661d93b-d932-4afa-97d1-c2ac455644d3@139.59.58.120:31855?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | 52BCB7
 vless://895a39fb-6c32-49af-b04d-efecc1f6c5fb@206.189.135.13:41856?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | ABA085
 vless://976191fd-e929-467e-98b4-1349f58907d5@139.59.46.188:37548?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | C5F7CB
