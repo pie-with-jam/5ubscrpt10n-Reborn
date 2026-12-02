@@ -380,6 +380,7 @@ vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@45.15.167.171:443?encryption=none&t
 vless://f9c85306-47b6-4fa7-b642-2c43f6735940@y2wh6v.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.mozilla.org&fp=chrome&pbk=Um2DEwDkZRQboYGov-IChhlWbKRmQ1P8B2FVEcTrzUE&sid=e8d7e3da0692598d&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%BE%20Cyprus%20112
 vmess://eyJhZGQiOiAiNDUuMTIuMTQ0LjY4IiwgImFpZCI6IDY0LCAiaG9zdCI6ICIiLCAiaWQiOiAiNDE4MDQ4YWYtYTI5My00Yjk5LTliMGMtOThjYTM1ODBkZDI0IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9wYXRoLzE2ODk4NDk0ODcxOTAiLCAicG9ydCI6IDQ0MywgInBzIjogIvCfh6jwn4e+IEN5cHJ1cyAxMTQiLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 vmess://eyJhZGQiOiAiNDUuMTUuMTcwLjIzNyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJwZWxhbmcub3JnIiwgImlkIjogIjgyMGQ0YjRmLTMzNTctNGRjNy05MzgxLTZlNWZkNTJiNWYzOSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi92bWVzcy8iLCAicG9ydCI6ICI4MCIsICJwcyI6ICLwn4eo8J+HviBDeXBydXMgMTE1IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIi0tLSIsICJ2IjogIjIifQ==
+trojan://zhs000666@213.111.177.107:443?sni=666-4sd.pages.dev&allowInsecure=1&type=ws&path=%2F&fp=chrome#%F0%9F%87%A8%F0%9F%87%BECY_3%7C299KB%2Fs%7CF003-260618
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@213.169.137.221:989#%F0%9F%87%A8%F0%9F%87%BECY-213.169.137.221-0756
 vless://71748931-046a-4b26-a61f-81f87950fda5@104.239.72.33:2087?alpn=http/1.1,h3,h2&encryption=none&fp=chrome&host=vpn.parsvisit.org&path=/&security=tls&sni=vpn.parsvisit.org&type=ws#CY  | @Raydikalx | EFD108
 vless://297df885-9161-46cb-94d4-90a8a8489645@45.128.54.17:443?path=%2Fdahuqpws&security=tls&encryption=none&type=ws#CY  | @Raydikalx | BACC24
@@ -387,7 +388,6 @@ vless://71748931-046a-4b26-a61f-81f87950fda5@104.239.72.33:2087?alpn=http%2F1.1%
 vless://e4824193-4f54-453b-d037-88368e85ef0e@45.82.251.114:8880?mode=gun&security=none&encryption=none&type=grpc&sni=pqh25v1.vetdomok.shop#CY  | @Raydikalx | 506E7A
 vless://e4824193-4f54-453b-d037-88368e85ef0e@45.82.251.180:8880?mode=gun&security=none&encryption=none&type=grpc#CY  | @Raydikalx | 51D3FA
 vless://e4824193-4f54-453b-d037-88368e85ef0e@45.82.251.80:8880?encryption=none&security=none&type=grpc#CY  | @Raydikalx | 45BA3A
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?security=tls&type=ws&path=%2F&host=vlso5.1d.mom&packetEncoding=none&allowInsecure=1&sni=vlso5.1d.mom&fp=chrome#%F0%9F%87%A8%F0%9F%87%BECY_1%7C2.8MB%2Fs
 vless://65f98bdd-b437-4d7e-8bba-8ab70cc8ff37@5.180.45.176:4443?type=tcp&security=reality&sni=github.com&fp=chrome&flow=xtls-rprx-vision&pbk=5XB_N3ATilH-6tp_MXht-84_y5YaJnx_Z7MbuY2otHE&sid=aa7e96542880027a#CY   VLESS-TCP-RLT - Pq Hosting Plus S.r.l.  5.180.45.176
 vless://cd307b67-8180-491c-ad97-5dfd74cb38de@ca1.configlinepanel.com:8443?encryption=none&security=reality&sni=stackoverflow.com&fp=chrome&pbk=nn2Vf-5Q8DqxunZXrhIXUr329pkYvLyEb10zRVjpIxk&type=tcp&headerType=none#[34152][CY][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@45.12.130.190:8880?mode=gun&security=none&encryption=none&type=grpc#[37404][CY][0][VLESS][None][rxv2ray][2025-10-26][2026-08-16 00:34]
@@ -1238,4 +1238,3 @@ ss://TELEGRAM-NUFiLTER@NUFiLTER.fastly80.hosting-ip.com:80?path=%2Ftelegram-NUFi
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@213.169.137.221:989#%F0%9F%87%A8%F0%9F%87%BECY-213.169.137.221-5792
 ss://YWVzLTI1Ni1jZmI6UnNEazNwZUNTdW83NkI2OA==@180.101.193.226:10068#/Cyprus
 ss://YWVzLTI1Ni1nY206Y2ZlNjg1NzI2ZWVhMmM0Yg==@185.22.154.103:10921#/Cyprus
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?&security=tls&fp=chrome&sni=vlso5.1d.mom&type=ws&headerType=none&host=vlso5.1d.mom&path=%2F#CY_1%7C2.8MB%2Fs
