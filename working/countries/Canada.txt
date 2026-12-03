@@ -2317,7 +2317,6 @@ vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@188.114.97.6:443?path=%2Fws&securit
 vless://c64992bd-54aa-4d3d-8527-42da7d7e520a@188.114.97.6:443?path=/vless-cdn&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=whuiy.xyz&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=whuiy.xyz#CA  | @Raydikalx | 0F5110
 vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@151.101.2.219:80?path=/&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#CA  | @Raydikalx | FDB2C7
 vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@speedtest.net:80?path=/&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#CA  | @Raydikalx | 33BF3A
-vless://cf2f7b94-f5a8-4782-8ad7-e70097e12d1c@ssl.hostirann.xyz:443?security=&encryption=none&host=varzesh3.com&headerType=http&type=tcp#CA  | @Raydikalx | 50EA38
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.49.157:443?encryption=none&security=tls&sni=rubifen.adaspoloandco.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=rubifen.adaspoloandco.com&path=/GOrbEh#CA  | @Raydikalx | A9ED0E
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@188.114.97.4:443?path=/GOrbEh#CA  | @Raydikalx | 8A315B
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@188.114.97.6:443?path=/GOrbEh#CA  | @Raydikalx | 8D97F9
@@ -2364,15 +2363,13 @@ vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 vmess://eyJhZGQiOiJhaWRyaXZlcmNhdC5vcmciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImFpZHJpdmVyY2F0Lm9yZyIsImlkIjoiMDNmY2M2MTgtYjkzZC02Nzk2LTZhZWQtOGEzOGM5NzVkNTgxIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCAzQThFMEQiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#CA  | @Raydikalx | AE85DD
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.77:8388#CA  | @Raydikalx | F23C4D
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@137.184.174.93:8080#CA  | @Raydikalx | 8939EE
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@138.197.141.58:8080#CA  | @Raydikalx | 42F141
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.197:443?security=tls&sni=kuruish.org&type=tcp#CA  | @Raydikalx | FAD8BF
-vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=firefox&path=%2F&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#CA  | @Raydikalx | 6298B5
-vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=edge&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#CA  | @Raydikalx | 4FA40B
+vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=chrome&path=%2F&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#CA  | @Raydikalx | 6298B5
+vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=ios&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#CA  | @Raydikalx | 4FA40B
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=sinavm2.soft10.ir&fp=unsafe&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#CA  | @Raydikalx | 35D59A
 vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=piracy-android.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=piracy-android.video-streams.org#CA  | @Raydikalx | 1652CA
 vless://7ff1e7e1-2b5a-4e53-ae77-1516f9eb7754@188.114.98.0:443?encryption=none&security=tls&sni=a1259.ve8nzuk.com&fp=unsafe&fm=%7B#CA  | @Raydikalx | 036B47
-vless://c613c513-25b7-4ce8-b0ed-28a34b943976@104.234.240.209:16668?flow=xtls-rprx-vision&fp=ios&pbk=7nxuKa6wivZ-NvRpb9EERz-X-DFmo5-980GkuAau0nM&security=reality&sid=2ae5a06c&sni=www.dell.com&type=tcp#CA  | @Raydikalx | 0B66FC
 vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?encryption=none&flow=xtls-rprx-vision&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk&security=reality&sid=f98843107912e782&sni=www.cloudflare.com&type=tcp#CA  | @Raydikalx | 31AC44
 vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?mode=auto&path=%2Fapi%2Fv1%2Fstream&security=tls&encryption=none&fm=%7B%22tcp%22%3A+%5B%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%5D%7D&insecure=0&host=crm.dpdns.org&fp=unsafe&type=xhttp&allowInsecure=0&sni=crm.dpdns.org#CA  | @Raydikalx | 77B0F0
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@35.182.226.121:443#%F0%9F%87%A8%F0%9F%87%A6CA_1%7C2.1MB%2Fs
@@ -12312,4 +12309,3 @@ ss://YWVzLTI1Ni1nY206S2l4THZLendqZWtHMDBybQ==@185.196.61.82:8080#%f0%9f%87%a8%f0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyODE4@20.124.221.217:2818#//Canada/Toronto
 ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@172.245.235.84:2375#%f0%9f%87%a8%f0%9f%87%a6%20CA%202
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#%f0%9f%87%a8%f0%9f%87%a6%20CA%203
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@162.159.254.201:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=freeceshi6.frii.site&type=ws&headerType=none&host=freeceshi6.frii.site&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%87%A8%F0%9F%87%A6%20%5Bwww.v2nodes.com%5D%20vless-CA-1...
