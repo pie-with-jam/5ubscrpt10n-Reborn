@@ -1478,7 +1478,6 @@ vless://cf049295-3b7c-4777-afd7-f57f25a7c76e@531f38f34b1b1689.mbcloudy.ir:56625?
 vless://442a3ff4-fa21-45b8-b043-5f20cac365c0@5.222.38.50:4680?mode=auto&path=/?Telegram---mehrosaboran&security=reality&alpn=h3,h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.4a_Jxqlbd5fyAvoUrwVy3sYbIiKe38d5MXfecwBc1EE&pbk=MLHfoPXVTlNVdyNlWs_m7WwCMwEFGsJfiKYXKp4Ex1E&host=germanyvaslll.tulnaro.ir&fp=chrome&type=xhttp&sni=germanyvaslll.tulnaro.ir&sid=6124c31616e6e29f# FI | 5.222.38.50
 vless://10d85f65-f8d6-4504-b1e2-94649db1577a@95.217.24.236:2087?security=reality&encryption=none&pbk=KN8tFlpIwPgJGwUCG7Pp9c9c0juYKPvNIv4kFHwqbyk&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=62.238.41.21&sid=a32cfb5deca913ad# FI | 95.217.24.236
 vless://a42fdac4-53c7-4a5d-8655-4168eecbe43d@65.109.181.18:27014?security=none&encryption=none&headerType=http&type=tcp# FI | 65.109.181.18
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443/?type=xhttp&encryption=none&flow=&path=%2F&mode=auto&security=tls&sni=30b206c7.ferrin.uk&fp=firefox&packetEncoding=xudp#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C1.9MB%2Fs%20|||14050913|juzibaipiao|V2rayCh
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TDlGMkdqWWJ5azZnSUN1THAyTEZtSEMwbEthRVc3SE9BMzJYVGYyOUM2WT06T3ZmeFBWQkNBc1pGcE4wcEl4OUF3Z3h3eFYrVTNBN1h0UmFnZFV3aW8rVT0=@oztq9osla2ad.dop15.com:26412?type=tcp#FI  | @Raydikalx | 315FA2
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:4064#FI  | @Raydikalx | 1E1305
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#FI  | @Raydikalx | E71624
@@ -1607,7 +1606,6 @@ vless://442a3ff4-fa21-45b8-b043-5f20cac365c0@5.222.38.50:4680?mode=auto&path=%2F
 vless://a3b65e6f-da5e-408b-ad9a-e3f648e6ccec@93.152.207.129:443?fp=firefox&pbk=LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8&security=reality&serviceName=7ca71fc7a469&sid=c38562fdef3aacd2&sni=eb8169g.fi21.hopnode.icu&type=grpc#FI  | @Raydikalx | 238CAB
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?type=tcp&encryption=none&security=tls&sni=hy.cksurge.ir&fp=chrome#FI  | @Raydikalx | 3D116C
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@45.140.147.74:8880?mode=gun&security=none&encryption=none&authority=%3Fed%3D2048%40PLANB_PROXY&fp=chrome&type=grpc#FI  | @Raydikalx | 7E1701
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.201.124:443?flow=xtls-rprx-vision&fp=firefox&pbk=bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE&security=reality&sid=a16c828fc2b70207&sni=lesson11.schoolpizorbz.xyz&spx=%2F&type=tcp#FI  | @Raydikalx | 8EFB7F
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?security=reality&type=tcp&packetEncoding=none&sni=f309e0t.fi24.h1clayd.shop&fp=ios&flow=xtls-rprx-vision&sid=6fddab1e1e358290&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C1.1MB%2Fs
 vless://6202b230-417c-4d8e-b624-0f71afa9c75d@45.38.143.215:443?type=ws&security=tls&path=/?ed=2560&Telegram@WangCai2&sni=sni.111000.v6.navy&fp=chrome#FI   VLESS-WS-TLS - Cgi Global Limited  45.38.143.215
 vless://09748875-9da3-440e-9809-9752e1dda1e4@38.244.137.198:443?type=tcp&security=reality&sni=google.com&fp=chrome&pbk=QXGsw1KqljvUiarkvFdBs3T1TeUQq4skwHFlsmbj31o&sid=365c07ed#FI   VLESS-TCP-RLT - Scalaxy B.V.  38.244.137.198
@@ -4499,6 +4497,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYms4bWVhcDM3cGljZXRi@kovirabest4.kovira2.ir
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYms4bWVhcDM3cGljZXRi@65.109.181.69:25026# FI | 65.109.181.69
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyS0F1OWVNbUd3U2hXVFdjdXl5bm1MRTgxUFZrb0tEdlEzZmIyOWRQU2NjMWJNVVc1eTZocHByWHFWV3FTcWpUaTIzNGhGR2REZjNBckN1V3RCdzVGQTZ6VjV3QmdXVFA@185.5.38.89:57327# FI | 185.5.38.89
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4eWV6ZDQwbHIydzR6ejA4@93.123.13.7:16460# FI | 93.123.13.7
+vless://18fe142e-1522-47ae-af55-bd8daf627320@mail3.besttotaldns.com:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=mail3.besttotaldns.com&type=ws&headerType=none&host=mail3.besttotaldns.com&path=%2Fwo9a5v3jcz#[openproxylist.com] vless-FI
 vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=/vless#[openproxylist.com] vless-FI
 vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?&type=ws&headerType=none&host=45.144.234.157&path=%2Fvless#%5Bwww.v2nodes.com%5D%20vless-FI-1...%20%231
 vless://8be20011-59b1-4118-91ed-83e8e6b662cd@202.166.187.132:443?&security=tls&fp=chrome&sni=f.yoptybla.ru&type=ws&headerType=none&host=f.yoptybla.ru&path=%2F#%5Bwww.v2nodes.com%5D%20vless-FI-1...%20%232
