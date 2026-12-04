@@ -251,6 +251,7 @@ ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M=@109.248.148.14
 ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#LV  | @Raydikalx | 7234B2
 ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ==@185.135.86.175:9033#LV  | @Raydikalx | 9ADBAA
 vless://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#LV  | @Raydikalx | E91859
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#LV  | @Raydikalx | 87C646
 vless://454431fc-71e2-42b1-b375-5b55dd06666a@85.159.228.223:443?encryption=none&fp=firefox&pbk=aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU&security=reality&sni=example.org&type=tcp#LV  | @Raydikalx | 12C74F
 vless://454431fc-71e2-42b1-b375-5b55dd06666a@lv.monkora.org:443?encryption=none&security=reality&sni=example.org&fp=firefox&pbk=aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU&type=tcp&headerType=none#LV  | @Raydikalx | B0B797
 vless://5da05cf7-9913-45a9-a7c6-71a41b1cd713@l4.l-itx.info:7443?mode=gun&security=reality&encryption=none&authority=colorlib.com&pbk=F2MKDw5CCtP1oXIej2EgNxB01k3eyNu7tKCFfucgnRA&fp=chrome&type=grpc&serviceName=xyz&sni=colorlib.com&sid=6ba85179e30d4fc3#LV  | @Raydikalx | EBC9DA
