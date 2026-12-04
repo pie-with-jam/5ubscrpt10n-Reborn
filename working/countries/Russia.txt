@@ -3129,11 +3129,11 @@ vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?security=reality
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@200.169.179.233:443?fp=firefox&path=mobile.api.Event&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | 9306D1
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@200.169.179.233:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | 05CBA7
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.24.116.192:443?mode=gun&security=tls&encryption=none&insecure=0&fp=safari&type=grpc&serviceName=mobile.api.Event&allowInsecure=0&sni=vps3.nemnogogo.com#RU  | @Raydikalx | 2976C2
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.24.116.192:443?fp=firefox&path=mobile.api.Event&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | FA9A93
+vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.24.116.192:443?fp=ios&path=mobile.api.Event&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | FA9A93
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.24.116.192:443?fp=chrome&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | 2D4649
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | 761CBD
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?fp=edge&path=mobile.api.Event&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | 2BF61C
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | A88909
+vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?fp=safari&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU  | @Raydikalx | A88909
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@vps3.nemnogogo.com:443?alpn=h2&security=tls&serviceName=mobile.api.Event&type=grpc#RU  | @Raydikalx | B95F62
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@vps3.nemnogogo.com:443?path=%2F&security=tls&serviceName=mobile.api.Event&type=grpc#RU  | @Raydikalx | 8F4341
 vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@vps3.nemnogogo.com:443?fp=chrome&security=tls&serviceName=mobile.api.Event&type=grpc#RU  | @Raydikalx | 9E313F
@@ -3151,9 +3151,8 @@ vless://c00e621e-4292-4800-a9e4-a0e6c3e32534@45.67.215.59:443?security=tls&type=
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=edge&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc#RU  | @Raydikalx | 551132
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=random&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#RU  | @Raydikalx | D03BFD
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=safari&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#RU  | @Raydikalx | 3E4E73
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?fp=ios&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc#RU  | @Raydikalx | 539F7B
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?fp=edge&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc#RU  | @Raydikalx | A35754
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?fp=safari&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#RU  | @Raydikalx | E84AB5
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?fp=safari&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc#RU  | @Raydikalx | 539F7B
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?fp=firefox&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#RU  | @Raydikalx | E84AB5
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?fp=edge&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#RU  | @Raydikalx | 86DC2F
 vless://d4e4c02a-d969-47a6-ba0f-3d433fdac206@80.249.131.7:443?security=reality&encryption=none&pbk=J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=wa.sfasti.ru&sid=16895459a2c7768d#RU  | @Raydikalx | B78D9D
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@185.231.205.99:8880?mode=gun&security=none&encryption=none&type=grpc#RU  | @Raydikalx | B17691
@@ -3167,7 +3166,6 @@ vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:38611?type=xhttp&secu
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#RU  | @Raydikalx | 0FC2AF
 vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@141.133.207.67:2083?security=tls&sni=141-133-207-67.sslip.io&type=xhttp&fp=edge&path=%2Ftransport%2Fxhttp#RU  | @Raydikalx | DCB514
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#RU  | @Raydikalx | E09134
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?alpn=h2&flow=xtls-rprx-vision&fp=firefox&host=nl.alpheratzz.org&path=%2F&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#RU  | @Raydikalx | 3DCDA2
 vless://379998c5-2a71-4202-9c74-522e0c3c5404@185.147.27.183:8443?security=tls&type=tcp&sni=user-6a917f32.noooo.win&fp=firefox&flow=xtls-rprx-vision&encryption=none#%F0%9F%87%B7%F0%9F%87%BARU_1%7C2.3MB%2Fs
 vless://4d94fa33-9462-48b4-b7de-8a2863560d19@51.250.104.227:4249?type=tcp&security=none#RU   VLESS-TCP-RLT - Yandex.Cloud LLC  51.250.104.227
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#RU   SHADOWSOCKS-TCP-NTLS - LLC masterhost  90.156.203.62
