@@ -1437,6 +1437,7 @@ ss://YWVzLTEyOC1nY206bno1WkgwVWRKM0VUdm9GNDhoU3d0eGJw@161.33.200.217:443# JP | 1
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp# JP | 156.246.93.237
 vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:13212?encryption=none&type=tcp&security=reality&pbk=4VguZbm-S2NkLpi7gLDsQMv2eDXP2LucxsvTiEt98yY&sid=961f7127a015ba&sni=v1-dy.ixigua.com&fp=edge&flow=xtls-rprx-vision# JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
 vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:34819?encryption=none&type=tcp&security=reality&pbk=Turycs6o-6HFz1N2f2T16nSSgUUhcof6t2Bsph8NKxs&sid=649097ca6e89&sni=updates.cdn-apple.com&fp=edge&flow=xtls-rprx-vision# JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
+vmess://eyJhZGQiOiAiMTAzLjEyNy4yNDMuNjAiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjIyZDRlZjljLWIyNjktNGY4Mi05ZjU5LTZjMmMwZDhjZTE2ZCIsICJuZXQiOiAiaHR0cCIsICJwYXRoIjogIiIsICJwb3J0IjogNTUzODYsICJwcyI6ICJbMTgwOTk2XSAtIPCfh6/wn4e1IEphcGFuIHwgQGZyZWVuZXR0aXIiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@168.138.205.100:53758#JP  | @Raydikalx | 1A14DC
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@jpa.123069.xyz:53758#JP  | @Raydikalx | 66A632
 ss://YWVzLTEyOC1nY206bno1WkgwVWRKM0VUdm9GNDhoU3d0eGJw@a.xstupid.com:443#JP  | @Raydikalx | 648750
@@ -1503,9 +1504,11 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP  | @Raydikalx | 376B2F
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#JP  | @Raydikalx | 0ABA16
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#JP  | @Raydikalx | D025D6
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#JP  | @Raydikalx | 1F1F05
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.77:5555#JP  | @Raydikalx | 897FE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#JP  | @Raydikalx | 99E83C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.175:5555#JP  | @Raydikalx | 4FE7ED
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#JP  | @Raydikalx | F666C6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#JP  | @Raydikalx | D9A12C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.196.11:5555#JP  | @Raydikalx | 220E71
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP  | @Raydikalx | A6BF46
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#JP  | @Raydikalx | A55DB8
@@ -1516,6 +1519,7 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#JP  | @Raydikalx | C34866
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#JP  | @Raydikalx | 3BBBF0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP  | @Raydikalx | 4AAAE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#JP  | @Raydikalx | 355116
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP  | @Raydikalx | 7650AA
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#JP  | @Raydikalx | 12CA47
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#JP  | @Raydikalx | 89A2A2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#JP  | @Raydikalx | E6EE98
@@ -1535,7 +1539,7 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#JP  | @Raydikalx | 1306E4
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#JP  | @Raydikalx | 4A0C02
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP  | @Raydikalx | 87B79C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.158:5555#JP  | @Raydikalx | FA5B93
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#JP  | @Raydikalx | BB3AD6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP  | @Raydikalx | 715FDC
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#JP  | @Raydikalx | 9FBC75
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP  | @Raydikalx | B58132
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#JP  | @Raydikalx | 180A2A
@@ -1550,9 +1554,11 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKR0RUb3dWejF6UWpjQTNJSTV1Nm1B@jp.sth-outline
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?type=tcp#JP  | @Raydikalx | FB4F2F
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp#JP  | @Raydikalx | B042FC
 vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?security=none&type=tcp&encryption=none#JP  | @Raydikalx | 7680E0
+vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&security=reality&sid=9dde1fdb&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 59AB03
 vless://5e6575a1-459c-4077-ac3d-92dea966ad7c@139.162.91.137:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw&security=reality&sid=0c0c806b&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 1DF8FD
 vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP  | @Raydikalx | 37E9D6
 vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=raw&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&encryption=none#JP  | @Raydikalx | AA31A8
+vless://7858b795-6585-4b85-974b-2130209d16a8@se1.jp.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE&security=reality&sid=c5967a84c78d02d3&sni=www.hhgaa.cc&type=tcp#JP  | @Raydikalx | BE0731
 vless://7a87d516-058e-495a-bc09-e527178639b4@140.238.55.215:46935?flow=xtls-rprx-vision&fp=random&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | 8513A2
 vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=chrome&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | E230ED
 vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=firefox&host=yahoo.com&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | 5D6BC9
@@ -6409,9 +6415,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5OTMwMWQ1NS1hNDFmLTQ5MTktOTg2Yi0xNDM1OTk2NTM
 vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8&sid=536d7739&type=ws&host=itunes.apple.com&path=%2fws#%f0%9f%87%af%f0%9f%87%b5%20JP%201
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&sid=772bef67&type=ws&host=itunes.apple.com&path=%2fws#%f0%9f%87%af%f0%9f%87%b5%20JP%202
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU&sid=db1a5f5e&type=ws&host=itunes.apple.com&path=%2fws#%f0%9f%87%af%f0%9f%87%b5%20JP%203
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1KUCIsImFkZCI6IjE2OC4xMTAuNjMuMjQ3IiwicG9ydCI6ODA4MSwiaWQiOiJjM2JkZTI5Ni04ZTQ0LTRiOGMtYTMyNS01NzdkNWIzY2M3YzgiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiXC92bGVzcyIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@193.111.30.37:443?&security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#[openproxylist.com] vless-JP
 vmess://eyJhZGQiOiJ2Ni5oZGFjZC5jb20iLCJhaWQiOjIsImhvc3QiOiIiLCJpZCI6ImNiYjNmODc3LWQxZmItMzQ0Yy04N2E5LWQxNTNiZmZkNTQ4NCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMzA4MDYiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEU2OUQ0RSIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiJ2Ni5oZGFjZC5jb20iLCJhaWQiOjIsImhvc3QiOiJ2Ni5oZGFjZC5jb20iLCJpZCI6ImNiYjNmODc3LWQxZmItMzQ0Yy04N2E5LWQxNTNiZmZkNTQ4NCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjMwODA2IiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA0REE3MDciLCJzbmkiOiJ2Ni5oZGFjZC5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vmess://eyJhZGQiOiJ2MzAuaGRhY2QuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoidjMwLmhkYWNkLmNvbSIsImlkIjoiY2JiM2Y4NzctZDFmYi0zNDRjLTg3YTktZDE1M2JmZmQ1NDg0IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMzA4MzAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDQ0RjIyRiIsInNjeSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@193.111.30.37:443?&security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5%20%5Bwww.v2nodes.com%5D%20vless-JP-1...%20%232
