@@ -16,8 +16,8 @@ vless://adb16f46-ebc3-4f72-ba20-f8872dec43a9@47.250.139.22:443?encryption=none&s
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#[390][MY][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#[389][MY][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
 trojan://Lw_DP4+W.J5K33MD2Jy5zQVuT5n71+=BcD@38.60.168.129:443?security=tls#[671][MY][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.254.200.156:443#%F0%9F%87%B2%F0%9F%87%BEMY-47.254.200.156-0605
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#%F0%9F%87%B2%F0%9F%87%BEMY-47.250.84.25-0567
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.254.200.156:443#%F0%9F%87%B2%F0%9F%87%BEMY-47.254.200.156-0605
 trojan://Lw_DP4+W.J5K33MD2Jy5zQVuT5n71+=BcD@38.60.168.129:443?security=tls#%F0%9F%87%B2%F0%9F%87%BEMY-38.60.168.129-1042
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#%F0%9F%87%B2%F0%9F%87%BE%5Bwww.v2nodes.com%5D%20trojan-MY-...
 vmess://eyJhZGQiOiI3OC40Ny4xNzIuMjA5IiwiYWlkIjoiMCIsImhvc3QiOiJkaXNjb3JkLmNvbSIsImlkIjoiMGFhZWJhMWQtOGJiZi00NWYxLWI5NmYtMzY3MzA5MWMwNTM4IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMzI3MjAiLCJwcyI6Im15IGNvbmZpbi5yZWx4eSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=
@@ -62,13 +62,13 @@ vmess://eyJhZGQiOiAiNDcuMjUwLjEzNS4yNDQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiaWQi
 vmess://eyJhZGQiOiAiNDcuMjUwLjEzNS4yNDQiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogbnVsbCwgImlkIjogImFlZGM2NmI4LTk5ZDctNGEyMS04MzEwLTYxODcwZTdmODcwZCIsICJuYW1lIjogIk1ZIPCfh7Lwn4e+IHwgQFJheWRpa2FseCB8IEFEOEUzNyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTAwMDAsICJwcyI6ICLwn4ey8J+HviBNYWxheXNpYSAyOSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiBudWxsLCAidGxzIjogIm5vbmUiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0=
 vmess://eyJhZGQiOiAiNDcuMjUwLjQ1LjIzNCIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiYzc3ZjQ4ZjUtNGJlMy00NDYxLWI1MmItNDk5OThlN2I4OTdiIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9hcmtpP2VkPTIwNDgiLCAicG9ydCI6ICI0MzA2MyIsICJwcyI6ICLwn4ey8J+HviBNYWxheXNpYSAzMCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZmYzXHVmZTBmXHUyMDBkXHVkODNjXHVkZjA4XHU1ZTk0XHU2MDI1XHU4MjgyXHU3MGI5LSBcdTdmNTFcdTdhZDk6bXkuMzM1NTcwLnh5eiIsImFkZCI6ImNmLmllcGwxLm1lIiwicG9ydCI6IjQ0MyIsImlkIjoiMzk2MGYxMjgtMTE2My00MGEzLThkZDctN2M5MTE3NmUxNGE1IiwiYWlkIjoiMCIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiMDEuYXBwbGVpZC5iZiIsInBhdGgiOiJcL3dzP2VkPTIwNDgiLCJ0bHMiOiJ0bHMiLCJzbmkiOiIwMS5hcHBsZWlkLmJmIn0=
-vmess://eyJhZGQiOiAiNDcuMjUwLjEzNS4yNDQiLCAiaWQiOiAiYWVkYzY2YjgtOTlkNy00YTIxLTgzMTAtNjE4NzBlN2Y4NzBkIiwgInBvcnQiOiAiMTAwMDAiLCAic2N5IjogImF1dG8iLCAidiI6ICIyIiwgIm5ldCI6ICJyYXciLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJub25lIiwgInBzIjogIlsxODE3NDNdIC0g8J+HsvCfh74gTWFsYXlzaWEgfCBAZnJlZW5ldHRpciJ9
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.254.200.156:443#MY  | @Raydikalx | 6DA234
 ss://YWVzLTI1Ni1nY206MTIzNDU2@1.9.6.3:0#MY  | @Raydikalx | 3C55DA
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#MY  | @Raydikalx | 7E8D78
 vless://adb16f46-ebc3-4f72-ba20-f8872dec43a9@47.250.139.22:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=erG7hYnWx8wELFn1-USl81_0mJlSJFlr8VBhtSsJwhY&sid=734c1ee6&type=tcp&headerType=none#MY  | @Raydikalx | EE6809
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?encryption=none&host=platform128.halalkhor.info&path=/platform128&security=none&type=ws#MY  | @Raydikalx | FC1500
 vless://SoonTeam@sexi.carderrr.com:443?path=@SylphNet&security=none&encryption=none&host=anten.ir&type=ws#MY  | @Raydikalx | C2DA54
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.254.200.156:443#MY  | @Raydikalx | 6DA234
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.254.200.156:443# MY | 47.254.200.156
 vless://%40Net2ray@47.250.195.135:20393/?type=tcp&encryption=none#[5][MY][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@45.195.69.44:8443?security=tls&type=ws&path=%2FGOrbEh&host=rubifen.adaspoloandco.com&sni=rubifen.adaspoloandco.com&fp=chrome&encryption=none#[34737][MY][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
