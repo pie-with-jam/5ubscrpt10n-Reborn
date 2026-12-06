@@ -180,7 +180,6 @@ vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&heade
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.181.158.96:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=/images#MD  | @Raydikalx | B6F29A
 vless://11512726-b692-406f-ab49-7b28f44a8294@80.96.108.29:8443?encryption=none&security=reality&sni=md.gorobsub.com&fp=chrome&pbk=_LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg&sid=3242cfd7&type=xhttp&mode=auto&path=/ae1b809ceb77#MD  | @Raydikalx | F05907
 vless://3a755b13-711a-4cca-9892-4f78e2fd9be3@fi3.yndx-game.com:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#MD  | @Raydikalx | 36B0ED
-vless://5f7d0b15-9e2d-4e55-843c-b768239f5749@143.246.200.104:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#MD  | @Raydikalx | 726EC9
 vless://@narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | 9172E1
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | BDC39E
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 2B9AC3

@@ -1,5 +1,3 @@
-trojan://HutaoCloud@185.220.238.77:11543?sni=185.220.238.77&allowInsecure=1&type=ws&path=%2Fapi#%F0%9F%8F%81%20%E6%9C%AA%E7%9F%A5-1C00BA04
-trojan://I1vtf6pjYsAu-nFnraWAMjKTy90AHitdAz@91.233.8.25:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fra34.tracker-ws.click#%F0%9F%87%A9%F0%9F%87%AA%20Germany%200432
 trojan://I8Ar9f4RSVy6Cz5w_1fK9eZcpvZnaOQd@sevira.helpower.ir:31211?security=tls&type=tcp&headerType=none&sni=sevira.helpower.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AE%F0%9F%87%B7%20Iran%200076
 trojan://IQ68037294@81.28.13.92:443?security=tls#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20293
 trojan://IQ68037294@81.28.13.92:443?sni=81.28.13.92&allowInsecure=1#%F0%9F%87%B7%F0%9F%87%BARU_86
@@ -9998,3 +9996,5 @@ vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?type=tcp&securit
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.bing.com&fp=firefox&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1#GB%20vless-1959774629
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1#FR%20vless-2012722705
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.bing.com&fp=random&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1#GB%20vless-2074044623
+vless://5deae1c9-3e07-49ad-b71c-41bcd526796d@156.59.62.115:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI&sid=7a42cb565ee4630a#%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%7C%40ripaojiedian
+vless://5deae1c9-3e07-49ad-b71c-41bcd526796d@156.59.62.115:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&allowInsecure=1&pbk=xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI&sid=7a42cb565ee4630a#%F0%9F%87%B2%F0%9F%87%BE%20%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%7C%40ripaojiedian
