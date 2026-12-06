@@ -1,1 +1,9 @@
-vless://2638a2fb-48f4-4595-bbdd-c1ba3f13c861@sl2.anselshp.ir:220?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20-%20Unknown%20%7C%20sl2.anselshp.ir%3A220
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=aka.ms#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=m.youtube.com#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=netflix.com#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=t.me#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=tiktok.com#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=www.googleapis.cn#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=zoom.us#Port443-%40sl_config|||14050915|sl_cat_ehi_team|V2rayCh
+vless://21e0be6e-aa79-42e0-a30d-a758df449ce2@free.free-host.store:2086?security=tls&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=m.microsoft.com#PORT2086-Zoro_sanju|||14050915|sl_cat_ehi_team|V2rayCh
+vless://9fda9044-6810-4196-a4cc-aac1c3fac809@support.zoom.us:80?path=%2F&security=none&encryption=none&host=free.free-host.store&type=ws#PORT80-Zoro|||14050915|sl_cat_ehi_team|V2rayCh
