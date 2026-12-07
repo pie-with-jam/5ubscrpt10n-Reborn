@@ -395,7 +395,7 @@ trojan://r-_YbwF.j0TtHVewoFIppramjAnmSfqYzJ@172.238.120.124:443?security=tls&ins
 trojan://s_WEN9lMmufG+qDIsn-4C7JOVAnDdbS3Ui@172.236.220.10:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=172.236.220.10#Join+Telegram:@Farah_VPN
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#Join+Telegram:@Farah_VPN
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#Join+Telegram:@Farah_VPN
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%ACAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
 trojan://8deb189a-3aed-4865-843b-b72dae954c46@5.75.244.105:443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#[571][DE][0][TROJAN][None][Outline_Vpn][2026-11-03][2026-12-07 04:56]
 trojan://humanity@104.16.174.148:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#[1400][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56]
 trojan://humanity@104.17.121.71:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#[1413][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56]
@@ -10694,14 +10694,13 @@ trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?type=tcp&secur
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#DE  | @Raydikalx | 09CCCC
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#DE  | @Raydikalx | 7E64E9
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1#DE  | @Raydikalx | 4B47A5
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#US  | @Raydikalx | 3CF69F
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#US  | @Raydikalx | 1BF878
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=www.go%E2%80%A6&allowInsecure=1&type=tcp&fp=chrome#SG  | @Raydikalx | 17DA58
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=free.free-host.store&type=tcp&fp=chrome#SG  | @Raydikalx | 5155CB
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=m.youtube.com&allowInsecure=1&type=tcp&fp=chrome#SG  | @Raydikalx | 77B190
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=tiktok.com&allowInsecure=1&type=tcp&fp=chrome#SG  | @Raydikalx | C15A3C
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=www.googleapis.cn&allowInsecure=1&type=tcp&fp=chrome#SG  | @Raydikalx | 45BD89
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?allowInsecure=1&type=tcp#SG  | @Raydikalx | 17DA58
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=free.free-host.store&type=tcp#SG  | @Raydikalx | 5155CB
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?allowInsecure=1&sni=m.youtube.com&type=tcp#SG  | @Raydikalx | 77B190
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?allowInsecure=1&sni=www.googleapis.cn&type=tcp#SG  | @Raydikalx | 45BD89
 trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp&security=tls&fp=chrome&sni=ul-singapore1.09vpn.com&host=?telegram#SG  | @Raydikalx | 43F9A8
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=173.234.15.84&type=tcp#SG  | @Raydikalx | 116223
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?fp=chrome&security=tls&sni=t07.emfast.top&type=tcp#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX
@@ -10732,6 +10731,7 @@ trojan://5GLNLmNZFM@159.194.246.98:2053?allowInsecure=0&sni=159.194.246.98#%F0%9
 trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20TROJAN-RU
 trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20TROJAN-US
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20TROJAN-US
+trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?sni=5.222.50.86&type=ws&path=%2Fconnect%2Fc793b4d749868ce5ebc23da06570f20e&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AEFI_2%7C2.5MB%2Fs
 trojan://telegram-id-privatevpns@63.181.161.254:22222?sni=trojan.burgerip.co.uk&peer=trojan.burgerip.co.uk&security=tls#DE   TROJAN-TCP-TLS - AMAZON-02  63.181.161.254
 trojan://telegram-id-directvpn@51.21.95.150:22222?sni=trojan.burgerip.co.uk&peer=trojan.burgerip.co.uk&security=tls#SE   TROJAN-TCP-TLS - AMAZON-02  51.21.95.150
 trojan://telegram-id-privatevpns@13.36.58.242:22222?sni=trojan.burgerip.co.uk&peer=trojan.burgerip.co.uk&security=tls#FR   TROJAN-TCP-TLS - AMAZON-02  13.36.58.242
@@ -11225,8 +11225,8 @@ trojan://p5T9x5WrfZ@99.199.73.53:46780?security=tls&type=tcp&headerType=http&hos
 trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/# Join+Telegram:@SolVPN 
 trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=0&sni=159.194.246.98# Join+Telegram:@SolVPN 
 trojan://5GLNLmNZFM@159.194.246.98:2083?allowInsecure=0&sni=159.194.246.98# Join+Telegram:@SolVPN 
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com# Join+Telegram:@SolVPN 
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?# Join+Telegram:@SolVPN 
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com# Join+Telegram:@SolVPN 
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/# Join+Telegram:@SolVPN 
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com# Join+Telegram:@SolVPN 
 trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=0&sni=159.194.246.98#%5Bpeasoft%2FNoMoreWalls%5D%F0%9F%87%AC%F0%9F%87%A7GB_1%7C1.2MB%2Fs
@@ -172944,13 +172944,11 @@ trojan://humanity@104.16.174.72:443?path=%2Fassignment&security=tls&sni=www.igni
 trojan://humanity@188.114.97.7:443?host=www.ignitelimit.com&path=%2Fassignment&security=tls&sni=www.ignitelimit.com&type=ws#UN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A//a9a.xyz%E3%80%9187
 trojan://humanity@104.16.174.12:443?host=www.ignitelimit.com&path=%2Fassignment&security=tls&sni=www.ignitelimit.com&type=ws#UN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A//a9a.xyz%E3%80%9188
 trojan://humanity@141.101.90.101:443?path=%2Fassignment&security=tls&sni=www.ignitelimit.com&type=ws#UN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A//a9a.xyz%E3%80%9189
-trojan://TNHkWRuVd_uhuxoHX9pBwXJ7kukoSQ8-@31.77.12.218:443?security=tls&sni=stream-game.ai-prom.cloud&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%95%9212/07%2023%3A04%20%7C%20%F0%9F%87%A9%F0%9F%87%AA-10068%20%7C%2034%20MB/s%20%F0%9F%94%A5
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com&type=tcp&headerType=none#%F0%9F%95%9212/07%2023%3A04%20%7C%20
-trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp&headerType=none#%F0%9F%95%9212/07%2023%3A04%20%7C%20
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&sni=courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com&type=tcp&headerType=none#%F0%9F%95%9212/07%2023%3A04%20%7C%20
-trojan://jcTG9WSWMJAmR4rv10xpww@199.232.78.159:443?type=ws&security=tls&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&sni=cdn.akamai.steamstatic.com&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#%F0%9F%95%9212/07%2023%3A04%20%7C%20canfingV2rayNG-88
-trojan://jcTG9WSWMJAmR4rv10xpww@fastly2.dunnexa.ir:443?type=ws&security=tls&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&sni=cdn.akamai.steamstatic.com&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#%F0%9F%95%9212/07%2023%3A04%20%7C%20filembad-94
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#[openproxylist.com] trojan-DE
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com&type=tcp&headerType=none#%F0%9F%95%9212/08%2001%3A00%20%7C%20
+trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp&headerType=none#%F0%9F%95%9212/08%2001%3A00%20%7C%20
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&sni=courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com&type=tcp&headerType=none#%F0%9F%95%9212/08%2001%3A00%20%7C%20
+trojan://jcTG9WSWMJAmR4rv10xpww@199.232.78.159:443?type=ws&security=tls&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&sni=cdn.akamai.steamstatic.com&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#%F0%9F%95%9212/08%2001%3A00%20%7C%20canfingV2rayNG-88
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#[openproxylist.com] trojan-DE
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#[openproxylist.com] trojan-MY
 trojan://ypDt8RkT7J@31.172.67.242:43118?security=tls&alpn=http/1.1&headerType=none&fp=random&type=tcp&sni=tpmwh.phooeyunfold.com#@Vip_Security join us - 483
 trojan://xstack-5314-3233-freevpn@cdn-sv-4.goldaccess.xyz:1935?security=tls&alpn=h2,http/1.1&headerType=none&type=tcp#@Vip_Security join us - 482
@@ -173852,6 +173850,7 @@ trojan://2a9ba60d-10ce-4f79-97e7-817334456195@3.85.62.200:54527?security=tls&sni
 trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s3.hazz.win:12340?security=tls# b2n.ir/v2ray-configs | 389
 trojan://a13820c547fa34c5c45515c12f0cd576@zz6.91js.pw:10051?security=tls# b2n.ir/v2ray-configs | 176
 trojan://cbbaaac-caab-abca-cdab-ccbbacabcbaa@127.0.0.1:8080?security=tls&type=tcp# DEVELOPED-BY SOROUSH-MIRZAEI  FOLLOW-CONTACT SYDSRSMRZ
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#DE%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%9111
 trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&ws=1&wspath=%2F#%5Bwww.v2nodes.com%5D%20trojan-
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&ws=1&wspath=%2F#%F0%9F%87%B8%F0%9F%87%AC%20%5Bwww.v2nodes.com%5D%20trojan-SG%20%231
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AA%20%5Bwww.v2nodes.com%5D%20trojan-DE-...
