@@ -292,9 +292,6 @@ vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&
 vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#LV  | @Raydikalx | 7A466D
 vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?encryption=none&fp=&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&security=reality&sid=67ece882d65d0f1a&sni=m.vk.com&type=tcp#LV  | @Raydikalx | D611CB
 vless://d0dea598-9047-4567-a934-84c2797c0978@176.120.67.95:8443?type=tcp&security=reality&sni=ozon.ru&fp=chrome&flow=xtls-rprx-vision&pbk=7HejPU15kdTl9QG_8AygEM3w0ythsbhG6q_SwUumyR0&sid=f1071c148a5aefc4#LV   VLESS-TCP-RLT - WorkTitans B.V.  176.120.67.95
-ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#%F0%9F%87%B1%F0%9F%87%BBLV_3%7C249KB%2Fs%7CX001-260618%20%5B4b01c707f8ec%5D
-ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ@185.135.86.175:9086#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C214KB%2Fs%7CX001-260618%20%5B5ba6d6b5a08a%5D
-ss://YWVzLTI1Ni1jZmI6aGJ0dmdVejV1Tll5QjNSZg@185.135.86.175:9036#%F0%9F%87%B1%F0%9F%87%BBLV_2%7C76KB%2Fs%7CX001-260618%20%5Ba399d9238364%5D
 ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C2.0MB%2Fs%7CX001-260618%20%5B4b01c707f8ec%5D
 vless://20fda433-1864-433b-b3dd-8f119fe4cafd@77.73.71.103:443/?type=ws&encryption=none&host=happy.mianfeicf.lol&path=%2F&security=tls&sni=happy.mianfeicf.lol#[5220][LV][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://eab915bc-d2df-73d1-47d0-6eb240497055@31.57.27.177:2090?alpn=http/1.1&encryption=none&headerType=none&fp=chrome&type=tcp#[40385][LV][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
