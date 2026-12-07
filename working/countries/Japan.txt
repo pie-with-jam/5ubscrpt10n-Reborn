@@ -1833,7 +1833,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#JP  | @Raydikalx | 3BBBF0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP  | @Raydikalx | 4AAAE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#JP  | @Raydikalx | 355116
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP  | @Raydikalx | 7650AA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#JP  | @Raydikalx | E6EE98
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#JP  | @Raydikalx | 1EF7F1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#JP  | @Raydikalx | 1C3C00
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#JP  | @Raydikalx | DF6400
@@ -1844,7 +1843,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#JP  | @Raydikalx | 0640DA
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#JP  | @Raydikalx | B5851B
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#JP  | @Raydikalx | 43302E
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#JP  | @Raydikalx | 1306E4
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP  | @Raydikalx | 87B79C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP  | @Raydikalx | 715FDC
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#JP  | @Raydikalx | 556F55
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#JP  | @Raydikalx | 6A3E30
@@ -1852,11 +1850,11 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP  | @Raydikalx | B58132
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#JP  | @Raydikalx | 180A2A
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#JP  | @Raydikalx | 8D3961
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#JP  | @Raydikalx | 24274E
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#JP  | @Raydikalx | 0A4EFE
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#JP  | @Raydikalx | 528814
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#JP  | @Raydikalx | 389011
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#JP  | @Raydikalx | 21926D
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowQjNqam9iY2F1Tmo3VDlNUXZqdmxz@103.115.18.88:443#JP  | @Raydikalx | E8035B
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NmQxM2ExYzllMzM0ZjZiOWUwMzczZGU3MGM1MTg0Nw==@172.237.13.73:1080#JP  | @Raydikalx | 566D20
+vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?fp=chrome&security=none&type=tcp#JP  | @Raydikalx | 7680E0
 vless://3bab6a50-6e9e-49b7-b3cb-35a8b698c99e@139.162.91.209:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c&security=reality&sid=83fcd6d1&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 2A7CD0
 vless://4a98013d-7ccb-477b-b613-39a3cff12144@154.31.112.237:26418?path=%2F%40Marisa_kristi&security=tls&encryption=none&insecure=0&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev#JP  | @Raydikalx | 19B660
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&security=reality&sid=9dde1fdb&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 59AB03
@@ -1870,6 +1868,7 @@ vless://7a87d516-058e-495a-bc09-e527178639b4@140.238.55.215:46935?flow=xtls-rprx
 vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=chrome&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | E230ED
 vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=firefox&host=yahoo.com&path=%2F&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | A40A6F
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 358E73
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CJP&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | CD5550
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 8C2DB5
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 6633AA
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&security=reality&sid=772bef67&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 81FB6A

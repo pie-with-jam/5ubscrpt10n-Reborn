@@ -4633,7 +4633,6 @@ vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&t
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?path=%2F&security=none&type=tcp#GB  | @Raydikalx | 91CD1C
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&sni=57.129.131.200&type=tcp#GB  | @Raydikalx | F5C7C8
 vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?security=none&type=ws&path=%2Fvless%2F&packetEncoding=xudp&sni=---%40External_Net---%40External_Net---%40External_Net---%40External_Net---%40External_Net#GB  | @Raydikalx | BE9464
-vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@136.176.68.34:443?flow=xtls-rprx-vision&fp=random&pbk=Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo&security=reality&sid=a6040129ad7f4b74&sni=www.apple.com&type=tcp#GB  | @Raydikalx | 648922
 vless://eaeb11df-db7e-48e1-8083-2f8550cca695@uk5c.0a0.uk:443?security=reality&encryption=none&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=4a1fc9b79d8314d4#GB  | @Raydikalx | D29C18
 vless://ff3685d5-f031-46d3-88c0-0b6b0d1f1558@64.227.41.160:57996?security=none&encryption=none&headerType=none&type=tcp#GB  | @Raydikalx | FBB29E
 vless://c73b5c37-0c2b-4d78-8a48-d32bba7432b4@45.137.151.226:443?type=tcp&security=reality&sni=gb.kickvpn.ru&fp=chrome&flow=xtls-rprx-vision&pbk=KI6gaSVgBjYDEaaKpTzO3rogh5WLf5K3B_FmfpA0_H0&sid=9c2378562188c3cb#GB   VLESS-TCP-RLT - MVPS LTD  45.137.151.226
