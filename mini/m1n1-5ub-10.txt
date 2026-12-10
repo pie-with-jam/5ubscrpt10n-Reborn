@@ -1,3 +1,6 @@
+trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-01.catcat321.com:20103?sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20233
+trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-01.catcat321.com:20172?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20234
+trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-c2.catcat321.com:20022?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20235
 trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-c2.catcat321.com:20034?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20236
 trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-c2.catcat321.com:20034?sni=hk.catxstar.com#IN%20trojan-2078696309
 trojan://2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8@sclass-c2.catcat321.com:20077?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20237
@@ -9995,6 +9998,3 @@ vless://50414e45-4c5f-5a45-5553-e0dfede8abc0@104.27.66.130:443?security=tls&type
 vless://50414e45-4c5f-5a45-5553-e5e81d100220@104.17.145.43:2087?fp=chrome&host=g6zw28emu0as.pages.dev&path=%2Fstream%2FPANEL_ZEUS%2Fe5e81d100220&security=tls&sni=g6zw28emu0as.pages.dev&type=ws#%E2%98%81%EF%B8%8F%20Cloudflare%202296
 vless://50414e45-4c5f-5a45-5553-e5e81d100220@denizafzar.ir:2087?encryption=none&security=tls&sni=g6zw28emu0as.pages.dev&fp=chrome&type=ws&host=g6zw28emu0as.pages.dev&path=%2Fstream%2FPANEL_ZEUS%2Fe5e81d100220#%E2%98%81%EF%B8%8F%20Cloudflare%200771
 vless://50414e45-4c5f-5a45-5553-e5e81d100220@denizafzar.ir:2087?type=ws&path=%252Fstream%252FPANEL_ZEUS%252Fe5e81d100220&host=g6zw28emu0as.pages.dev&security=tls&sni=g6zw28emu0as.pages.dev&fp=chrome#%E2%98%81%EF%B8%8F%20Cloudflare%202297
-vless://50414e45-4c5f-5a45-5553-e5e81d100220@denizafzar.ir:2087?type=ws&security=tls&sni=g6zw28emu0as.pages.dev&fp=chrome&host=g6zw28emu0as.pages.dev&path=%2Fstream%2FPANEL_ZEUS%2Fe5e81d100220#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29%20%287%29
-vless://50414e45-4c5f-5a45-5553-e71a32194301@104.21.43.13:443?path=%2Fstream%2FPANEL_ZEUS%2Fe71a32194301%2Floc-0&security=tls&encryption=none&host=49zbw8e1u7ps.samanlolom3.workers.dev&type=ws&insecure=0&fp=unsafe&allowInsecure=0&sni=49zbw8e1u7ps.samanlolom3.workers.dev#%E2%98%81%EF%B8%8F%20Cloudflare%202298
-vless://50414e45-4c5f-5a45-5553-ef859652a80e@104.20.17.127:443?security=tls&type=ws&path=/stream/TrexBridge/ef859652a80e&host=trex-panel-nubj0s.samifakor.workers.dev&packetEncoding=xudp&sni=trex-panel-nubj0s.samifakor.workers.dev&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_87%7C2.2MB%2Fs%7CM003-260806%2001
