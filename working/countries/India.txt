@@ -287,7 +287,6 @@ vless://af5eac96-e478-488a-bc8c-45269d7e8847@dorado.yokkastars.com:40443?securit
 vless://e99ba96d-dec8-42eb-be53-19e71eef7cab@5.253.42.164:40443?security=reality&encryption=none&pbk=g77ZJbm18JEotapmVRjaXi133MzkbhkU2lxhVeXx8zw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=68a8#IN  | @Raydikalx | 550CAF
 vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjlkYjRjNzA4LWFlZjgtNDM1OS04MjFiLTM4ZTQ3OTkwYmUwZCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0Ijo4MCwicHMiOiJJTiDwn4eu8J+HsyB8IEBSYXlkaWthbHggfCBFQTMxOEMiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOmZhbHNlLCJzbmkiOiIxNTIuNjcuOC4yMDUifQ==
 vless://5661d93b-d932-4afa-97d1-c2ac455644d3@139.59.58.120:31855?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | 52BCB7
-vless://88d86890-9120-4c1b-bf0b-dc4f8cdd8e3c@31.59.184.177:18177?flow=xtls-rprx-vision&fp=ios&pbk=-8VaWr6i8g4WcIeKt_t1FggZpP0maMwa7rRxXgk8DiI&security=reality&sid=e1ee0ec5&sni=www.samsung.com&type=tcp#IN  | @Raydikalx | F063F6
 vless://895a39fb-6c32-49af-b04d-efecc1f6c5fb@206.189.135.13:41856?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | ABA085
 vless://976191fd-e929-467e-98b4-1349f58907d5@139.59.46.188:37548?security=none&encryption=none&headerType=none&type=tcp#IN  | @Raydikalx | C5F7CB
 ss://YWVzLTEyOC1nY206MTYyNjI5ZDctY2IxNy00M2IxLTgyYzktZjljN2FlNmNiYTcw@82.180.146.173:30607#IN   SHADOWSOCKS-TCP-NTLS - Contabo Asia Private Limited  82.180.146.173
