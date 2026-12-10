@@ -107,7 +107,6 @@ ss://YWVzLTI1Ni1jZmI6VTZxbllSaGZ5RG1uOHNnbg==@185.135.86.173:9041#%F0%9F%87%B1%F
 ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@185.135.86.173:9040#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-7655
 ss://YWVzLTI1Ni1jZmI6VE4yWXFnaHhlRkRLWmZMVQ==@185.135.86.173:9037#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-7656
 ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@185.135.86.173:9031#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-7657
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?sni=96c7d0b7.ferrin.uk&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C1.1MB/s
 vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#Latvia%20Sia%20Veesp
 ss://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#Latvia%20Sia%20Veesp
 vmess://ewogICJ2IjogIjIiLAogICJwcyI6ICJAbHYycmF5bC1AbHYycmF5bEBsdjJyYXlsQGx2MnJheWxAbHYycmF5bEBsdjJyYXlsQGx2MnJheWxAbHYycmF5bEBsdjJyYXlsQGx2MnJheWxAbHYycmF5bEBsdjJyYXlsQGx2MnJheWxAbHYycmF5bEBsdjJyYXlsQGx2MnJheWxAbHYycmF5bEBsdjJyYXlsQGx2MnJheWwiLAogICJhZGQiOiAiYmFuZC5tYW5pODMuc2hvcCIsCiAgInBvcnQiOiA0MzM1NywKICAiaWQiOiAiZWRmYTBlYTQtZmUzNS00MTdlLWMwNjEtY2JhY2JiNDM5YTgzIiwKICAiYWlkIjogMCwKICAibmV0IjogInRjcCIsCiAgInR5cGUiOiAiaHR0cCIsCiAgInRscyI6ICJub25lIiwKICAicGF0aCI6ICIvIiwKICAiaG9zdCI6ICJUZWxld2ViaW9uLmNvbSIKfQ==
@@ -195,6 +194,7 @@ vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?mode=auto&path=%2F
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=/lv&security=tls&alpn=h2&encryption=none&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20054
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=/lv&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20055
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?security=tls&sni=96c7d0b7.ferrin.uk&type=xhttp&fp=chrome&alpn=h2&path=/lv#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C1.1MB/s
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?sni=96c7d0b7.ferrin.uk&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C1.1MB/s
 vless://9a597d68-6688-4046-bf24-a5a541e115e0@195.123.209.159:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU&security=reality&sid=f8d0271b4b5f9efc&sni=www.apple.com&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20074
 vless://b69cf773-da16-486e-afce-a45b94f998b3@203.18.98.163:8443?host=senflarelink-node-2ott2x.pages.dev&path=%2Fflow%3D&security=tls&sni=senflarelink-node-2ott2x.pages.dev&type=ws#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20080
 vless://b69cf773-da16-486e-afce-a45b94f998b3@46.8.233.177:8443?host=senflarelink-node-wj1gsa.pages.dev&path=%2Fflow%3Dfp%3Dchromefp%3Dchrome&security=tls&sni=senflarelink-node-wj1gsa.pages.dev&type=ws#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20081
@@ -1208,4 +1208,3 @@ ss://YWVzLTI1Ni1jZmI6VTZxbllSaGZ5RG1uOHNnbg==@185.135.86.173:9041#%F0%9F%87%B1%F
 ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@185.135.86.173:9040#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-8335
 ss://YWVzLTI1Ni1jZmI6VE4yWXFnaHhlRkRLWmZMVQ==@185.135.86.173:9037#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-8336
 ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@185.135.86.173:9031#%F0%9F%87%B1%F0%9F%87%BBLV-185.135.86.173-8337
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?&security=tls&fp=chrome&alpn=h2&sni=96c7d0b7.ferrin.uk&type=xhttp#LV_1%7C1.1MB%2Fs
