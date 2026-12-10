@@ -1,3 +1,13 @@
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@130.12.47.179:2053?type=ws&path=%252Ffp%253Dchrome&host=v1-24z.pages.dev&security=tls&sni=v1-24z.pages.dev&fp=chrome#4Nika-96b076378c
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@162.159.198.1:443?host=v6-95o.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v6-95o.pages.dev&type=ws#4Nika-77f7bce918
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@212.113.112.239:8443?fp=firefox&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws#4Jadi-82126f235b
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@31.76.127.59:443?encryption=none&security=tls&type=ws&sni=v9-eim.pages.dev#4Kian-d007f4bed1
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?fp=firefox&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws#4Kian-9734557cfa
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@83.147.14.62:8443?host=v3-duz.pages.dev&path=%2F&security=tls&sni=v3-duz.pages.dev&type=ws#4FreeIran-0923656275
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@83.147.14.62:8443?host=v3-duz.pages.dev&path=%2Ffp%3Dfirefox&security=tls&sni=v3-duz.pages.dev&type=ws#4Mohsen-b37961253f
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?fp=chrome&host=v2-eh2.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v2-eh2.pages.dev&type=ws#4Nika-b19200cbaf
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?fp=firefox&host=v2-eh2.pages.dev&path=%2F&security=tls&sni=v2-eh2.pages.dev&type=ws#4Mohsen-9c6b93f91e
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?host=v2-eh2.pages.dev&path=%2Ffp%3Dchromefp%3Dchrome&security=tls&sni=v2-eh2.pages.dev&type=ws#4FreeIran-66e209e02d
 vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.visa.com:2083?&security=tls&fp=chrome&sni=v4-77j.pages.dev&type=ws&headerType=none&host=v4-77j.pages.dev&path=%2F#4FreeIran-f53ebae650
 vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.visa.com:2083?fp=edge&host=v4-77j.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v4-77j.pages.dev&type=ws#4Jadi-928ec18388
 vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?fp=firefox&host=v7-e4v.pages.dev&path=%2F&security=tls&sni=v7-e4v.pages.dev&type=ws#4Kian-8bee62ae5a
@@ -9988,13 +9998,3 @@ vless://80ebaed5-abfa-4f0e-82dd-6afb4651bd9d@172.67.73.238:443?type=ws&encryptio
 vless://e5107ad1-c575-494e-ad44-3bafbb1779b1@104.21.83.62:8443?type=ws&encryption=none&flow=&host=pastiroo.pages.dev&path=mehdi%2F%3Fed%3D2560&security=tls&sni=pastiroo.pages.dev&alpn=h3%2Ch2%2Chttp%2F1.1&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1210083527
 vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@104.21.14.232:443?&security=tls&fp=chrome&sni=nuclear.us.kg&type=ws&headerType=none&host=nuclear.us.kg&path=%2Ffree%2F1.226.227.169%3A50001#CF%E4%B8%AD%E8%BD%AC_1210083528
 vless://71ed6628-5870-4d19-8a52-f2a3ba3d4898@162.159.152.177:443?type=ws&encryption=none&flow=&host=aaa.zhuk.us.kg&path=%2Fy...&security=tls&sni=aaa.zhuk.us.kg#CF%E4%B8%AD%E8%BD%AC_1210083529
-vless://a8b1d666-d3ba-4b17-90c4-ba7514c74f78@104.21.70.21:8080?encryption=none&security=none&sni=xstack.mahanfixe.workers.dev&type=ws&host=xstack.mahanfixe.workers.dev&path=%2Fxiron#CF%E4%B8%AD%E8%BD%AC_121008353
-vless://2e55e846-7737-4c07-af67-191e2727513c@172.64.88.168:8880?&type=ws&headerType=none&host=weathered-sunset-be54.407-d9d.workers.dev&path=%2Fpyip%3DProxyIP.US.CMLiussss.net#CF%E4%B8%AD%E8%BD%AC_1210083530
-vless://25efc727-e853-49ba-9609-3c20009d0e7a@104.18.13.229:2052?type=ws&encryption=none&flow=&host=winbiss-0tpka6-v1.winbiss.workers.dev&path=%2F%3Fed%3D2560#CF%E4%B8%AD%E8%BD%AC_1210083531
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.37.237:8443?&security=tls&fp=chrome&sni=t1s1.rittbo.kdns.fr&type=ws&headerType=none&host=t1s1.rittbo.kdns.fr&path=%2F#CF%E4%B8%AD%E8%BD%AC_1210083532
-vless://89b3cbba-e6ac-485a-9481-976a0415eab9@172.67.169.50:443?type=ws&encryption=none&flow=&host=ppAL03.cAy...&security=tls&sni=pPAl03.cAyNAn-dAedALus.wORkeRS.Dev#CF%E4%B8%AD%E8%BD%AC_1210083533
-vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.90.99:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1210083534
-vless://81f03cd3-8534-47ea-b544-2fc400000000@104.24.0.21:443?security=tls&type=ws&path=/sync&host=fiLe-iO-17d765-NHn.sTagInG-aPI-DD63EF.WORKerS.dEV&packetEncoding=xudp&sni=fiLE-Io-17D765-NHn.stAgING-apI-Dd63ef.wOrKeRS.DeV&fp=chrome&encryption=none#CF%E4%B8%AD%E8%BD%AC_1210083535
-vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.120.1:80?security=none&type=ws&host=us3.rtacg.com&path=#CF%E4%B8%AD%E8%BD%AC_1210083536
-vless://66969b2e-5e49-4750-9419-167d4bb64c07@104.18.8.246:443?&security=tls&fp=chrome&sni=wallweb11.wallwebc992h7.workers.dev&type=ws&headerType=none&host=wallweb11.wallwebc992h7.workers.dev&path=%2F#CF%E4%B8%AD%E8%BD%AC_1210083537
-vless://0799a47d-d446-4a20-8e75-441fa899fbb1@104.16.72.70:443?type=ws&encryption=none&flow=&host=unnes.ac.id.r3xxe.eu.cc&path=/id-pusat&security=tls&sni=unnes.ac.id.r3xxe.eu.cc&allowInsecure=1#CF%E4%B8%AD%E8%BD%AC_1210083538
