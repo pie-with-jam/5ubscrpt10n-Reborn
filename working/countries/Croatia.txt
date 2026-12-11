@@ -30,24 +30,21 @@ ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.64:989#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2001
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=chrome#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2010
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2011
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%202
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2021
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&fp=firefox&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2017
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=xudp&alpn=h2&sni=cloud-3ijg.sagereef.org&fp=firefox&encryption=none#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2009
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?type=grpc&security=tls&sni=cloud-3ijg.sagereef.org&allowInsecure=1#HR%20vless-2133038110
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=cloud-3ijg.sagereef.org#%F0%9F%87%AD%F0%9F%87%B7%20%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%20%28Croatia%29%20438%20-%20aceo
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%201
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2012
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2022
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&fp=firefox&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2018
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=xudp&alpn=h2&sni=pages-q2dd.sagereef.org&fp=firefox&encryption=none#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2007
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=chrome#%F0%9F%87%AD%F0%9F%87%B7%20%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%20%28Croatia%29%20421%20-%20aceo
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2019
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?type=grpc&security=tls&sni=shop-2pbd.sagereef.org&allowInsecure=1#HR%20vless-2129737740
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2013
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=pages-q2dd.sagereef.org#%F0%9F%87%AD%F0%9F%87%B7%20%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%20%28Croatia%29%20350%20-%20aceo
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=shop-2pbd.sagereef.org&alpn=h2&fp=chrome#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2014
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2015
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&sni=shop-2pbd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%203
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&sni=shop-2pbd.sagereef.org&fp=firefox&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2020
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=xudp&alpn=h2&sni=shop-2pbd.sagereef.org&fp=firefox&encryption=none#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2008
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%2016
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?type=grpc&security=tls#HR%20vless-2142019539
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=shop-2pbd.sagereef.org&fp=firefox#%F0%9F%87%AD%F0%9F%87%B7%20%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%20%28Croatia%29%20359%20-%20aceo
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#%F0%9F%87%AD%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-HR-1...%20%231
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=chrome#HR  | @Raydikalx | 8117EB
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR  | @Raydikalx | BAA37B
@@ -81,6 +78,9 @@ ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.64:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.64-8053
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.61-8054
 ss://YWVzLTEyOC1nY206Z2ZzYWdhZGhmcyYqaw@260323.1.0.l3.unclemanco.com:39182/?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3D2fce243671.download.windowsupdate.com#%F0%9F%87%AD%F0%9F%87%B7%20HR_53
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%201
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%202
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&sni=shop-2pbd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#%f0%9f%87%ad%f0%9f%87%b7%20HR%203
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#[openproxylist.com] vless-HR
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#[openproxylist.com] vless-HR
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?&security=tls&fp=firefox&alpn=h2&sni=cloud-3ijg.sagereef.org&type=grpc&serviceName=&mode=gun#%5Bwww.v2nodes.com%5D%20vless-HR-1...
