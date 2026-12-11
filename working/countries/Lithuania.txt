@@ -479,6 +479,7 @@ vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?encryption=
 vless://ede99a99-241d-4435-9c83-3dc6886afd85@217.69.167.214:43000?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9Tdu4aueAyXP09xWzjsvafcWiJgm6i5t_IyTy2D-L1c&security=reality&sid=1e1ce2f0&sni=217.69.167.214&type=tcp#LT  | @Raydikalx | 26D434
 vless://eeb27ef5-7c71-410c-9bfb-2de5775d633f@46.166.168.75:10443?mode=auto&path=/cdn/updates&security=reality&encryption=none&extra={#LT  | @Raydikalx | A65C6B
 vless://fd47216b-4217-4ec1-85b9-98304634a391@5.199.170.105:443?security=reality&encryption=none&pbk=xFUmqmEPEKyv-5ReppEM1oTkc04HQcBUfySH-EwPBlE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=6ba85179e30d4fc2#LT  | @Raydikalx | 55E849
+ss://YWVzLTI1Ni1jZmI6eTlWVVJ5TnpKV05SWUVHUQ@195.238.126.20:9008#LT  | @Raydikalx | 6FF8CD
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjdklJODVUclc2bjBPR3lmcEhWUzF1@45.87.175.154:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.87.175.154
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnREZSZTUydWlJdlZheHFQbHF3NDM5@45.87.175.199:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.87.175.199
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOGJ0OWZZMFFzTFM2ZUxuWFVlMFlt@45.158.171.9:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.158.171.9
