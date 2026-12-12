@@ -21,11 +21,11 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?alpn=h2&encryption
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR_1880_@Surfboardv2ray
 vless://8346adf1-76ff-41d6-8ca4-044c817a3ec9@5.181.2.112:7610?security=reality&sni=refersion.com&type=grpc&serviceName=mgrpcmn&fp=chrome&pbk=2wBPu3_o03KRu5ujEFZ9cgczdgiR2eLdJTo7ZfAAogo&sid=1923945e10a464a5# VL-GRPC-RLT  HR-5.181.2.112:7610
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=shop-2pbd.sagereef.org&alpn=h2&fp=firefox#%F0%9F%87%AD%F0%9F%87%B7%20%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%20%28Croatia%29%20306%20-%20aceo
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc# HR | 45.95.169.44
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR  | @Raydikalx | 8117EB
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR  | @Raydikalx | BAA37B
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#HR  | @Raydikalx | B8719B
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR  | @Raydikalx | C320D6
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc# HR | 45.95.169.44
 vless://497631c4-a1a4-0098-a86a-f42873473bb6@188.190.24.17:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=auto.quattro-tech.ru&fp=firefox&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&sid=43dcff53849b81e6&type=tcp&headerType=none#[12263][HR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.60:989#[11766][HR][0][SS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#[11768][HR][0][SS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
