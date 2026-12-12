@@ -136,7 +136,6 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&serviceNa
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@185.153.198.86:443?type=ws&security=tls&sni=shuma.ccwu.cc&fp=chrome&allowInsecure=1&host=shuma.ccwu.cc&path=%2F#%F0%9F%87%B2%F0%9F%87%A9_MD_%E6%91%A9%E5%B0%94%E5%A4%9A%E7%93%A6
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@185.153.198.86:443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9MD_1%7C420KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@185.153.198.86:443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9_MD_%E6%91%A9%E5%B0%94%E5%A4%9A%E7%93%A6
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#MD-@VPNine1
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none# MD | 85.133.228.198
 vless://11512726-b692-406f-ab49-7b28f44a8294@80.96.108.29:8443?encryption=none&security=reality&sni=md.gorobsub.com&fp=chrome&pbk=_LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg&sid=3242cfd7&type=xhttp&mode=auto&path=/ae1b809ceb77#MD  | @Raydikalx | F05907
 vless://943feda6-ff44-4bcf-aa57-e11125bb73a4@143.246.200.115:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&alpn=h2,http/1.1&fp=chrome#MD  | @Raydikalx | B228A2
@@ -145,7 +144,6 @@ vless://@narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&head
 vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?security=reality&encryption=none&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=it.nvidia.com&sid=aace430d#MD  | @Raydikalx | 8E8E61
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | BDC39E
 vless://943feda6-ff44-4bcf-aa57-e11125bb73a4@143.246.200.115:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#MD  | @Raydikalx | B228A2
-vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&type=tcp#MD  | @Raydikalx | 1D17D3
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 2B9AC3
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.123:8880?mode=gun&security=none&encryption=none&authority=%2F%3FJOIN---PLANB_PROXY&type=grpc#MD  | @Raydikalx | B2EE3B
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.189:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 1FCFF0
