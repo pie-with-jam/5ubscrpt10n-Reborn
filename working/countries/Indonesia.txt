@@ -225,9 +225,7 @@ vless://19b64e79-73b4-4478-bbfc-fb57737b94f8@45.198.96.210:443?security=reality&
 vless://86420b69-84f9-4726-ab17-fb0a7bc05d8f@31.58.191.93:443?mode=auto&path=/&security=reality&encryption=none&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&type=xhttp&sni=n4.fernstatic.com&sid=3b1a6acf74e481e7#ID_2162_@Surfboardv2ray
 vless://ad295072-0049-4981-a9aa-6314c43e87e5@31.58.191.93:443?mode=auto&path=/&security=reality&encryption=none&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&host=31.58.191.93&type=xhttp&sni=n4.fernstatic.com&sid=3b1a6acf74e481e7#ID_2650_@Surfboardv2ray
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.167.157:443#Channel id: @ShadowProxy66 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:443#Channel id: @ConfigV2RayNG 
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Channel id: @ConfigV2RayNG 
@@ -251,13 +249,32 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#Channel id: @ConfigV2RayNG
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#Channel id: @ConfigV2RayNG 
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#Channel id: @ConfigV2RayNG 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Channel id: @ConfigV2RayNG 
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#Channel id: @ShadowProxy66 
+ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#Channel id: @ConfigV2RayNG 
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#Channel id: @ConfigV2RayNG 
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=t21.emnode.top#Channel id: @ConfigV2RayNG 
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&spx=/v/7zpcygyz3dulk&type=grpc&serviceName=grpc&sni=passport.yandex.ru#Channel id: @ConfigV2RayNG 
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&spx=/v/7zpgq7humsv6y&type=grpc&serviceName=grpc&sni=passport.yandex.ru#Channel id: @ConfigV2RayNG 
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#Channel id: @ConfigV2RayNG 
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&spx=/&type=grpc&serviceName=grpc&sni=passport.yandex.ru#Channel id: @ConfigV2RayNG 
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Channel id: @ConfigV2RayNG 
+vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#Channel id: @ConfigV2RayNG 
+vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQ2hhbm5lbCBpZDogQENvbmZpZ1YyUmF5Tkcg8J+HuPCfh6oiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQ2hhbm5lbCBpZDogQENvbmZpZ1YyUmF5Tkcg8J+HpvCfh7kiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJDaGFubmVsIGlkOiBAQ29uZmlnVjJSYXlORyDwn4em8J+HuSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4QzV2YWxoT2Q4dmZ3YVRYVVNaNlp5YjBJcDM0bFJSNXo3UDhheg@103.160.63.199:31348#%3E%3E%40freeland8%3A%3AID
+vmess://eyJ2IjoiMiIsInBzIjoiSUQgXHVkODNjXHVkZGVlXHVkODNjXHVkZGU5IHwgQFJheWRpa2FseCB8IDU4REY2MiIsImFkZCI6IkNPYnBlRmt5anhOVVFDbncudi4zZG5zLnZpcCIsInBvcnQiOiI0NDMiLCJpZCI6ImI2NjRjYzM2LTQ4OTYtNDU0Yi1iYjljLTEzNzdjNzYxNzZkZSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJDT2JwZUZreWp4TlVRQ253LnYuM2Rucy52aXAiLCJwYXRoIjoiL3dzLXZtZXNzIiwidGxzIjoidGxzIiwic25pIjoiQ09icGVGa3lqeE5VUUNudy52LjNkbnMudmlwIn0=
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@edu.ruangguru.com:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_1%7C186KB%2Fs%7CB007-260618%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@172.67.176.157:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_2%7C253KB%2Fs%7CM003-260806%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.83.135:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_3%7C584KB%2Fs%7CM003-260806%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.70.21:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_4%7C381KB%2Fs%7CM003-260806%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@172.67.217.240:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_5%7C377KB%2Fs%7CM003-260806%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.33.59:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_6%7C563KB%2Fs%7CM002-260618%2001
+trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.25.82.149:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_7%7C126KB%2Fs%7CM002-260618%2001
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#Channel id: @ConfigV2RayNG 
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Channel id: @ConfigV2RayNG 
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#Channel id: @ConfigV2RayNG 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Channel id: @ConfigV2RayNG 
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#Channel id: @ConfigV2RayNG 
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=baza221.wba-pn.ru&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#Channel id: @ConfigV2RayNG 
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#Channel id: @ConfigV2RayNG 
@@ -270,21 +287,11 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?path=/&security=t
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel id: @ConfigV2RayNG 
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJDaGFubmVsIGlkOiBAQ29uZmlnVjJSYXlORyDwn4ev8J+HtSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6ImF1dG8iLCJ2IjoiMiIsInZjbiI6IiJ9
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiQ2hhbm5lbCBpZDogQENvbmZpZ1YyUmF5Tkcg8J+Hr/Cfh7UiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4QzV2YWxoT2Q4dmZ3YVRYVVNaNlp5YjBJcDM0bFJSNXo3UDhheg@103.160.63.199:31348#%3E%3E%40freeland8%3A%3AID
-vmess://eyJ2IjoiMiIsInBzIjoiSUQgXHVkODNjXHVkZGVlXHVkODNjXHVkZGU5IHwgQFJheWRpa2FseCB8IDU4REY2MiIsImFkZCI6IkNPYnBlRmt5anhOVVFDbncudi4zZG5zLnZpcCIsInBvcnQiOiI0NDMiLCJpZCI6ImI2NjRjYzM2LTQ4OTYtNDU0Yi1iYjljLTEzNzdjNzYxNzZkZSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJDT2JwZUZreWp4TlVRQ253LnYuM2Rucy52aXAiLCJwYXRoIjoiL3dzLXZtZXNzIiwidGxzIjoidGxzIiwic25pIjoiQ09icGVGa3lqeE5VUUNudy52LjNkbnMudmlwIn0=
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@edu.ruangguru.com:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_1%7C186KB%2Fs%7CB007-260618%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@172.67.176.157:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_2%7C253KB%2Fs%7CM003-260806%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.83.135:443?sni=id1.nathaya.web.id&allowInsecure=1&type=ws&path=/trojan&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9ID_3%7C584KB%2Fs%7CM003-260806%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.70.21:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_4%7C381KB%2Fs%7CM003-260806%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@172.67.217.240:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_5%7C377KB%2Fs%7CM003-260806%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.33.59:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_6%7C563KB%2Fs%7CM002-260618%2001
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.25.82.149:443?sni=id1.nathaya.web.id&type=ws&path=/trojan&fp=unsafe#%F0%9F%87%AE%F0%9F%87%A9ID_7%7C126KB%2Fs%7CM002-260618%2001
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4QzV2YWxoT2Q4dmZ3YVRYVVNaNlp5YjBJcDM0bFJSNXo3UDhheg@103.160.63.199:31348#ID  | @Raydikalx | 49126A
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5dHFoTWRJclRrZ1E0NlB2aHlBdE1I@92.112.126.90:443#ID  | @Raydikalx | FE15AB
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5dHFoTWRJclRrZ1E0NlB2aHlBdE1I@switcher-nick-croquet.freesocks.work:443#ID  | @Raydikalx | 27BFAA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3d3pWbjJabkhmcVlhNmw4RVdoM2VZ@92.112.126.90:443#ID  | @Raydikalx | 1B5E27
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3d3pWbjJabkhmcVlhNmw4RVdoM2VZ@switcher-nick-croquet.freesocks.work:443#ID  | @Raydikalx | 6029CD
-trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7412
 vless://0d6b5af6-17df-4bb1-af76-e524f00602a5@172.232.248.242:2321/?type=tcp&encryption=none#[2433][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321/?type=tcp&encryption=none&flow=#[4419][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://1a18e79a-ff9c-43b5-90e1-1c43561364f2@172.235.251.52:321?security=none&encryption=none&headerType=none&type=tcp#[4421][ID][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
