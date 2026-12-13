@@ -2753,7 +2753,6 @@ trojan://telegram-id-privatevpns@35.177.137.88:22222?security=tls&sni=trj.rollin
 trojan://MiTiVPN@151.101.56.255:443?security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---nl--s---mitivpn-2.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[744][GB][0][TROJAN][None][prrofile_purple][2026-09-27][2026-12-10 11:51]
 trojan://8mjHjiRVsOT5@3.10.143.243:16151?allowInsecure=0&sni=appsvs.shop#[508][GB][0][TROJAN][None][Hope_Net][2026-09-18][2026-12-10 11:51]
 trojan://MiTIVPN@151.101.56.7:443?path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FD-e2%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[692][GB][0][TROJAN][None][prrofile_purple][2026-09-20][2026-12-10 11:51]
-vmess://eyJhZGQiOiI4My4xNDcuMTkuMjQyIiwiYWlkIjowLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiZWMyM2FiYmEtZTZhZS0zOTVhLTg5ODYtMmJkMzlhMzc3YTc4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3hyYXkvdm1lc3MiLCJwb3J0IjoiODQ0OCIsInBzIjoiR0Ig8J+HrPCfh6cgfCBAUmF5ZGlrYWx4IHwgNjBGMzc0Iiwic25pIjoiZ29vZ2xlLmNvbSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0152
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.206-0171
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.194-0156
@@ -3604,8 +3603,6 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#GB  | @Raydikalx | 52653
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#GB  | @Raydikalx | 64C350
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#GB  | @Raydikalx | 4A01A8
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#GB  | @Raydikalx | BB1164
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#GB  | @Raydikalx | E32875
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.9:19999#GB  | @Raydikalx | FE6DDC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-at8730.shopingggg.ir:19999#GB  | @Raydikalx | 458107
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-gb2311.shopingggg.ir:19999#GB  | @Raydikalx | A8D340
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-gb7769.shopingggg.ir:19999#GB  | @Raydikalx | 24C847
@@ -3615,7 +3612,6 @@ vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443?encryption=none&flo
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp#GB  | @Raydikalx | 5F817C
 vless://d2304345-7659-41ed-8052-b7f188201553@p2real4.greewebservices.ir:1340?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#GB  | @Raydikalx | D6DAF9
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp#GB  | @Raydikalx | A47251
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?path=%2F&security=none&type=tcp#GB  | @Raydikalx | 91CD1C
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?fp=chrome&path=%2F&security=false&type=tcp#GB  | @Raydikalx | D7F319
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram%CE%B3%C3%A7%C3%B6v2ray_confiig&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#GB  | @Raydikalx | 05C849
 vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?path=%2Fvless%2F&security=none&encryption=none&type=ws&sni=---%40external_net---%40external_net---%40external_net---%40external_net---%40external_net#GB  | @Raydikalx | BE9464
@@ -8659,5 +8655,6 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443?#United%20Kingdom%20M247
 vmess://eyJ2IjpudWxsLCJwcyI6IvCfh6zwn4enIEdCIDEiLCJhZGQiOiIxNDIuMjAyLjUxLjQyIiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjpudWxsLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#[openproxylist.com] vless-GB
 vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?sni=node-uk.connectsuite.org&security=tls#[openproxylist.com] vless-GB
+vmess://eyJhZGQiOiI4My4xNDcuMTkuMjQyIiwiYWlkIjowLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiZWMyM2FiYmEtZTZhZS0zOTVhLTg5ODYtMmJkMzlhMzc3YTc4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3hyYXkvdm1lc3MiLCJwb3J0IjoiODQ0OCIsInBzIjoiR0Ig8J+HrPCfh6cgfCBAUmF5ZGlrYWx4IHwgNjBGMzc0Iiwic25pIjoiZ29vZ2xlLmNvbSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?&type=tcp&headerType=none&path=%2F#%F0%9F%87%AC%F0%9F%87%A7%20%5Bwww.v2nodes.com%5D%20vless-GB-1...
 vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?&security=tls&sni=node-uk.connectsuite.org&type=tcp&headerType=none&host=node-uk.connectsuite.org&path=%2F#%F0%9F%87%AC%F0%9F%87%A7%20%5Bwww.v2nodes.com%5D%20vless-GB-1...%20%231
