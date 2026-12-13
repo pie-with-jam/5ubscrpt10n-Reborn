@@ -578,9 +578,6 @@ vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?fp=edge&pbk=Axg7
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&type=tcp&packetEncoding=none&sni=db66aft.ch1.h1clayd.click&fp=firefox&sid=8e80a263986b5eac&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY#%F0%9F%87%A8%F0%9F%87%ADCH_1%7C1.3MB%2Fs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%ADCH_2%7C405KB%2Fs%7CA004-260618%20%5B33f8cf6051e9%5D
 vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=firefox&sid=e5bf7369f94cab43&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU#%F0%9F%87%A8%F0%9F%87%ADCH_1%7C76KB%2Fs%7CA004-260618%20%5Bc2666f3bab96%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ==@208.69.78.133:443# CH | 208.69.78.133
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.33:443?security=tls#%F0%9F%87%A8%F0%9F%87%ADCH-208.69.78.33-5690
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?security=tls&sni=ch3.skskks.top&type=xhttp&host=ch3.skskks.top&path=/xh&fp=firefox# CH | 185.103.164.69
 vless://423b1d79-08c4-403f-9d5e-c541f791b55f@31.76.4.103:443?security=reality&encryption=none&pbk=b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=eu-central.cendora.ru&sid=00bca5982f82d083#[10756][CH][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://ecee63a4-a4a9-4c77-a589-5142c4cddeae@94.156.203.153:29880?security=none&type=tcp&headerType=none&encryption=none#[40938][CH][0][VLESS][None][shopingv2ray][2023-11-17][2026-08-16 00:34]
 vless://8bbee7e0-2dae-4810-887d-f14d0c6085aa@184.tradeip.store:443?security=reality&encryption=none&pbk=aJZZHw8BiVQMsFDsMrujF5ah2uH2FOfXd_YhjmbiyCA&headerType=none&fp=chrome&spx=/cef185ec44fa75d&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=49#[23202][CH][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
@@ -1521,4 +1518,3 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.62.164:443#[5142][CH][0][SS][None]
 ss://YWVzLTEyOC1jZmI6c2hhZG93c29ja3M=@156.146.62.160:443#%F0%9F%87%A8%F0%9F%87%ADCH-156.146.62.160-5201
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4cDZxZHV5YTMzYnZsODYz@best.kovira2.ir:25026#/Switzerland
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprdnJvdjR2ZDRpc3piM2F3@koviraaa.kovira2.ir:25026#/Switzerland
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none#[openproxylist.com] vless-CH
