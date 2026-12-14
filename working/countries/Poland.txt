@@ -789,10 +789,10 @@ vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?security=reality&
 vless://f798a2c4-c51b-409d-b349-ca8455b36796@chopin.adaspoloandco.com:8443?path=/download.php&security=tls&encryption=none&insecure=0&host=chopin.adaspoloandco.com&type=ws&allowInsecure=0&sni=chopin.adaspoloandco.com#PL  | @Raydikalx | 5E6650
 vmess://eyJhZGQiOiI1NC4zNy4xMzEuMTI2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLndoYXRzYXBwLnNuYXBwLnRvcm9iLmJhc2FsYW0uaGVzYW5pZDguaXIuIiwiaWQiOiIwNTlmZGEzZS01Y2E5LTRmYmQtZGQ4OS0wMWNjNmQ0YmI1ZGQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJQTCDwn4e18J+HsSB8IEBSYXlkaWthbHggfCAzM0NCMTYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 vmess://eyJhZGQiOiJzNy5zZXJ2MDAuY29tIiwiaG9zdCI6IiIsImlkIjoiZDY1ZDAxYWItODAyMS00NzUzLWI3N2UtMWM3YzBmMDQ0ZTZmIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6IjMxMjA2IiwicHMiOiJQTCDwn4e18J+HsSB8IEBSYXlkaWthbHggfCA2Qjk1QkUiLCJzY3kiOiJhdXRvIiwidGxzIjoibm9uZSJ9
+ss://YWVzLTI1Ni1jZmI6N2hlUnFrUEczaGc0VW5SbQ@217.30.10.44:9099#PL  | @Raydikalx | C23C60
 ss://YWVzLTI1Ni1jZmI6YVFxSmJ0d0ZHY0NDYWVMMw@217.30.10.44:9063#PL  | @Raydikalx | A26EAB
 ss://YWVzLTI1Ni1jZmI6RkFkVXZNSlVxNXZEZ0tFcQ@217.30.10.44:9006#PL  | @Raydikalx | D3F100
 ss://YWVzLTI1Ni1jZmI6bUVOZnhURlFwUktLaDRBcw@217.30.10.44:9071#PL  | @Raydikalx | 3A7F31
-ss://YWVzLTI1Ni1jZmI6dGtoSFZ4eGZNMlFFckJXZQ@217.30.10.44:9062#PL  | @Raydikalx | 01F69B
 trojan://2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh@151.115.101.137:443?allowInsecure=1&sni=static.24ip.me&type=tcp#PL  | @Raydikalx | 5BCF56
 trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#PL  | @Raydikalx | F7DFE3
 trojan://GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1@151.115.101.142:443?allowInsecure=1&type=tcp#PL  | @Raydikalx | 1B7A4D
@@ -806,20 +806,19 @@ vless://6b8c81fc-a8a8-4888-b063-163b35eb93d5@rn.q1t.fun:443?alpn=h2%2Chttp%2F1.1
 vless://6b8c81fc-a8a8-4888-b063-163b35eb93d5@rn.q1t.fun:443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=rn.q1t.fun&type=raw#PL  | @Raydikalx | 8C4590
 vless://732ca4a6-a438-4bc0-a0b1-d03f31a4629d@pl.webasterix.com:443?fp=firefox&security=tls&sni=game707.nitecore-apps.com&type=tcp#PL  | @Raydikalx | 211868
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL  | @Raydikalx | E10012
-vless://7f595d0e-3400-40f3-b375-75dc9bc23f73@pl3.omgcloud.ru:443?flow=xtls-rprx-vision&fp=edge&pbk=PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM&security=reality&type=tcp#PL  | @Raydikalx | 95EC15
 vless://7f595d0e-3400-40f3-b375-75dc9bc23f73@pl3.omgcloud.ru:443?security=reality&encryption=none&pbk=PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM&headerType=&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=pl3.omgcloud.ru#PL  | @Raydikalx | 482CE0
 vless://9958519e-fd0b-4e73-8169-68d807f35c69@54.37.136.194:2053?pbk=pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8&security=reality&sid=c11f8da39d01266b&sni=www.apple.com&type=tcp#PL  | @Raydikalx | F459F7
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL  | @Raydikalx | 333B4B
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:2224?flow=xtls-rprx-vision&fp=randomized&pbk=YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0&security=reality&sid=cd&sni=www.nvidia.com&type=tcp#PL  | @Raydikalx | 87AD05
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?encryption=none&security=tls&type=grpc&sni=pl2.omgcloud.ru#PL  | @Raydikalx | A87BC9
 vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?mode=gun&security=reality&encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&fp=chrome&type=grpc&serviceName=7acacc2cc9d3&sni=cz2.jetstoreapp.ru&sid=8643513c64b7f35e#PL  | @Raydikalx | 5EE89D
-vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@94.183.167.132:443?flow=xtls-rprx-vision&fp=edge&pbk=avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE&security=reality&sni=pl.onlysima.com&type=tcp#PL  | @Raydikalx | 985EB0
 vless://cdfcd841-47f1-4002-a235-362538bc6e81@144.31.4.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY&security=reality&sid=6c6082a2223c1d03&sni=utukij.ultra-page.com&type=tcp#PL  | @Raydikalx | B636AC
+vless://d3fa843e-dcde-4759-9bd6-15db448a8edb@94.183.167.132:443?flow=xtls-rprx-vision&fp=edge&pbk=avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE&security=reality&sni=pl.onlysima.com&type=tcp#PL  | @Raydikalx | F59186
 vless://d7111544-b755-5ee9-9e1e-97faf99bc6a0@82.40.62.137:8443?security=reality&encryption=none&pbk=CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl.illusion-vpn.ru&sid=52c92aac1925af3b#PL  | @Raydikalx | A070DC
 vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=tcp#PL  | @Raydikalx | 2A6D0A
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.190.223:443?flow=xtls-rprx-vision&fp=firefox&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&security=reality&sid=2e3656d5425ca623&sni=lesson7.schoolpizorbz.xyz&type=tcp#PL  | @Raydikalx | 14E467
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=random&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&security=reality&sid=2e3656d5425ca623&type=tcp#PL  | @Raydikalx | 6A160A
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=random&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&security=reality&sid=2e3656d5425ca623&sni=lesson7.schoolpizorbz.xyz&type=tcp#PL  | @Raydikalx | 8534F4
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=chrome&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&security=reality&sid=2e3656d5425ca623&sni=lesson7.schoolpizorbz.xyz&type=tcp#PL  | @Raydikalx | 8534F4
 vless://fb079b64-bdad-4c31-804c-201f623c7d75@201.58.139.60:35443?security=reality&encryption=none&pbk=gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=plpl4354.skiki.pro&sid=e0209def94ae5fa0#PL  | @Raydikalx | FF68EF
 vless://9034468f-b93d-407f-bfc0-87a178ba5c8c@144.31.2.86:443?type=tcp&security=reality&sni=google.com&fp=chrome&flow=xtls-rprx-vision&pbk=PuHKrJNt4shNVTNZ_leD7SmOI0QhxJ9SVnkV70i1xho&sid=cbdfef7f3ede2072#PL   VLESS-TCP-RLT - H2nexus Ltd  144.31.2.86
 vless://65f98bdd-b437-4d7e-8bba-8ab70cc8ff37@91.108.250.245:4444?type=grpc&security=reality&sni=github.com&fp=chrome&pbk=5XB_N3ATilH-6tp_MXht-84_y5YaJnx_Z7MbuY2otHE&sid=aa7e96542880027a#PL   VLESS-GRPC-RLT - Regxa Company for Information Technology Ltd  91.108.250.245
