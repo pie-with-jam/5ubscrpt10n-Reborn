@@ -345,7 +345,6 @@ vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CFI&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | 1EAE02
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision-udp443&sni=6b128932-v4.cervantes.org.uk#KZ  | @Raydikalx | 0ED005
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | 931A1F
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.221:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | C30DAC
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | 67AD1C
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | 128BCB
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ  | @Raydikalx | 3018CF
