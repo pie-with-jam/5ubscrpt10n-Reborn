@@ -1,23 +1,3 @@
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19243?security=tls# b2n.ir/v2ray-configs | 148
-trojan://telegram-id-privatevpns@35.180.36.215:22222?security=tls&sni=trj.rollingnext.co.uk# b2n.ir/v2ray-configs | 420
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@jp08a.roc-taiwan.org.ua:65018?security=tls# b2n.ir/v2ray-configs | 309
-trojan://0f098bb2-9fad-3cc3-8acf-2a3268c1eb27@hn.xiaohouzi.club:18432?security=tls&sni=hn.xiaohouzi.club# b2n.ir/v2ray-configs | 45
-trojan://4d706727-996f-4427-930d-60f3bd414cf9@cnamemk.ciscocdn1.live:443?security=tls&sni=c2mk.ciscocdn1.live&type=ws&path=/rDCYQta83d0oPABKBhcIX&Host=c2mk.ciscocdn1.live# b2n.ir/v2ray-configs | 946
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?security=tls# b2n.ir/v2ray-configs | 881
-trojan://0f098bb2-9fad-3cc3-8acf-2a3268c1eb27@hn.xiaohouzi.club:48434?security=tls&sni=$ajpn04.xiaohouzi.club# b2n.ir/v2ray-configs | 55
-trojan://ON38567014@13.38.35.46:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=lucky-marmot.rooster465.autos# b2n.ir/v2ray-configs | 199
-trojan://xxoo@138.197.5.103:443?security=tls&sni=telewebion.com# b2n.ir/v2ray-configs | 733
-trojan://b490740312aedb5f9f6b84c7aebd08c0@18.183.93.55:38937?security=tls&sni=www.nintendogames.net# b2n.ir/v2ray-configs | 109
-trojan://gcuCpQfaiVeDBdWG@211.76.176.98:19128?allowInsecure=1&sni=yazhou10.dynu.net# b2n.ir/v2ray-configs | 561
-trojan://telegram-id-directvpn@13.48.105.114:22222?security=tls&sni=trj.rollingnext.co.uk# b2n.ir/v2ray-configs | 635
-trojan://c206d543-023d-46cc-9d5a-1f0f2fc16323@188.164.248.122:443?security=tls&type=ws&sni=space.byu.id.yxls.eu.cc&path=/in-pdr# b2n.ir/v2ray-configs | 325
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10823?security=tls# b2n.ir/v2ray-configs | 3
-trojan://OD90375861@87.121.33.171:443?security=tls&sni=selected-bison.rooster465.autos# b2n.ir/v2ray-configs | 787
-trojan://c206d543-023d-46cc-9d5a-1f0f2fc16323@188.164.248.122:443?allowInsecure=0&sni=space.byu.id.yxls.eu.cc&ws=1&wspath=%2Fin-pdr# b2n.ir/v2ray-configs | 426
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@210.0.158.220:28443?security=tls# b2n.ir/v2ray-configs | 439
-trojan://KV63147582@game-firefly.rooster465.autos:443?security=tls# b2n.ir/v2ray-configs | 746
-trojan://4d111af8-5078-37e0-a583-34155f60b32c@152.70.143.228:44302?security=tls# b2n.ir/v2ray-configs | 965
-trojan://d1960ba9f0f6353353994fa844cf817b@43.207.96.164:6357?allowInsecure=1&sni=www.nintendogames.net# b2n.ir/v2ray-configs | 684
 trojan://mainssh-ddoejfv14@140.82.38.103:443?security=tls&sni=frtgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc# b2n.ir/v2ray-configs | 995
 trojan://d1960ba9f0f6353353994fa844cf817b@43.207.96.164:49277?allowInsecure=0&sni=www.nintendogames.net# b2n.ir/v2ray-configs | 947
 trojan://0f098bb2-9fad-3cc3-8acf-2a3268c1eb27@iplc.xiaohouzi.club:20018?security=tls&sni=$iplc.xiaohouzi.club# b2n.ir/v2ray-configs | 428
@@ -9998,3 +9978,23 @@ trojan://IQ68037294@pl.levikogjgfdd.ir:443?security=tls&insecure=0&headerType=no
 trojan://IQ68037294@pl.levikogjgfdd.ir:443?security=tls&headerType=none&fp=chrome&type=tcp&sni=optimal-urchin.rooster465.autos#@Vip_Security join us - 156
 trojan://IQ68037294@optimal-urchin.rooster465.autos:443#@Vip_Security join us - 155
 trojan://IQ68037294@immortal-woodcock.rooster465.autos:443#@Vip_Security join us - 154
+trojan://IQ68037294@humane-hawk.rooster465.autos:443?allowInsecure=1#@Vip_Security join us - 153
+trojan://IQ68037294@dear-ferret.rooster465.autos:443#@Vip_Security join us - 152
+trojan://IQ68037294@casual-stallion.rooster465.autos:443#@Vip_Security join us - 151
+trojan://IQ68037294@89.39.70.49:443?sni=eager-louse.rooster465.autos#@Vip_Security join us - 150
+trojan://IQ68037294@81.28.13.9:443?sni=prepared-turkey.rooster465.autos#@Vip_Security join us - 149
+trojan://IQ68037294@62.112.222.60:443?sni=dear-ferret.rooster465.autos#@Vip_Security join us - 148
+trojan://IQ68037294@62.112.222.27:443?fp=chrome&sni=optimal-urchin.rooster465.autos#@Vip_Security join us - 147
+trojan://IQ68037294@62.112.222.236:443?fp=chrome&sni=eternal-swift.rooster465.autos#@Vip_Security join us - 146
+trojan://IQ68037294@62.112.222.200:443?fp=chrome&sni=helped-buck.rooster465.autos#@Vip_Security join us - 145
+trojan://IQ68037294@62.112.222.145:443?fp=chrome&sni=patient-gannet.rooster465.autos#@Vip_Security join us - 144
+trojan://IQ68037294@62.112.222.127:443?fp=chrome&sni=polite-martin.rooster465.autos#@Vip_Security join us - 143
+trojan://IQ68037294@45.135.228.211:443?sni=endless-kiwi.rooster465.autos#@Vip_Security join us - 142
+trojan://IQ68037294@45.135.228.169:443?sni=fun-salmon.rooster465.autos#@Vip_Security join us - 141
+trojan://IQ68037294@35.180.10.212:443?sni=firm-warthog.rooster465.autos#@Vip_Security join us - 140
+trojan://IQ68037294@193.169.239.162:443?fp=chrome&sni=distinct-ibex.rooster465.autos#@Vip_Security join us - 139
+trojan://IQ68037294@185.244.208.64:443?sni=desired-tahr.rooster465.autos#@Vip_Security join us - 138
+trojan://IQ68037294@13.39.89.72:443?sni=definite-giraffe.rooster465.autos#@Vip_Security join us - 137
+trojan://IQ68037294@13.39.161.149:443?fp=chrome&sni=humane-bird.rooster465.autos#@Vip_Security join us - 136
+trojan://79745894-044c-3298-a893-bbfcb6b24a2c@pull-cache-lu01.xyx-xylo.com:19702?allowInsecure=1&sni=8-132-175-74.nhost.00cdn.com#@Vip_Security join us - 94
+trojan://------------BanV2ray-----------@37.156.45.60:2426?mode=gun&security=reality&pbk=TbFPp3kXrmos-f7Cfpm21TZcFtAEJwsF_G9CABhIlUc&fp=firefox&spx=%2F4de517c4e954d88&type=grpc&sni=world.yahoo.com%3A443&sid=db#@Vip_Security join us - 31
