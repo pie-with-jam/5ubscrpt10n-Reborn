@@ -110,7 +110,6 @@ vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&securi
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.123:8880?mode=gun&security=none&encryption=none&authority=%2F%3FJOIN---PLANB_PROXY&type=grpc#MD  | @Raydikalx | B2EE3B
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.189:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 1FCFF0
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.223:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 264312
-vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?sni=it.nvidia.com&encryption=none&sid=aace430d&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&flow=xtls-rprx-vision&fp=firefox&security=reality&headerType=none&type=tcp#MD  | @Raydikalx | 8E8E61
 vless://2eadb97f-bba4-4471-8d55-bd461525a2dc@193.36.38.222:443?security=tls&type=ws&path=%2F&host=eded-52n.pages.dev&sni=eded-52n.pages.dev&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9MD_1%7C1.7MB%2Fs
 vless://2eadb97f-bba4-4471-8d55-bd461525a2dc@193.36.38.17:443?security=tls&type=ws&path=%2F&host=eded-52n.pages.dev&sni=eded-52n.pages.dev&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9MD_2%7C1.4MB%2Fs
 vless://dd92c4f8-be88-4c61-84eb-d261f798071e@185.234.57.207:443?type=tcp&security=reality&sni=teamdocs.su&fp=chrome&flow=xtls-rprx-vision&pbk=Yu1_Agl1_bJb298G9ukjGuvfksVTUs1X7laYJ3VqwwQ&sid=b5e0cd9ca194c0a5#MD   VLESS-TCP-RLT - Pq Hosting Plus S.r.l.  185.234.57.207
