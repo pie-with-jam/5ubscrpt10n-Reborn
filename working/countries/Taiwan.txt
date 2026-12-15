@@ -205,7 +205,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA
 vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:47396?security=reality&sni=swdist.apple.com&type=tcp&flow=xtls-rprx-vision&fp=chrome&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#TW  | @Raydikalx | 03F960
 vless://c1c04450-bf71-4049-ad0c-9cf6d94d9f1f@59.125.69.22:443?security=tls&fp=chrome&sni=tse1.mm.bing.net&type=ws&headerType=none&host=tse1.mm.bing.net&path=/81574b6b-c9d7-44a0-b83d-dad56e8cb530#TW  | @Raydikalx | A00F2F
 vless://eb8c97f7-a154-4442-91b0-54c0d055ad0b@83.147.13.74:8443?security=reality&type=tcp&packetEncoding=xudp&sni=github.githubassets.com&fp=chrome&sid=4ad2e4e660550e43&pbk=4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA#TW  | @Raydikalx | 476527
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@140.115.53.51:443?host=senflarelink-node-p46avr.pages.dev&path=%2F&security=tls&sni=senflarelink-node-p46avr.pages.dev&type=ws#TW  | @Raydikalx | 9E53D2
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@140.115.53.51:443?fp=chrome&host=senflarelink-node-p46avr.pages.dev&path=%2F&security=tls&sni=senflarelink-node-p46avr.pages.dev&type=ws#TW  | @Raydikalx | 9E53D2
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@140.115.53.51:443?host=senflarelink-node-p46avr.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=senflarelink-node-p46avr.pages.dev&type=ws#TW  | @Raydikalx | FE8958
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@223.165.4.173:989#TW   SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc  223.165.4.173
 vmess://eyJ2IjoiMiIsInBzIjoiVFcgXHVkODNjXHVkZGY5XHVkODNjXHVkZGZjIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gRGF0YSBDb21tdW5pY2F0aW9uIEJ1c2luZXNzIEdyb3VwIFx1MjUwNyAzNi4yMzUuMTM1LjEwMiIsImFkZCI6ImFraDEuYWxpYmFiYWFwaTYuY29tIiwicG9ydCI6MTQ2MTAsImlkIjoiYTJmMzM2MDAtN2ZmMS00NmM0LWFiYzktN2RlYjg0M2U4OGEzIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJwYXRoIjoiLzVlNjBiZTRmLyJ9
@@ -1163,5 +1163,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiMWFlMGZjZS05MzQwLTRmMmUtODgyZC1mZGIyMjE4ZTJlMmI=@61.231.49.122:50099#%f0%9f%87%b9%f0%9f%87%bc%20TW%201
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiMWFlMGZjZS05MzQwLTRmMmUtODgyZC1mZGIyMjE4ZTJlMmI=@61.231.49.122:50099# TW | 61.231.49.122
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@118.166.9.114:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-572hnr.pages.dev&type=ws&headerType=none&host=senflarelink-node-572hnr.pages.dev&path=%2F#[openproxylist.com] vless-TW
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@140.115.53.51:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-p46avr.pages.dev&type=ws&headerType=none&host=senflarelink-node-p46avr.pages.dev&path=%2F#[openproxylist.com] vless-TW
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27150?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A8%F0%9F%87%B3%20%5Bwww.v2nodes.com%5D%20trojan-TW-...
