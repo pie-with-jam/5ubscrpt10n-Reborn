@@ -1000,11 +1000,6 @@ vless://c18b978e-1c4e-415c-8bea-07942b563a64@45.202.254.133:443?security=tls&typ
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@46.250.250.48:8443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_66%7C295KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@35.72.179.15:443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5_JP_%E6%97%A5%E6%9C%AC
 vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D
-vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D
-vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=qq#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP-@VPNine1
-vmess://eyJhZGQiOiAiMTcyLjExMS4xNDYuNjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiem9vbS51cyIsICJpZCI6ICIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MvIiwgInBjcyI6ICIiLCAicG9ydCI6ICI4MCIsICJwcyI6ICLwn4ev8J+HtUpQXzE3X0BTdXJmYm9hcmR2MnJheSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
-trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27160?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20trojan-JP-...
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5# JP | 23.175.24.78
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4ev8J+HtSBKUCB8IDE3Mi4xMTEuMTQ2LjY0Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg@168.138.205.100:53758#JP  | @Raydikalx | 1A14DC
@@ -1118,7 +1113,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP  | @Raydikalx | A6BF46
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP  | @Raydikalx | 4AAAE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.154.126:5555#JP  | @Raydikalx | EE41A8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP  | @Raydikalx | 715FDC
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#JP  | @Raydikalx | 6A3E30
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#JP  | @Raydikalx | 2EC390
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#JP  | @Raydikalx | 389011
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#JP  | @Raydikalx | 0DF4EE
@@ -1139,7 +1133,7 @@ vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vi
 vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&fp=firefox&host=www.apple.com&path=%2F&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 40A9A4
 vless://6e2d24ab-a0c7-4913-88f3-34d4ef83adc2@154.31.112.237:26418?path=%2F%40Marisa_kristi&security=tls&encryption=none&insecure=0&host=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev#JP  | @Raydikalx | 998951
 vless://73b158d1-ee95-4970-ab37-aa2609612e9f@45.63.127.213:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA&security=reality&sid=b68f7194&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | FDCD41
-vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 358E73
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 358E73
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CJP&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | CD5550
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=raw#JP  | @Raydikalx | 8C2DB5
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 6633AA
@@ -1152,10 +1146,11 @@ vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&
 vless://d9ccfc03-5cc9-4393-86c5-59e0ae681cf0@154.31.112.237:26418?path=%2F%40Marisa_kristi&security=tls&encryption=none&insecure=0&host=2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev#JP  | @Raydikalx | 410DD8
 vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?fp=chrome&path=%2Fws&pbk=HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ&security=reality&sid=04bc2d25&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 635486
 vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ&security=reality&sid=04bc2d25&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 487073
-vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=firefox&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP  | @Raydikalx | 3C1FC6
+vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=chrome&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP  | @Raydikalx | 3C1FC6
 vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=ios&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP  | @Raydikalx | E81F90
 vless://31904E3E-F57B-41D1-BDB2-CB6D3A496232@jp5-r.link-t7.com:10035?security=reality&type=grpc&mode=gun&serviceName=update&sni=s0.awsstatic.com&fp=chrome&sid=686c0ef0&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.0MB%2Fs
 ss://YWVzLTI1Ni1jZmI6N2VhZGM2ZGJlMmFl@121.46.230.137:65443#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C5.9MB%2Fs
+vmess://eyJhZGQiOiAiMTcyLjExMS4xNDYuNjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiem9vbS51cyIsICJpZCI6ICIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MvIiwgInBjcyI6ICIiLCAicG9ydCI6ICI4MCIsICJwcyI6ICLwn4ev8J+HtUpQXzE3X0BTdXJmYm9hcmR2MnJheSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
 trojan://BxceQaOe@13.113.192.229:2595?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.113.192.229
 trojan://BxceQaOe@13.192.163.115:381?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.192.163.115
 trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?sni=kuame.missionsec.us&peer=kuame.missionsec.us&security=tls#JP   TROJAN-TCP-TLS - Klayer LLC  93.93.246.88
