@@ -104,7 +104,7 @@ vless://c18b978e-1c4e-415c-8bea-07942b563a64@185.153.198.86:443?encryption=none&
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none# MD | 85.133.228.198
 vless://11512726-b692-406f-ab49-7b28f44a8294@80.96.108.29:8443?encryption=none&security=reality&sni=md.gorobsub.com&fp=chrome&pbk=_LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg&sid=3242cfd7&type=xhttp&mode=auto&path=/ae1b809ceb77#MD  | @Raydikalx | F05907
 vless://@narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | 9172E1
-vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?security=reality&encryption=none&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=it.nvidia.com&sid=aace430d#MD  | @Raydikalx | 8E8E61
+vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?security=reality&encryption=none&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=it.nvidia.com&sid=aace430d#MD  | @Raydikalx | 8E8E61
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | BDC39E
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#MD  | @Raydikalx | 34979C
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 2B9AC3
