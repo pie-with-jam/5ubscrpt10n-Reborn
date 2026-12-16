@@ -294,17 +294,15 @@ vless://fd47216b-4217-4ec1-85b9-98304634a391@5.199.170.105:443?security=reality&
 vless://bdd00939-26be-4c99-9f4f-2a94df83a9c6@84.32.84.33:443?security=reality&flow=xtls-rprx-vision&sni=cdn.discordapp.com&type=tcp&fp=chrome&pbk=hNVOQ6YXqVOT71Fe-dptYmqMBDHsGE_LYu6mipfgExU&sid=cb69dab2&alpn=http/1.1# VL-TCP-RLT  LT-84.32.84.33:443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxUld3WGh3ZkFCNWdBRW96VTRHMlBn@45.87.175.199:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.199-0965
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKMUludVU2UVJUNUpPaDFtUWZralUy@144.31.243.2:16015#%3E%3E%40configV2rayNG%3A%3ALT
-ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ@195.238.126.20:9086#%F0%9F%87%B1%F0%9F%87%B9LT_2%7C1000KB%2Fs%7CM003-260806%20%5B2ede309cc531%5D
 ss://YWVzLTI1Ni1jZmI6SkNKcGJSYlFaTnc5WEZaRw==@195.238.126.20:9078#LT%F0%9F%87%B1%F0%9F%87%B9+%7C+195.238.126.20-9078+%7C+130.86ms
-ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA@195.238.126.20:9045#%F0%9F%87%B1%F0%9F%87%B9LT_1%7C811KB%2Fs%7CA004-260618%20%5Bcf4e751be7eb%5D
-ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ@195.238.126.20:9011#%F0%9F%87%B1%F0%9F%87%B9LT_3%7C86KB%2Fs%7CM003-260806%20%5B221f55596f87%5D
-ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ@195.238.126.20:9002#%F0%9F%87%B1%F0%9F%87%B9LT_4%7C209KB%2Fs%7CB004-260618%20%5B7269e061d4fa%5D
-ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg@195.238.126.20:9068#%F0%9F%87%B1%F0%9F%87%B9LT_5%7C961KB%2Fs%7CB007-260618%20%5B004827458b61%5D
+ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ@195.238.126.20:9011#%F0%9F%87%B1%F0%9F%87%B9LT_2%7C834KB%2Fs%7CM003-260806%20%5B221f55596f87%5D
+ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg@195.238.126.20:9068#%F0%9F%87%B1%F0%9F%87%B9LT_1%7C274KB%2Fs%7CB007-260618%20%5B004827458b61%5D
+ss://YWVzLTI1Ni1jZmI6cVlFTjVIWDRKS2VWQ2RFQw@195.238.126.84:9039#%F0%9F%87%B1%F0%9F%87%B9LT_3%7C262KB%2Fs%7CC002-260622%20%5B5d2f6e981932%5D
 ss://YWVzLTI1Ni1jZmI6eGF1cE1VdmhwdHd4ZERVZw==@195.238.126.20:9012#LT%F0%9F%87%B1%F0%9F%87%B9+%7C+195.238.126.20-9012+%7C+129.21ms
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#%F0%9F%87%B1%F0%9F%87%B9LT_9%7C220KB%2Fs%7CF003-260618%20%5Bd95a51255d60%5D
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B%20%28Lithuania%29%20393%20-%20aceo
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?security=reality&type=tcp&packetEncoding=none&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo#%F0%9F%87%B1%F0%9F%87%B9LT_10%7C149KB%2Fs%7CR002-260618%20%5B6216905c11b6%5D
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#%F0%9F%87%B1%F0%9F%87%B9LT_6%7C214KB%2Fs%7CM003-260806%20%5B8844525d0233%5D
+vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@ac41bet.lt1.hopnode.icu:443?security=reality&type=raw&packetEncoding=xudp&sni=ac41bet.lt1.hopnode.icu&fp=chrome&sid=392a64e80208ccbf&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI#%F0%9F%87%B1%F0%9F%87%B9LT_4%7C298KB%2Fs%7CA004-260618%20%5B31f6f9a34dad%5D
 ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg==@195.238.126.20:9068#%F0%9F%87%B1%F0%9F%87%B9LT_1%7C274KB%2Fs%7CB007-260618
 ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%F0%9F%87%B1%F0%9F%87%B9LT_2%7C834KB%2Fs%7CM003-260806
 ss://YWVzLTI1Ni1jZmI6cVlFTjVIWDRKS2VWQ2RFQw==@195.238.126.84:9039#%F0%9F%87%B1%F0%9F%87%B9LT_3%7C262KB%2Fs%7CC002-260622
@@ -347,6 +345,8 @@ vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=re
 vless://c545160d-48fb-2a68-c03c-e59973f828c1@asau-nl.happy-cozy.com:443?mode=gun&security=reality&encryption=none&pbk=g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM&fp=chrome&type=grpc&serviceName=api&sni=ufw.org&sid=692e043e7788#LT  | @Raydikalx | 0CF74F
 vless://c545160d-48fb-2a68-c03c-e59973f828c1@v79qx52zqm.nextcloud.slowcozy.app:443?security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=v79qx52zqm.nextcloud.slowcozy.app&sid=595704f74eb6#LT  | @Raydikalx | 493189
 vless://fd47216b-4217-4ec1-85b9-98304634a391@5.199.170.105:443?security=reality&encryption=none&pbk=xFUmqmEPEKyv-5ReppEM1oTkc04HQcBUfySH-EwPBlE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amd.com&sid=6ba85179e30d4fc2#LT  | @Raydikalx | 55E849
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#LT  | @Raydikalx | 085403
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT  | @Raydikalx | 55087C
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjdklJODVUclc2bjBPR3lmcEhWUzF1@45.87.175.154:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.87.175.154
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnREZSZTUydWlJdlZheHFQbHF3NDM5@45.87.175.199:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.87.175.199
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOGJ0OWZZMFFzTFM2ZUxuWFVlMFlt@45.158.171.9:8080#LT   SHADOWSOCKS-TCP-NTLS - Greenhost BV  45.158.171.9
@@ -365,7 +365,13 @@ ss://YWVzLTI1Ni1jZmI6eTlWVVJ5TnpKV05SWUVHUQ@195.238.126.20:9008#%F0%9F%87%B1%F0%
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#%F0%9F%87%B1%F0%9F%87%B9LT_11%7C190KB%2Fs%7CM003-260806%20%5B8844525d0233%5D
 vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@88.216.127.89:443?security=tls&type=tcp&packetEncoding=xudp&sni=app.streamru19.net&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B1%F0%9F%87%B9LT_13%7C1.3MB%2Fs%7CA004-260618%20%5B8f26145e40bc%5D
 ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA@195.238.126.20:9045#%F0%9F%87%B1%F0%9F%87%B9LT_8%7C799KB%2Fs%7CA004-260618%20%5Bcf4e751be7eb%5D
+ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg@195.238.126.20:9068#%F0%9F%87%B1%F0%9F%87%B9LT_5%7C961KB%2Fs%7CB007-260618%20%5B004827458b61%5D
+ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ@195.238.126.20:9011#%F0%9F%87%B1%F0%9F%87%B9LT_3%7C86KB%2Fs%7CM003-260806%20%5B221f55596f87%5D
+ss://YWVzLTI1Ni1jZmI6MzdaNFRGQ1loZnhjcGM5UQ@195.238.126.20:9086#%F0%9F%87%B1%F0%9F%87%B9LT_2%7C1000KB%2Fs%7CM003-260806%20%5B2ede309cc531%5D
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&type=tcp&packetEncoding=none&sni=bdc5a0t.lt4.h1clayd.click&fp=chrome&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo#%F0%9F%87%B1%F0%9F%87%B9LT_7%7C139KB%2Fs%7CR002-260618%20%5B6d2eec5c065b%5D
+ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ@195.238.126.20:9002#%F0%9F%87%B1%F0%9F%87%B9LT_4%7C209KB%2Fs%7CB004-260618%20%5B7269e061d4fa%5D
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#%F0%9F%87%B1%F0%9F%87%B9LT_6%7C214KB%2Fs%7CM003-260806%20%5B8844525d0233%5D
+ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA@195.238.126.20:9045#%F0%9F%87%B1%F0%9F%87%B9LT_1%7C811KB%2Fs%7CA004-260618%20%5Bcf4e751be7eb%5D
 vless://c7e9c591-2764-423a-afca-efbd010fd396@185.237.185.182:2053?fp=chrome&host=forfreeuse.rtqa.ru&path=%2F&security=tls&sni=forfreeuse.rtqa.ru&type=ws#[33357][LT][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://3e7cede4-721a-4807-b0a2-5fe6586af907@45.194.10.137:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=storage.yandex.net&fp=chrome&security=reality&pbk=L3X1eh1Jq_6PKJ6LlwjgiWq0XNaDOqCVKgIElJ5nkVA&sid=2cfb5a0ae8ab0cb0#[9843][LT][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://27dcb3a9-c82d-4628-a8c4-bae39e6cb4f4@88.119.176.146:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=RP93KQEzBP7wvvhwYy5c87IiQbV6xnsx7XgJpajevTA&sid=bc599ecdd54c1b3f&sni=unas.denegnet.cc#[6221][LT][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
