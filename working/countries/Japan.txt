@@ -18,15 +18,15 @@ vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxs
 vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEYyNjgzRSIsImFkZCI6IjE2MS4zMy4yMC4yNTUiLCJwb3J0Ijo4ODgwLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiMTYxLjMzLjIwLjI1NSIsImFscG4iOm51bGwsInBhdGgiOiJlMDg1NjUwOC1kNjkzLTQ1MGEtYTA5OS00NTUwOTFkYzRmMjUtdm0iLCJ0bHMiOiJub25lIiwic25pIjpudWxsLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEYyNjgzRSJ9
 vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBFNEUzMUIiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1LXZtIiwicG9ydCI6ODg4MCwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBFNEUzMUIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA5OEE0ODkiLCJuZXQiOiJ3cyIsInBhdGgiOiJlMDg1NjUwOC1kNjkzLTQ1MGEtYTA5OS00NTUwOTFkYzRmMjUtdm0iLCJwY3MiOiIiLCJwb3J0Ijo4ODgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDk4QTQ4OSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBGNTY0MjkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgRjU2NDI5In0=
+vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgOUYxRTgxIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgRjU2NDI5IiwiYWRkIjoiMTYzLjguNDQuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgREY5RkE5IiwiYWRkIjoiMTY4LjExMC4yMS41NiIsInBvcnQiOiIxMjM1NiIsImlkIjoiMWUxMzIzM2QtY2ZmYi00Njc0LWI2OTEtMzFlMjdlOWE1MGI0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii8xZTEzMjMzZC1jZmZiLTQ2NzQtYjY5MS0zMWUyN2U5YTUwYjQtdm0ifQ==
 vmess://eyJhZGQiOiIxNjguMTEwLjYwLjEwNCIsImlkIjoiYWQ0NWY4ZjYtMGYwYS00Y2M0LWI5MDctYzQ1ODI0MDdkYzk0IiwicG9ydCI6IjE4MTEyIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBFNDAzNDIifQ==
 vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEY3OUUxRiIsImFkZCI6IjE2OC4xMTAuNjAuMTA0IiwicG9ydCI6MTgxMTIsImlkIjoiYWQ0NWY4ZjYtMGYwYS00Y2M0LWI5MDctYzQ1ODI0MDdkYzk0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0Ijoib2MuaW1mdW4uZnVuIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJub25lIiwic25pIjpudWxsLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEY3OUUxRiJ9
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNkUzMURFIiwiYWRkIjoiMTY4LjExMC42My4yNDciLCJwb3J0IjoiODA4MSIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii92bGVzcyIsImhvc3QiOiIxNjguMTEwLjYzLjI0NyJ9
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgOUI1QzMzIiwiYWRkIjoiMTY4LjExMC42My4yNDciLCJwb3J0IjoiODA4MSIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL3ZsZXNzIn0=
 vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBDRTYzQzEiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiIxNjguMTEwLjYzLjI0NyIsInRscyI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBDRTYzQzEifQ==
-vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiMTY4LjEzOC40My43NSIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsIm5ldCI6IndzIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsInBvcnQiOjgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsInNjeSI6ImF1dG8iLCJzbmkiOm51bGwsInRscyI6Im5vbmUiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsImhvc3QiOiJOb25lIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsImFkZCI6IjE2OC4xMzguNDMuNzUiLCJwb3J0Ijo4MCwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6IjE2OC4xMzguNDMuNzUiLCJhbHBuIjpudWxsLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwidGxzIjoibm9uZSIsInNuaSI6bnVsbCwiZnAiOm51bGwsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBBOTQwRDYifQ==
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiTm9uZSIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwibmV0Ijoid3MiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwicG9ydCI6ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIiwic2N5IjoiYXV0byIsInRscyI6Im5vbmUiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIn0=
 vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDc0QTcxOSIsInNuaSI6IjE2OC4xMzguNDMuNzUiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDY5Q0YwRCIsInNuaSI6ImpwMDEuYTBhLnh5eiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgMUUxQzE0IiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsImhvc3QiOiJqcDAxLmEwYS54eXoifQ==
@@ -63,6 +63,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgM0Q4RDBDIiwiYWRk
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNEZEMTE4IiwiYWRkIjoiNjQuMTc2LjUxLjIxNCIsInBvcnQiOiIyMzQ2MiIsImlkIjoiOTVjNWFiYzEtMDE4ZC00NjI4LTg5YTctMjVhYjljNjJhYjc0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL2ExNTIwNiJ9
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNTNENDQ0IiwiYWRkIjoiN2dxdDQtZzAxLmpwMDQtMzc3MS12bTAuZW50cnkuZnIwMzA3YS5hcnQiLCJwb3J0IjoiNDQ0IiwiaWQiOiI3YTZjYjU5Yi1mYmNkLTNmNTAtYjVmMi1hMjUzNDMyNmM0YzgiLCJhaWQiOiIxIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiIifQ==
 vmess://eyJhZGQiOiI4Mi40Ny4xNDguMjQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgQ0FCMjNCIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguMjQiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgMUU5RjUyIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNDIxQTRDIiwiYWRkIjoiODIuNDcuMTQ4LjI0IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
 vmess://eyJhZGQiOiI4cjJmMWJoLWcwMy5qcDA3LXNoLXZtMC5lbnRyeS5mcjA1MjguYXJ0IiwiYWlkIjoxLCJob3N0IjoiIiwiaWQiOiI5YjQ2NDYwYy1jYzY5LTMwYTktYmU1OC03M2RkZDFkOWRmZjkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI4Nzg1IiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCAxNTQyRTciLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 vmess://eyJhZGQiOiI4d2d3dHZoLWcwMy5qcDA1LWg2LXZtMC5lbnRyeS5mcjA1MjguYXJ0IiwiYWlkIjoxLCJob3N0IjoiIiwiaWQiOiI5YjQ2NDYwYy1jYzY5LTMwYTktYmU1OC03M2RkZDFkOWRmZjkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQ2NDg0IiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCAxRjYwN0IiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
@@ -488,8 +489,6 @@ trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.u
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.150.76:1596?security=tls&headerType=none&type=tcp&sni=www.nintendogames.net#[382][JP][0][TROJAN][None][free4allVPN][2025-12-06][2026-12-16 10:27]
 trojan://4f7dc540-d244-4e64-af21-4b5bb300add3@132.226.5.246:443?security=tls&sni=www.tokyo2023.ga#[272][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&headerType=none&type=tcp&sni=www.nintendogames.net#[202][JP][0][TROJAN][None][free4allVPN][2025-12-25][2026-12-16 10:28]
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgRjU2NDI5IiwiYWRkIjoiMTYzLjguNDQuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgQTk0MEQ2IiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwiaG9zdCI6IjE2OC4xMzguNDMuNzUifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@163.8.44.9:19999#%F0%9F%87%AF%F0%9F%87%B5JP-163.8.44.9-0202
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-94.177.131.173-0172
 vmess://ewogICAgImFkZCI6ICIxNjguMTEwLjYzLjI0NyIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIiIsCiAgICAiaWQiOiAiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3ZsZXNzIiwKICAgICJwb3J0IjogODA4MSwKICAgICJwcyI6ICLwn4ev8J+HtUpQLTE2OC4xMTAuNjMuMjQ3LTU4OTMiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==
@@ -725,11 +724,14 @@ vless://e2b8b217-cffb-4d66-9b8b-eca6e4334032@13.231.19.51:11690?security=reality
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&sid=a63367d06006b716&type=tcp&headerType=none#JP_3890_@Surfboardv2ray
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&encryption=none&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a63367d06006b716#JP_3891_@Surfboardv2ray
 vless://f8681dba-d368-4bab-a3c2-a8dc712ba368@142.91.106.31:43000?security=reality&encryption=none&pbk=onJvbzSx_vZUyycafvPuhsiSQsr9tw4zotyVMSWCvm4&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sid=8d66106f#JP_3947_@Surfboardv2ray
+vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBGNTY0MjkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgRjU2NDI5In0=
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgOUI1QzMzIiwiYWRkIjoiMTY4LjExMC42My4yNDciLCJwb3J0IjoiODA4MSIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL3ZsZXNzIn0=
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiMTY4LjEzOC40My43NSIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsIm5ldCI6IndzIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsInBvcnQiOjgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsInNjeSI6ImF1dG8iLCJzbmkiOm51bGwsInRscyI6Im5vbmUiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsImhvc3QiOiJOb25lIn0=
 vless://041f671a-63f5-4af1-a492-8cbff5797b8a@zmaoz.faculty.ucdavis.edu:443?allowInsecure=1&sni=zmaoz.faculty.ucdavis.edu&type=ws&host=Falcunargo.net&path=/5Ve373mPjKg4vceF?edfp=chrome&security=tls#15|JP_speednode_0028
 trojan://3747000103274291200@open-maggot.pigeon031.one:443?peer=open-maggot.pigeon031.one#Japan
 trojan://3782591447421952000@inspired-dinosaur.adder289.quest:443#Japan
 trojan://3747000103274291200@94.177.131.199:443?peer=open-maggot.pigeon031.one#Japan
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1SlAtXHVkODNkXHVkZTgwQFZQTmluZTEiLCAiYWRkIjogIjgyLjQ3LjE0OC4yNCIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
 vmess://eyJhZGQiOiAiMTcyLjExMS4xNDYuNjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjA1YjhjNzgzLTdmNTktNDdmOS05OTIzLTA2YTQ2NTY3OWY2YSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi92bWVzcy8iLCAicGNzIjogIiIsICJwb3J0IjogIjgwIiwgInBzIjogIvCfh6/wn4e1SlBfMjBfQFN1cmZib2FyZHYycmF5IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIi0tLSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
 ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg%3D%3D@84.247.155.196:80#%3E%3E%40V2rayNG3%3A%3AJP
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKR0RUb3dWejF6UWpjQTNJSTV1Nm1B@jp.sth-outline.giize.com:1081#%F0%9F%87%AF%F0%9F%87%B5JP_46%7C294KB/s%7CM003-260806%20%5B2955f2c434d5%5D
@@ -1004,10 +1006,10 @@ vless://c18b978e-1c4e-415c-8bea-07942b563a64@45.202.254.133:443?security=tls&typ
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@46.250.250.48:8443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_66%7C295KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@35.72.179.15:443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5_JP_%E6%97%A5%E6%9C%AC
 vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D
+vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1SlAtXHVkODNkXHVkZTgwQFZQTmluZTEiLCAiYWRkIjogIjgyLjQ3LjE0OC4yNCIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555# JP | 8.211.128.146
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555# JP | 8.216.16.102
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5# JP | 23.175.24.78
-vmess://eyJhZGQiOiAiMTY4LjExMC42My4yNDciLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiMTY4LjExMC42My4yNDciLCAiaWQiOiAiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZsZXNzIiwgInBjcyI6ICIiLCAicG9ydCI6ICI4MDgxIiwgInBzIjogIlsyMDA3MjhdIC0g8J+Hr/Cfh7UgSmFwYW4gfCBAZnJlZW5ldHRpciIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiMTY4LjExMC42My4yNDciLCAidGxzIjogIm5vbmUiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP  | @Raydikalx | 376B2F
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#JP  | @Raydikalx | 59DCBE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#JP  | @Raydikalx | 0ABA16
@@ -1027,10 +1029,12 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#JP  | @Raydikalx | C11BCA
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555#JP  | @Raydikalx | DD482C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#JP  | @Raydikalx | A55DB8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#JP  | @Raydikalx | 53FD8D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP  | @Raydikalx | 3BCB69
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#JP  | @Raydikalx | 409BAE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#JP  | @Raydikalx | C34866
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#JP  | @Raydikalx | 5FE767
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#JP  | @Raydikalx | 1CD8CC
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#JP  | @Raydikalx | 3BBBF0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP  | @Raydikalx | 7650AA
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#JP  | @Raydikalx | 80E313
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#JP  | @Raydikalx | 89A2A2
@@ -1041,13 +1045,17 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#JP  | @Raydikalx | 1EF7F1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#JP  | @Raydikalx | 1C3C00
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#JP  | @Raydikalx | DF6400
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#JP  | @Raydikalx | 88BAA7
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP  | @Raydikalx | CEDBEE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#JP  | @Raydikalx | 3B0B05
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#JP  | @Raydikalx | 2A8AB3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.46:5555#JP  | @Raydikalx | 25E1FF
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#JP  | @Raydikalx | 1E069E
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#JP  | @Raydikalx | EC4CA8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP  | @Raydikalx | 5C8144
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#JP  | @Raydikalx | 0640DA
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#JP  | @Raydikalx | 4C16E1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555#JP  | @Raydikalx | BB4A82
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#JP  | @Raydikalx | B5851B
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#JP  | @Raydikalx | E6FE7D
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.173:5555#JP  | @Raydikalx | F554AD
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#JP  | @Raydikalx | 43302E
@@ -1066,6 +1074,7 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.135:5555#JP  | @Raydikalx | 36F42C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP  | @Raydikalx | B58132
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#JP  | @Raydikalx | 8D3961
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#JP  | @Raydikalx | 24274E
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#JP  | @Raydikalx | 528814
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#JP  | @Raydikalx | 78F51C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#JP  | @Raydikalx | 21926D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@163.8.44.9:19999#JP  | @Raydikalx | 1AD0B7
@@ -1090,53 +1099,45 @@ vless://e2b8b217-cffb-4d66-9b8b-eca6e4334032@13.231.19.51:11690?security=reality
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&sid=a63367d06006b716&type=tcp&headerType=none#JP  | @Raydikalx | 1C659B
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&encryption=none&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a63367d06006b716#JP  | @Raydikalx | 4C8F8D
 vless://f8681dba-d368-4bab-a3c2-a8dc712ba368@142.91.106.31:43000?security=reality&encryption=none&pbk=onJvbzSx_vZUyycafvPuhsiSQsr9tw4zotyVMSWCvm4&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sid=8d66106f#JP  | @Raydikalx | 2CDC67
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgRjU2NDI5IiwiYWRkIjoiMTYzLjguNDQuOCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY4LjExMC42My4yNDciLCJpZCI6ImMzYmRlMjk2LThlNDQtNGI4Yy1hMzI1LTU3N2Q1YjNjYzdjOCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii92bGVzcyIsInBjcyI6IiIsInBvcnQiOiI4MDgxIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA2RTMxREUiLCJzY3kiOiJhdXRvIiwic25pIjoiMTY4LjExMC42My4yNDciLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJOb25lIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDc1QzdFRCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA3QjRFRDgiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNTBFQjM5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNDIxQTRDIiwiYWRkIjoiODIuNDcuMTQ4LjI0IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgQ0FCMjNCIiwiYWRkIjoiODIuNDcuMTQ4LjI0IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#JP  | @Raydikalx | 41974C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#JP  | @Raydikalx | CDF196
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#JP  | @Raydikalx | 99E83C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP  | @Raydikalx | A6BF46
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP  | @Raydikalx | 3BCB69
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#JP  | @Raydikalx | 3BBBF0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP  | @Raydikalx | 4AAAE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#JP  | @Raydikalx | 12CA47
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.154.126:5555#JP  | @Raydikalx | EE41A8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP  | @Raydikalx | CEDBEE
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#JP  | @Raydikalx | 2A8AB3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#JP  | @Raydikalx | EBC150
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#JP  | @Raydikalx | 98A01D
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#JP  | @Raydikalx | 0640DA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#JP  | @Raydikalx | B5851B
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP  | @Raydikalx | 715FDC
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#JP  | @Raydikalx | 6A3E30
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#JP  | @Raydikalx | EC5E49
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#JP  | @Raydikalx | 528814
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#JP  | @Raydikalx | 0A4EFE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#JP  | @Raydikalx | 2EC390
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#JP  | @Raydikalx | 389011
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@163.8.44.9:19999#JP  | @Raydikalx | 1AD0B7
 trojan://UX82473651@94.177.131.173:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#JP  | @Raydikalx | 0DF4EE
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&type=tcp#JP  | @Raydikalx | 767B89
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#JP  | @Raydikalx | C75C58
+trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&type=tcp#JP  | @Raydikalx | C75C58
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@85.234.83.253:443?security=tls&sni=85.234.83.253&type=tcp#JP  | @Raydikalx | 3BC46A
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@85.234.83.253:443?security=tls&type=tcp#JP  | @Raydikalx | 7D034C
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&security=reality&sid=9dde1fdb&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 59AB03
 vless://5e6575a1-459c-4077-ac3d-92dea966ad7c@139.162.91.137:443?fp=chrome&path=%2Fws&pbk=4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw&security=reality&sid=0c0c806b&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | D7117E
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP  | @Raydikalx | 37E9D6
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=raw&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&encryption=none#JP  | @Raydikalx | AA31A8
+vless://5e6575a1-459c-4077-ac3d-92dea966ad7c@139.162.91.137:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw&security=reality&sid=0c0c806b&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 1DF8FD
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP  | @Raydikalx | 37E9D6
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=tcp&sni=www.microsoft.com&fp=firefox&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8#JP  | @Raydikalx | AA31A8
 vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=random&host=www.microsoft.com&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP  | @Raydikalx | FFAB94
 vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=raw#JP  | @Raydikalx | A399D8
 vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&fp=firefox&host=www.apple.com&path=%2F&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 40A9A4
 vless://7a87d516-058e-495a-bc09-e527178639b4@140.238.55.215:46935?flow=xtls-rprx-vision&fp=firefox&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#JP  | @Raydikalx | 8513A2
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP  | @Raydikalx | 6633AA
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&security=reality&sid=772bef67&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 81FB6A
+vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8&security=reality&sid=536d7739&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 288F22
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU&security=reality&sid=db1a5f5e&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | C778EF
 vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?fp=chrome&host=itunes.apple.com&path=%2Fws&pbk=HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ&security=reality&sid=04bc2d25&sni=itunes.apple.com&type=ws#JP  | @Raydikalx | 487073
 vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=firefox&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP  | @Raydikalx | 3C1FC6
 vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=ios&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP  | @Raydikalx | E81F90
-vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IEE5NDBENiIsImFkZCI6IjE2OC4xMzguNDMuNzUiLCJwb3J0Ijo4MCwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6IjE2OC4xMzguNDMuNzUiLCJhbHBuIjpudWxsLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwidGxzIjoibm9uZSIsInNuaSI6bnVsbCwiZnAiOm51bGwsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCBBOTQwRDYifQ==
-vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiTm9uZSIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwibmV0Ijoid3MiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwicG9ydCI6ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIiwic2N5IjoiYXV0byIsInRscyI6Im5vbmUiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgNzVDN0VEIn0=
+vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA5QjVDMzMiLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6ImF1dG8iLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgOUI1QzMzIiwic2N5IjoiYXV0byJ9
 vless://31904E3E-F57B-41D1-BDB2-CB6D3A496232@jp5-r.link-t7.com:10035?security=reality&type=grpc&mode=gun&serviceName=update&sni=s0.awsstatic.com&fp=chrome&sid=686c0ef0&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.0MB%2Fs
 ss://YWVzLTI1Ni1jZmI6N2VhZGM2ZGJlMmFl@121.46.230.137:65443#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C5.9MB%2Fs
 trojan://BxceQaOe@13.113.192.229:2595?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.113.192.229
@@ -6076,5 +6077,6 @@ vmess://ewogICAgImFkZCI6ICIxMDQuMjE5LjIwOC4xOTUiLAogICAgImFpZCI6IDY0LAogICAgImhv
 vmess://ewogICAgImFkZCI6ICI5Mi4zOC4xNzguOTMiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICI5Mi4zOC4xNzguOTMiLAogICAgImlkIjogIjAzZmNjNjE4LWI5M2QtNjc5Ni02YWVkLThhMzhjOTc1ZDU4MSIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogImxpbmt2d3MiLAogICAgInBvcnQiOiA0NDMsCiAgICAicHMiOiAi8J+Hr/Cfh7VKUC05Mi4zOC4xNzguOTMtMDgxNiIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9
 vmess://ewogICAgImFkZCI6ICIxMDkuMTIzLjIzMC4xNTciLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICJpbnRlcm5ldC5saWZlLmNvbS5ieSIsCiAgICAiaWQiOiAiNTk1MTdlMGItYWUxYy00MWQzLTljNDQtYzQ0Y2VhNmY3NTQ2IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3Rha2VzaGkud2lraSIsCiAgICAicG9ydCI6IDgwLAogICAgInBzIjogIvCfh6/wn4e1SlAtMTA5LjEyMy4yMzAuMTU3LTEyODIiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==
 vmess://ewogICAgImFkZCI6ICIxMzguMi41Mi4yNDQiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIiLAogICAgImlkIjogIjkxNjQ2ZjlhLWI0ZTktNGFjYS1iZmUzLTg4OTJiM2U1OGZlNyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9yYXkiLAogICAgInBvcnQiOiA0NDMsCiAgICAicHMiOiAi8J+Hr/Cfh7VKUC0xMzguMi41Mi4yNDQtNzU3MCIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsCiAgICAic25pIjogImxnMzAuY2ZjZG4zLnh5eiIKfQ==
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgQTk0MEQ2IiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwiaG9zdCI6IjE2OC4xMzguNDMuNzUifQ==
 vmess://ewogICAgImFkZCI6ICIxMzguMi41Mi4xNzYiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIxMzguMi41Mi4xNzYiLAogICAgImlkIjogIjhkNWNhNTllLThlM2UtNGExMC1lMDIzLTUzY2ZjZDg3YTcyYiIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi8iLAogICAgInBvcnQiOiAyNDQyOSwKICAgICJwcyI6ICLwn4ev8J+HtUpQLTEzOC4yLjUyLjE3Ni0xNTk2IiwKICAgICJ0bHMiOiAiIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=
 vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?&type=tcp&headerType=none&path=%2F#%F0%9F%87%AF%F0%9F%87%B5%20%5Bwww.v2nodes.com%5D%20vless-JP-1...
