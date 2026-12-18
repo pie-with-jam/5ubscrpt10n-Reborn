@@ -121,7 +121,6 @@ trojan://humanity@www.multiplydose.com:443?path=/assignment&security=tls&fp=chro
 trojan://39386ab3-db28-468f-b87b-471f4ab7ca1c@170.64.130.150:443?security=tls&sni=$trxn.ballistics.top#[185][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 trojan://459d23f4-dcfd-4fef-9ba3-ef0ad10fc336@jp.mjt001.com:443?security=tls&sni=jp.mjt001.com#[203][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 trojan://255c924c-1314-4084-9a9e-1d1a82a5cf49@us2.trojanvh.xyz:80?security=tls#[162][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
-vmess://eyJ2IjpudWxsLCJwcyI6IkFVIPCfh6bwn4e6IHwgQFJheWRpa2FseCB8IDA1MTU0QiIsImFkZCI6IjE1OC4xNzMuMTguMjA4IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJBVSDwn4em8J+HuiB8IEBSYXlkaWthbHggfCAwNTE1NEIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BAAU-158.173.18.209-0250
 ss://YWVzLTI1Ni1jZmI6S25KR2FkM0ZxVHZqcWJhWA==@185.167.116.253:9014#%F0%9F%87%A6%F0%9F%87%BAAU-185.167.116.253-0314
 ss://YWVzLTI1Ni1jZmI6Rkc1ZGRMc01QYlY1Q3V0RQ==@185.167.116.253:9050#%F0%9F%87%A6%F0%9F%87%BAAU-185.167.116.253-0317
@@ -205,16 +204,12 @@ vless://38a6b5c4-3534-4a31-9d77-81d3a06ede79@mci.vpncustomize.website:2096?mode=
 vless://73a27a6d-a111-4576-a6b3-e8594aeac2f2@backend.xwhiteness.site:443?security=reality&encryption=none&pbk=gifIrcPX_n54pgouOfegoOXfTtQTE3DUHjjrVqF0qGY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=backend.xwhiteness.site#AU_2196_@Surfboardv2ray
 vless://83be8a03-cbed-4fca-8403-37fc21793159@Tx1.qoqnusradio.top:2058?flow=xtls-rprx-vision&encryption=none&security=tls&sni=Tx1.qoqnusradio.top&alpn=h2&fp=chrome&type=tcp&headerType=none#AU_2394_@Surfboardv2ray
 vless://4959177b-62d7-4d1b-b6a3-eed72c0609c5@159.13.39.50:443?security=tls&flow=xtls-rprx-vision&sni=www.0wolf.com&type=tcp&fp=chrome# VL-TCP-TLS  AU-159.13.39.50:443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20511%20-%20aceo
-trojan://1234567890@202.61.195.167:443?sni=kfm-bn0.pages.dev&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BAAU_03
-trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=43.160.197.160&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BAAU_02
-trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#Australia
-trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20555%20-%20aceo
+trojan://1234567890@202.61.195.167:443?sni=kfm-bn0.pages.dev&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BAAU_02
+trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20756%20-%20aceo
 trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#Australia
-trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20588%20-%20aceo
+trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20745%20-%20aceo
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_1%7C178KB/s%7CA004-260618%20%5B15621c062e56%5D
-trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#Australia
-trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20559%20-%20aceo
+trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#%F0%9F%87%A6%F0%9F%87%BA%20%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%20%28Australia%29%20757%20-%20aceo
 trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_3%7C188KB/s%7CA004-260618%20%5B14cf89a4352a%5D
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=glad-mallard.otter826.click#Australia
 trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_2%7C290KB/s%7CA004-260618%20%5B62f811c6ef65%5D
@@ -226,7 +221,6 @@ trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&fp
 trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&fp=chrome&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BAAU_6%7C126KB/s%7CB007-260618%20%5Be93e29758807%5D
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?encryption=none&security=tls&type=tcp&sni=kuruish.org&fp=chrome&headerType=none#%23411%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20G-Core%20Labs%20AS199524%20%7C%20%E2%86%935.7%20%E2%86%913.2Mbps%20%7C%2082.117.225.12%20%7C%20RES%C2%B7Flag
 vless://8be20011-59b1-4118-91ed-83e8e6b662cd@202.166.187.132:443?type=ws&security=tls&sni=f.yoptybla.ru&fp=chrome&allowInsecure=1&host=f.yoptybla.ru&path=%2F#%F0%9F%87%A6%F0%9F%87%BA_AU_%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A-%3E%F0%9F%87%AB%F0%9F%87%AE_FI_%E8%8A%AC%E5%85%B0
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU2XHVkODNjXHVkZGZhQVUtMTYyLjQuODQuMjQxLTE2NjciLCJhZGQiOiJzZy1nY29yZS5zaGFyZWNlbnRyZS5vbmxpbmUiLCJwb3J0IjoiNDQzIiwiaWQiOiIyMGU5Mjg4MS01ZmI0LTRiMDUtYmM3Ny01NzkyOTQ3NmRjNjkiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0Ijoic2ctZ2NvcmUuc2hhcmVjZW50cmUub25saW5lIiwicGF0aCI6Ii9zaGlya2VyIiwidGxzIjoidGxzIiwic25pIjoic2ctZ2NvcmUuc2hhcmVjZW50cmUub25saW5lIiwiaW5zZWN1cmUiOiIxIn0=
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_1%7C451KB%2Fs%7CA004-260618
 trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_3%7C455KB%2Fs%7CA004-260618
 trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C434KB%2Fs%7CA004-260618
@@ -263,7 +257,7 @@ vless://325bc1be-0cb7-4cf7-bd35-a79ded91bbbd@34.87.244.111:443?security=reality&
 vless://8be20011-59b1-4118-91ed-83e8e6b662cd@202.166.187.132:443?encryption=none&security=tls&type=ws&host=f.yoptybla.ru&path=%2F&sni=f.yoptybla.ru&fp=chrome#%F0%9F%87%A6%F0%9F%87%BA_AU_%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A-%3E%F0%9F%87%AB%F0%9F%87%AE_FI_%E8%8A%AC%E5%85%B0
 trojan://cc05b267-2e17-4e73-92f0-2cf603aa5997@146.56.179.67:40005?allowInsecure=1#Australia-%e6%be%b3%e5%a4%a7%e5%88%a9%e4%ba%9a
 trojan://57edfecf-5694-4a34-8072-54a4f0636a62@146.56.179.67:40005?allowInsecure=1#Australia-%e6%be%b3%e5%a4%a7%e5%88%a9%e4%ba%9a
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#AU  | @Raydikalx | E58BD6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#AU  | @Raydikalx | E58BD6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiSU9vaTVUdUltRzJLY2N4VjctamNBN0Nleit2dW4tY19F@104.156.233.234:27116#AU  | @Raydikalx | DFABBD
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&sni=wanted-marmoset.rooster465.autos&path=/#AU  | @Raydikalx | 86426E
 trojan://UX82473651@87.121.33.113:443/?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU  | @Raydikalx | C9B0B5
@@ -274,12 +268,13 @@ vless://44573770-963a-41f5-a080-3cc11e4957a2@82.24.203.37:2087?encryption=none&s
 vless://56ba5d34-ef22-4ba6-8090-4188b807df54@163.8.195.241:2087?encryption=none&security=none&type=ws&path=/29c8fed7ca22#AU  | @Raydikalx | 416C28
 vless://73a27a6d-a111-4576-a6b3-e8594aeac2f2@backend.xwhiteness.site:443?security=reality&encryption=none&pbk=gifIrcPX_n54pgouOfegoOXfTtQTE3DUHjjrVqF0qGY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=backend.xwhiteness.site#AU  | @Raydikalx | 3C7AD0
 vless://83be8a03-cbed-4fca-8403-37fc21793159@Tx1.qoqnusradio.top:2058?flow=xtls-rprx-vision&encryption=none&security=tls&sni=Tx1.qoqnusradio.top&alpn=h2&fp=chrome&type=tcp&headerType=none#AU  | @Raydikalx | DF2F68
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#AU  | @Raydikalx | E58BD6
 trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU  | @Raydikalx | 23FE63
 trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU  | @Raydikalx | C9B0B5
 trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU  | @Raydikalx | B4B9E8
 trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#AU  | @Raydikalx | 7FFBBD
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU  | @Raydikalx | 2F1EA6
-trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp#AU  | @Raydikalx | 0D60C0
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#AU  | @Raydikalx | 0D60C0
 trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&type=tcp#AU  | @Raydikalx | E3D0D7
 trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#AU  | @Raydikalx | C9E1D0
 vless://dda40179-f8b0-44a1-9926-bb64e7a767a7@170.64.154.27:20651?security=none&encryption=none&headerType=none&type=tcp#AU  | @Raydikalx | 45BDB9
