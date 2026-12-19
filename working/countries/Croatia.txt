@@ -17,7 +17,6 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&encryption
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#[7366][HR][0][VLESS][None][oneclickvpnkeys][2026-12-09][2026-12-16 10:28]
 trojan://humanity@213.182.199.137:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.pleadcourt.org&fp=chrome&type=ws&allowInsecure=0&sni=www.pleadcourt.org#[1476][HR][0][TROJAN][None][shh_proxy][2026-09-02][2026-12-16 10:28]
 trojan://humanity@213.182.199.137:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.pleadcourt.org&fp=chrome&type=ws&allowInsecure=0&sni=www.pleadcourt.org#[1477][HR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
-vmess://eyJhZGQiOiI4Mi40Ny4xNDIuNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6bnVsbCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSFIg8J+HrfCfh7cgfCBAUmF5ZGlrYWx4IHwgMjI5QTFBIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJIUiDwn4et8J+HtyB8IEBSYXlkaWthbHggfCAyMjlBMUEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.142.9:19999#%F0%9F%87%AD%F0%9F%87%B7HR-82.47.142.9-0208
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.64:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.64-7985
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.61-7986
@@ -67,3 +66,4 @@ ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.64:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.64-8053
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@46.183.184.61:989#%F0%9F%87%AD%F0%9F%87%B7HR-46.183.184.61-8054
 ss://YWVzLTEyOC1nY206Z2ZzYWdhZGhmcyYqaw@260323.1.0.l3.unclemanco.com:39182/?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3D2fce243671.download.windowsupdate.com#%F0%9F%87%AD%F0%9F%87%B7%20HR_53
+vmess://eyJhZGQiOiI4Mi40Ny4xNDIuNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6bnVsbCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSFIg8J+HrfCfh7cgfCBAUmF5ZGlrYWx4IHwgMjI5QTFBIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJIUiDwn4et8J+HtyB8IEBSYXlkaWthbHggfCAyMjlBMUEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==
