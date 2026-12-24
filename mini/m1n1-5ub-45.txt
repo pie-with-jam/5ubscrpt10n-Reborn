@@ -1,7 +1,3 @@
-vless://3571b127-4b3b-4c01-8249-1684daf586b5@149.248.79.235:17301?&security=reality&pbk=nadshlxG0RqC6om__cf9E4F6qolRmHJLcNtReBTr9xY&sid=5d&sni=aws.amazon.com&type=grpc&serviceName=&mode=gun# By EbraSha
-vless://3571b127-4b3b-4c01-8249-1684daf586b5@149.248.79.235:17301?encryption=none&fp=&pbk=nadshlxG0RqC6om__cf9E4F6qolRmHJLcNtReBTr9xY&security=reality&sid=5d&sni=aws.amazon.com&type=grpc# By EbraSha
-vless://3571b127-4b3b-4c01-8249-1684daf586b5@149.248.79.235:17301?encryption=none&security=reality&sni=aws.amazon.com&pbk=nadshlxG0RqC6om__cf9E4F6qolRmHJLcNtReBTr9xY&sid=5d&type=grpc&packetEncoding=xudp# By EbraSha
-vless://3571b127-4b3b-4c01-8249-1684daf586b5@149.248.79.235:17301?fp=firefox&pbk=nadshlxG0RqC6om__cf9E4F6qolRmHJLcNtReBTr9xY&security=reality&sid=5d&sni=aws.amazon.com&type=grpc# By EbraSha
 vless://35742233-d7b9-48a9-bd86-dff36d166d96@185.178.208.176:443?encryption=none&type=ws&security=tls&path=%2Fstream%2F615428%2Fsocket&fp=chrome&sni=founders-blog.online&alpn=h3%2Ch2# By EbraSha
 vless://35742233-d7b9-48a9-bd86-dff36d166d96@87.228.101.33:8444?type=grpc&security=reality&encryption=none&sni=360.yandex.ru&fp=qq&pbk=-22oLFCHao66M820QocQMqCdKF0ckLuVYMtcth92vjk&headerType=none&serviceName=ns&mode=gun# By EbraSha
 vless://357478a5-a317-4f94-fadf-a722f1b044b4@103.215.221.186:28472?security=none&encryption=none&headerType=none&type=tcp# By EbraSha
@@ -9998,3 +9994,7 @@ vless://4d60bdbf-bbeb-46dd-93f3-637a761a575b@back.msv2ray.online:80?type=ws&host
 vless://4d611db5-c5f1-4197-9460-85ac16ba3f63@[2a01:4f8:1c1c:9736::1]:36871?security=none&encryption=none&headerType=none&type=tcp# By EbraSha
 vless://4d6158af-d150-4147-a794-bb2068c341c9@151.101.3.8:80?path=%2FTelegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray%3Fed%3D2048&security=none&encryption=none&host=barkatc1.ir&type=ws# By EbraSha
 vless://4d651ede-1a9a-46e1-834e-61ff9b269bfe@142.93.171.234:443?type=xhttp&encryption=none&path=%2Fdf&host=&mode=auto&security=reality&pbk=Hw2wYVlumSJXyvy7RkjM-OWvsAdVBM5GS_fbYfi6YA8&fp=chrome&sni=store.steampowered.com&sid=&spx=%2F# By EbraSha
+vless://4d651ede-1a9a-46e1-834e-61ff9b269bfe@157.230.16.153:443?type=xhttp&encryption=none&path=%2Fdf&host=&mode=auto&security=reality&pbk=Hw2wYVlumSJXyvy7RkjM-OWvsAdVBM5GS_fbYfi6YA8&fp=chrome&sni=store.steampowered.com&sid=&spx=%2F# By EbraSha
+vless://4d67819e-5ddd-44e5-861b-736be94e84e6@85.133.228.75:8881?security=none&encryption=none&host=varzesh3.com&headerType=http&type=tcp# By EbraSha
+vless://4d68248d-75db-4fc3-9677-e4ffc943513e@out.shz711.top:11329?encryption=none&type=tcp&security=none# By EbraSha
+vless://4d68a5be-30a6-43cc-a7f8-f49dca92ffb2@193.134.100.233:443?security=none&encryption=none&host=telewebion.com&headerType=http&type=tcp# By EbraSha
