@@ -1920,6 +1920,7 @@ vless://0b0f0f45-b79a-4647-b466-d7879cd4aeea@45.92.219.119:7443?security=reality
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@[2a03:90c0:162:1::251]:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#TR  | @Raydikalx | E130FE
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@87.120.106.21:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#TR  | @Raydikalx | 355886
 vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=prsv.space.done.s-keno.ru#TR  | @Raydikalx | 4F08E8
+vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?sni=prsv.space.done.s-keno.ru&alpn=h2,http/1.1&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#TR  | @Raydikalx | CECABF
 vless://14f493a7-242a-4add-8413-cecc063b3ce3@130.185.123.32:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#TR  | @Raydikalx | 2C76E3
 vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR  | @Raydikalx | 5511FE
 vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR  | @Raydikalx | 237127
@@ -3833,4 +3834,3 @@ ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@38.180.113.194:8119#%f0%9f%87%b9%f0%9f
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@168.222.66.9:19999#%f0%9f%87%b9%f0%9f%87%b7%20TR%201
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@168.222.66.18:19999#%f0%9f%87%b9%f0%9f%87%b7%20TR%202
 vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?sni=prsv.space.done.s-keno.ru&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#[openproxylist.com] vless-TR
-trojan://2c9c8720-b76c-4249-a4dc-612732d6a469@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%5Bwww.v2nodes.com%5D%20trojan-TR-...
