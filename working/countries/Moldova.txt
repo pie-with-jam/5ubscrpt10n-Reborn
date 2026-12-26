@@ -118,7 +118,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?encryption=non
 vless://@narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | 9172E1
 vless://ff0e3201-aee0-4bde-8f9a-ec948e289ebe@94.158.245.25:8443?security=reality&encryption=none&pbk=G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=it.nvidia.com&sid=aace430d#MD  | @Raydikalx | 8E8E61
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#MD  | @Raydikalx | BDC39E
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#MD  | @Raydikalx | 34979C
 vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=alvetris.shtoralink.com&mode=packet-up&path=%2Fassets%2Fapi%2Fv1%2Fmetrics&security=tls&sni=alvetris.shtoralink.com&type=xhttp#MD  | @Raydikalx | A8DBF1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.80:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#MD  | @Raydikalx | D790E1
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&security=none&encryption=none&type=grpc#MD  | @Raydikalx | 2B9AC3
