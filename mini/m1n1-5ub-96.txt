@@ -1,12 +1,3 @@
-trojan://b0b861c2c85346a389b9e95769c3cba4@198.41.220.16:443?security=tls&sni=avianrecruit.com&type=ws&host=avianrecruit.com&path=%2F6b777a91# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@gzdx1.170203.xyz:11376# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@gzdx1.170203.xyz:27528# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@gzdx1.170203.xyz:29832# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@jp003.170203.xyz:34522# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@jp03.170203.xyz:443# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@jp05.170203.xyz:443# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@jpmax05.170203.xyz:443# By EbraSha
-trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@jpmax05.170203.xyz:443/?type=tcp&security=tls# By EbraSha
 trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@kr01.170203.xyz:443# By EbraSha
 trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@kr02.170203.xyz:443# By EbraSha
 trojan://b0c630cd-b970-458a-bce0-48d3e62ad06c@sg01.170203.xyz:443# By EbraSha
@@ -9998,3 +9989,12 @@ trojan://humanity@104.18.152.133:443?path=/assignment&security=tls&insecure=0&ho
 trojan://humanity@104.18.152.133:443?sni=www.ignitelimit.com# By EbraSha
 trojan://humanity@104.18.152.133:443?sni=www.ignitelimit.com&type=ws&path=/assignment&fp=chrome# By EbraSha
 trojan://humanity@104.18.152.133:443?type=ws&security=tls&path=%2Fassignment&host=www.ignitelimit.com&sni=www.ignitelimit.com&allowInsecure=1# By EbraSha
+trojan://humanity@104.18.152.140:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome# By EbraSha
+trojan://humanity@104.18.152.140:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.calmloud.com&fp=chrome&type=ws&allowInsecure=0&sni=www.calmloud.com# By EbraSha
+trojan://humanity@104.18.152.140:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com# By EbraSha
+trojan://humanity@104.18.152.143:443/?type=ws&host=www.ignitelimit.com&path=%2Fassignment&security=tls&sni=www.ignitelimit.com# By EbraSha
+trojan://humanity@104.18.152.143:443?allowInsecure=0&sni=www.ignitelimit.com&ws=1&wspath=%2Fassignment# By EbraSha
+trojan://humanity@104.18.152.143:443?allowInsecure=1&sni=www.ignitelimit.com&ws=1&wspath=%2Fassignment# By EbraSha
+trojan://humanity@104.18.152.143:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com# By EbraSha
+trojan://humanity@104.18.152.143:443?path=/assignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com# By EbraSha
+trojan://humanity@104.18.152.143:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment# By EbraSha

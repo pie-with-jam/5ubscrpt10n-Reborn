@@ -980,7 +980,6 @@ vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:4443?encryption=none
 vless://VnexVpn@s.vnexjet.ir:2443?encryption=none&extra=%7B%22mode%22:%22auto%22%2C%22xPaddingBytes%22:%22100-1000%22%7D&fp=chrome&mode=auto&path=/7f255c175b&pbk=-6KdZ8kMZQHdIyQ9pkfILmlj0LnKz4CZ7KGDGiuDKXQ&security=reality&sid=e0146171d44f96b4&sni=addons.mozilla.org&spx=/f824462ed06f8c3&type=xhttp#FI  | @Raydikalx | 35EF9D
 vless://VnexVpn@s.vnexjet.ir:9443?security=tls&type=tcp&sni=s.vnexjet.ir&fp=chrome#FI  | @Raydikalx | 42F1B3
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:2086?encryption=mlkem768x25519plus.native.0rtt.yukP-qgfnbvuSmnHuY369WnfHb0JqmQTxTYLqfntP34&security=none&type=tcp&headerType=none#FI-@VPNine1
-vless://VnexVpn@s.vnexjet.ir:9443?security=tls&type=tcp&packetEncoding=xudp&sni=s.vnexjet.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C1.7MB%2Fs
 vless://6202b230-417c-4d8e-b624-0f71afa9c75d@45.38.143.215:443?type=ws&security=tls&path=/?ed=2560&Telegram@WangCai2&sni=sni.111000.v6.navy&fp=chrome#FI   VLESS-WS-TLS - Cgi Global Limited  45.38.143.215
 vless://09748875-9da3-440e-9809-9752e1dda1e4@38.244.137.198:443?type=tcp&security=reality&sni=google.com&fp=chrome&pbk=QXGsw1KqljvUiarkvFdBs3T1TeUQq4skwHFlsmbj31o&sid=365c07ed#FI   VLESS-TCP-RLT - Scalaxy B.V.  38.244.137.198
 vless://309fa273-6579-4cb2-9143-7cad50401eba@46.62.128.207:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=gZGVp5PUdafgsmi1gawa1yLuha_XhXRc_W9SvPiGmTY&sid=7cad5040#FI   VLESS-TCP-RLT - Hetzner Online GmbH  46.62.128.207
