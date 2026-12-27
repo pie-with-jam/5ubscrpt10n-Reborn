@@ -169,8 +169,8 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://d342d11e-d424-4583-b36e-524ab1f0afa4@132.243.203.243:8443?security=tls&type=ws&path=/archive?ed=2560&host=cdn8848.776676.xyz&packetEncoding=none&allowInsecure=1&ech=cloudflare-ech.com+https://dns.alidns.com/dns-query&sni=cdn8848.776676.xyz&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9AT_6%7C2.2MB%2Fs%7CR002-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@103.200.28.113:8443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9AT_7%7C477KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@213.111.148.137:443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9AT_8%7C730KB%2Fs%7CF003-260618%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.38:19999# AT | 154.47.19.38
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388# AT | 152.53.1.57
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.45:19999# AT | 154.47.19.45
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206Q1ZGaTNxNmVCZWxSc25KWFhpb3pQTXBSbE5PRDJiVzhLOTNDZmtjZnY0Zz06QVlUQ2cySmFueURla09KN241cFRPRllIRk5adko4d01yaHMzNzdzOC84dz0@138.124.90.40:46194?#AT  | @Raydikalx | EFE3AA
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZVJreUROSEVKT0RWZlBxMFJEL25FTlc4RkRTWUdabmdtM25SU08yYVBxST06c3o5QXVTdFVrUG9ibDFZbHl1cVZoRXg3SzJCMUlWN0swK2JaK212UlZIMD0@138.124.90.40:40374?#AT  | @Raydikalx | 316300
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206UWJRamwzclRML2t0ckoyVVZGTDhaQkYzQlAxdElReU5jdC9yNEFDWUt5RT06OTQ2OVgxRmY0Y1RwalpNMGMxS0lpMlRTd2k2WDB4UGRNalpBVXNxS2FLdz0@138.124.90.40:54052?#AT  | @Raydikalx | 92CC9D
@@ -196,7 +196,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.44:52014?security=reality
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.45:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#AT  | @Raydikalx | 973939
 vless://8adcb5d7-c7a6-4d2a-88c3-e622c32ab67c@94.228.162.192:443?flow=xtls-rprx-vision&security=reality&sni=at1.gramstar.online&fp=firefox&pbk=NMTqN1ncX-yckuzVIu8HRVBcImCA8pvteU9swARoXy0&sid=c08771212fbca335&encryption=none&type=tcp#AT  | @Raydikalx | B977EA
 vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@152.53.50.8:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZTPAqietRqO4G5WlzTTwtIeOZGeh9xn9JbPvjSBo_ms&security=reality&sid=109d360e9a957b8e&sni=entry.mykey.center&type=tcp#AT  | @Raydikalx | 76C574
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.16:52014?security=reality&type=tcp&packetEncoding=none&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A6%F0%9F%87%B9AT_1%7C3.5MB%2Fs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.9:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_4%7C517KB%2Fs%7CA001-260618%20%5B66bc23cc4abb%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.77.117.18:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_1%7C519KB%2Fs%7CF003-260618%20%5B9925b63e41bf%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.77.117.9:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_2%7C516KB%2Fs%7CB007-260618%20%5Bb692d7eee1f3%5D
@@ -211,6 +210,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.77.117.18:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_3%7C525KB%2Fs%7CF003-260618%20%5B9925b63e41bf%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.77.117.9:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_4%7C526KB%2Fs%7CB007-260618%20%5Bb692d7eee1f3%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.43:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9AT_2%7C517KB%2Fs%7CF003-260618%20%5Bf30a86f36983%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.45:19999# AT | 154.47.19.45
 vless://641baa2f-6f74-4ecf-b948-032d19ba0142@193.233.233.56:40443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&security=reality&sid=c3d4e5f607182939&sni=www.samsung.com&type=tcp#[16816][AT][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://daa34529-5219-4323-d26a-2c395b25a56d@185.126.236.181:2052?path=%2F&security=none&encryption=none&host=www.icloud.com&type=ws#[36742][AT][0][VLESS][None][V2rayng_Fast][2026-08-15][2026-08-16 00:34]
 vless://1f4c983e-382c-d2fa-b2dc-7981f02b34de@77.73.131.154:443?security=reality&encryption=none&pbk=5GhMSJXQv1wXHVD999YHRRj83m-7VKH8qb_vTxBGbng&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=vindobona.org&sid=08#[4962][AT][0][VLESS][None][Outline_Vpn][2026-06-26][2026-08-16 00:34]
