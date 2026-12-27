@@ -1,3 +1,30 @@
+trojan://humanity@172.64.147.227:443?path=%2Fassignment&security=tls&insecure=1&host=www.gossipglove.com&type=ws&allowInsecure=1&sni=www.gossipglove.com#4Mohsen-5256
+trojan://humanity@172.64.147.227:443?path=/assignment&security=tls&insecure=1&host=www.gossipglove.com&type=ws&allowInsecure=1&sni=www.gossipglove.com#4Mohsen-5257
+trojan://humanity@172.64.147.227:443?sni=www.gossipglove.com&allowInsecure=1&type=ws&path=/assignment&fp=chrome#4Mohsen-5258
+trojan://humanity@172.64.147.236:443?sni=www.gossipglove.com&allowInsecure=1&type=ws&path=/assignment&fp=chrome#4Mohsen-5259
+trojan://humanity@172.64.147.24:443?allowInsecure=1&host=www.gossipglove.com&path=%2Fassignment&sni=www.gossipglove.com&type=ws#4Mohsen-5260
+trojan://humanity@172.64.147.24:443?allowInsecure=1&host=www.gossipglove.com&path=/assignment&sni=www.gossipglove.com&type=ws#4Mohsen-5261
+trojan://humanity@172.64.147.24:443?security=tls&sni=www.gossipglove.com&type=ws&path=%2Fassignment&Host=www.gossipglove.com#4Mohsen-5262
+trojan://humanity@172.64.147.2:443?sni=www.gossipglove.com&allowInsecure=1&type=ws&path=/assignment&fp=chrome#4Mohsen-5263
+trojan://humanity@172.64.147.52:443?sni=www.multiplydose.com&type=ws&path=/assignment&fp=chrome#4Mohsen-5264
+trojan://humanity@172.64.149.54:443?sni=www.gossipglove.com&type=ws&path=/assignment&fp=chrome#4Mohsen-5265
+trojan://humanity@172.64.150.28:443?sni=www.calmlunch.com&type=ws&path=/assignment&alpn=h2,http/1.1&fp=chrome#4Mohsen-5266
+trojan://humanity@172.64.152.23:443?path=%2Fassignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.multiplydose.com#4Mohsen-5267
+trojan://humanity@172.64.152.23:443?path=/assignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.multiplydose.com#4Mohsen-5268
+trojan://humanity@172.64.152.23:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com&note=@FreeOnlineVPN#4Mohsen-5269
+trojan://humanity@172.64.152.23:443?path=/assignment&security=tls&insecure=0&host=www.gossipglove.com&fp=chrome&type=ws&allowInsecure=0&sni=www.gossipglove.com#4Mohsen-5270
+trojan://humanity@172.64.152.23:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#4Mohsen-5271
+trojan://humanity@172.64.152.23:443?sni=www.creationlong.org&type=ws&path=/%2Fassignment&fp=chrome#4Mohsen-5272
+trojan://humanity@172.64.155.209:443?host=www.gossipglove.com&path=%2Fassignment&sni=www.gossipglove.com&type=ws#4Mohsen-5273
+trojan://humanity@172.64.155.209:443?host=www.gossipglove.com&path=/assignment&sni=www.gossipglove.com&type=ws#4Mohsen-5274
+trojan://humanity@172.64.155.209:443?sni=www.gossipglove.com&type=ws&path=/assignment&fp=chrome#4Mohsen-5275
+trojan://humanity@172.66.44.211:443?host=www.multiplydose.com&path=%2Fassignment&sni=www.multiplydose.com&type=ws#4Mohsen-5276
+trojan://humanity@172.66.44.211:443?host=www.multiplydose.com&path=/assignment&sni=www.multiplydose.com&type=ws#4Mohsen-5277
+trojan://humanity@172.66.44.211:443?sni=www.multiplydose.com&type=ws&path=/assignment&fp=chrome#4Mohsen-5278
+trojan://humanity@172.66.47.69:443?host=www.multiplydose.com&path=%2Fassignment&sni=www.multiplydose.com&type=ws#4Mohsen-5279
+trojan://humanity@172.66.47.69:443?host=www.multiplydose.com&path=/assignment&sni=www.multiplydose.com&type=ws#4Mohsen-5280
+trojan://humanity@172.66.47.69:443?sni=www.multiplydose.com&type=ws&path=/assignment&fp=chrome#4Mohsen-5281
+trojan://humanity@172.67.149.60:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.ignitelimit.com#4Mohsen-5282
 trojan://humanity@172.67.149.60:443?path=/assignment&security=tls&insecure=0&host=www.ignitelimit.com&ech=ip.gs+udp://8.8.8.8&type=ws&allowInsecure=0&sni=www.ignitelimit.com#4Mohsen-5283
 trojan://humanity@172.67.180.92:443?host=www.multiplydose.com&path=%2Fassignment&sni=www.multiplydose.com&type=ws#4Mohsen-5284
 trojan://humanity@172.67.180.92:443?host=www.multiplydose.com&path=/assignment&sni=www.multiplydose.com&type=ws#4Mohsen-5285
@@ -9971,30 +9998,3 @@ trojan://521314@104.248.161.136:443?path=%2F&security=tls&insecure=1&host=tjplay
 trojan://MITIVPN@151.101.110.219:443?type=ws&security=tls&path=%2FMiTiVPN%3DDe&host=esalat-king-mitivpn.global.ssl.fastly.net&sni=global.fastly.com&alpn=http%2F1.1&fp=firefox&insecure=0&allowInsecure=0#[337][UnResolvedDomains][0][TROJAN][None][lrnbymaa][2026-06-30][2026-07-25 02:07]
 trojan://humanity@172.64.147.24:443?encryption=none&security=tls&sni=www.multiplydose.com&fp=chrome&type=ws&path=%2Fassignment#[975][UnResolvedDomains][0][TROJAN][None][DeamNet_Proxy][2026-07-18][2026-07-25 02:07]
 trojan://CF68213490@emerging-weevil.rooster465.autos:443?allowInsecure=1#[236][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-20][2026-07-25 02:07]
-trojan://rXyShM8Jni%2B5Sbq3k4gkyr5Lq0zOMRL2Uf@45.79.8.17:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=45.79.8.17#[1128][UnResolvedDomains][0][TROJAN][None][nofiltering2][2026-06-10][2026-07-25 02:07]
-trojan://EUjNSWl1N%2BKMYe%2F3EFrS1hlhD8YeKQyefcvaFJ2t9jo%3D@91.107.135.249:11059?security=none&type=tcp#[241][DE][0][TROJAN][None][v2rayNG_Matsuri][2026-07-22][2026-07-25 02:07]
-trojan://MiTiVPN@PioHosting.ir:443?security=tls&sni=PioHosting.ir&fp=firefox&allowInsecure=0&alpn=http/1.1&type=ws&path=/MiTiVPN%3DfL#[558][UnResolvedDomains][0][TROJAN][None][V2range][2026-07-01][2026-07-25 02:07]
-trojan://MITIVPN@94.140.0.40:443?path=%2FMiTiVPN%3DUsa&security=tls&alpn=http%2F1.1&insecure=0&host=Usa.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=Usa.App-Cloud.ir#[398][UnResolvedDomains][0][TROJAN][None][prrofile_purple][2026-07-02][2026-07-25 02:07]
-trojan://PD07395842@pro-crane.rooster465.autos:443?fp=chrome#[670][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-19][2026-07-25 02:07]
-trojan://Aimer@167.68.4.199:2053?host=epge.muarua.filegear-sg.me&path=%2F&sni=epge.muarua.filegear-sg.me&type=ws#[227][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-23][2026-07-25 02:07]
-trojan://ON38567014@18.196.207.79:443?fp=chrome&sni=summary-finch.rooster465.autos#[641][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-23][2026-07-25 02:07]
-trojan://PD07395842@above-rabbit.rooster465.autos:443?fp=chrome#[658][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-19][2026-07-25 02:07]
-trojan://humanity@141.193.213.21:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.calmloud.com&type=ws&allowInsecure=0&sni=www.calmloud.com#[886][US][0][TROJAN][None][vpnx44][2026-07-09][2026-07-25 02:07]
-trojan://NQ26071394@renewed-phoenix.rooster465.autos:443?fp=chrome#[622][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-18][2026-07-25 02:07]
-trojan://09a7c68d-3a50-4fa8-b673-9f45214ec951@mci.ir0.ir:443/?type=ws&host=hamrah.ir0.ir&path=%2FKCuP73wj9ek6TobBgETclYD&security=tls&sni=hamrah.ir0.ir&alpn=http%2F1.1&fp=chrome#[93][UnResolvedDomains][0][TROJAN][None][freeconfigv2][2023-08-29][2026-07-25 02:07]
-trojan://7e70223b-f331-41d5-9313-02b8d2df2885@kkvlvvq-a.catcat321.com:20023?allowInsecure=0&sni=hk.catxstar.com#[179][UnResolvedDomains][0][TROJAN][None][ConfigsHUB][2026-07-25][2026-07-25 02:07]
-trojan://MiTiVPN@45.131.4.118:443?path=%2FMiTiVPN%3DSe&security=tls&alpn=http%2F1.1&insecure=0&host=95r.ir&fp=firefox&type=ws&allowInsecure=0&sni=95r.ir#[534][UnResolvedDomains][0][TROJAN][None][prrofile_purple][2026-06-27][2026-07-25 02:07]
-trojan://MiTiVPN@172.67.75.194:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3Ds---w&security=tls&alpn=http%2F1.1&insecure=1&host=bw--ivs-b--vvs.MaQRor.Ir&fp=chrome&type=ws&allowInsecure=1&sni=wbjj-bbcs-.MaQRor.Ir#[511][US][0][TROJAN][None][prrofile_purple][2026-07-10][2026-07-25 02:07]
-trojan://humanity@45.130.125.162:443?path=%2Fassignment&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=www.multiplydose.com&fp=ios&type=ws&allowInsecure=0&sni=www.multiplydose.com#[1064][SC][0][TROJAN][None][V2rayng_Fast][2026-07-16][2026-07-25 02:07]
-trojan://humanity@www.calmlunch.com:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#[1079][UnResolvedDomains][0][TROJAN][None][vpnx44][2026-07-16][2026-07-25 02:07]
-trojan://c5691b8f-d833-41e4-9295-769f3edb4cd2@customer-95-164-38-151.stark-industries.solutions:443?security=tls&headerType=none&type=tcp#[760][UnResolvedDomains][0][TROJAN][None][vless_vmess][2024-11-19][2026-07-25 02:07]
-trojan://MiTiVPN@151.101.110.219:443?path=%2FMiTiVPN%3DNL&security=tls&alpn=http%2F1.1&insecure=0&host=esalat-mitivpn.global.ssl.fastly.net&fp=firefox&type=ws&allowInsecure=0&sni=ssl.fastly.com#[453][UnResolvedDomains][0][TROJAN][None][FreakConfig][2026-07-22][2026-07-25 02:07]
-trojan://itX52H4tiA@151.101.34.144:443?mode=packet-up&path=%2Fda&security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&host=networkzvx.global.ssl.fastly.net&fp=firefox&type=xhttp&allowInsecure=0&sni=global.fastly.com#[1099][UnResolvedDomains][0][TROJAN][None][proxy_mtm][2026-07-12][2026-07-25 02:07]
-trojan://IQ68037294@whole-woodcock.rooster465.autos:443?allowInsecure=1#[283][UnResolvedDomains][0][TROJAN][None][oneclickvpnkeys][2026-07-22][2026-07-25 02:07]
-trojan://humanity@162.159.38.119:443?security=tls&sni=www.creationlong.org&allowInsecure=1&type=ws&path=/assignment&host=www.creationlong.org#[944][US][0][TROJAN][None][v2ray_vpn_ir][2026-07-20][2026-07-25 02:07]
-trojan://humanity@162.159.38.119:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#[910][US][0][TROJAN][None][mehrosaboran][2026-07-11][2026-07-25 02:07]
-trojan://Mitivpn@151.101.56.6:443?path=%2Ffastly%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=4-4-3-mitivpn.global.ssl.fastly.net&fp=firefox&type=ws&allowInsecure=0&sni=ssl.fastly.com#[572][US][0][TROJAN][None][mehrosaboran][2026-06-28][2026-07-25 02:07]
-trojan://humanity@162.159.38.119:443?security=tls&sni=www.gossipglove.com&allowInsecure=1&type=ws&path=/assignment&host=www.gossipglove.com#[952][US][0][TROJAN][None][v2ray_vpn_ir][2026-07-20][2026-07-25 02:07]
-trojan://------------BanV2ray------------@179.237.75.217:1232?security=reality&pbk=S6Urxz22KIfwiMpEip65mTaA8JKe_d-Ocav2KXlG0lo&headerType=none&fp=firefox&spx=%2FD3hjGXEe9vzucLn&type=tcp&sni=promotion.yahoo.com&sid=21c11ba53c#[66][UnResolvedDomains][0][TROJAN][None][FreakConfig][2026-07-19][2026-07-25 02:07]
-trojan://4e399fb9-5a4c-49cd-9849-2051512f4c6c@aafrtpfxr.hkl01i9zjfegelp.5xfsur8v62.gosdk.xyz:27101?security=tls&sni=q08m.vgraxiw73s.hasyaf.cn&type=tcp&headerType=none#[132][UnResolvedDomains][0][TROJAN][None][mftizi][2024-11-20][2026-07-25 02:07]
-trojan://e2e3b171-33a8-4c8f-9e5f-ae6e92299e40@ivory.qzz.io:443?path=%2F46.232.122.240%3A8000&security=tls&host=ivory.qzz.io&type=ws&sni=ivory.qzz.io#[793][UnResolvedDomains][0][TROJAN][None][rxv2ray][2025-12-26][2026-07-25 02:07]
