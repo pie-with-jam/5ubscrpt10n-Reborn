@@ -604,14 +604,7 @@ vless://c18b978e-1c4e-415c-8bea-07942b563a64@101.142.129.72:443?security=tls&typ
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@45.202.254.133:443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_65%7C348KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@46.250.250.48:8443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_66%7C295KB%2Fs%7CF003-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@35.72.179.15:443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5_JP_%E6%97%A5%E6%9C%AC
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@0sqqf9h5e.szf-797q4z0thq1j-node.552213.xyz:29105?security=reality&flow=xtls-rprx-vision&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&fp=chrome&sni=makona.is&type=tcp&headerType=none&host=makona.is&path=/#JP-@VPNine1
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@9ee68s9ie.szf-797q4z0thq1j-node.552213.xyz:22105?security=reality&flow=xtls-rprx-vision&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&fp=chrome&sni=makona.is&type=tcp&headerType=none&host=makona.is&path=/#JP-@VPNine1
-vless://de992a29-f171-457c-9ef3-ee6c74c55097@96.62.214.20:443?security=reality&flow=xtls-rprx-vision&pbk=D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA&sid=4c9c63a5f4c30175&fp=chrome&packet-encoding=xudp&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#JP-@VPNine1
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=/ws&packetEncoding=xudp# JP | 45.76.100.165
-vmess://eyAidiIgOiAiMiIsICJwcyIgOiAi8J+Hr/Cfh7VKYXBhbiAtPiDwn4ev8J+HtUphcGFuIOKaoUBEZWFtTmV0X1Byb3h5IiwgImFkZCIgOiAiMTY4LjEzOC40My43NSIsICJwb3J0IiA6ICI4MCIsICJpZCIgOiAiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwgInNjeSIgOiAiYXV0byIsICJuZXQiIDogIndzIiwgImhvc3QiIDogIjE2OC4xMzguNDMuNzUiLCAicGF0aCIgOiAiL2NjdHYxMy5tM3U4IiB9
-vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIxNjcxNF0gLSDwn4ev8J+HtSBKYXBhbiB8IEBmcmVlbmV0dGlyIiwgImFkZCI6ICI4Mi40Ny4xNDguMjYiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0=
-vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJ2MmdvIHwg8J+Hr/Cfh7UgSlAgfCBWTUVTUyB8IDIwNyIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJhdXRvIn0=
-vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJqcDAxLmEwYS54eXoiLCJpZCI6IjExYzM2MjdmLTMxZTgtNDY5NS1kZmJkLTM0MDc2ZTJmMWY1ZCIsIm5ldCI6IndzIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsInBvcnQiOiI4MCIsInBzIjoidjJnbyB8IPCfh6/wn4e1IEpQIHwgVk1FU1MgfCAxNzYiLCJzY3kiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIn0=
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP  | @Raydikalx | 376B2F
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#JP  | @Raydikalx | 59DCBE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#JP  | @Raydikalx | 04EB8D
@@ -675,9 +668,10 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#JP  | @Raydikalx | 355116
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#JP  | @Raydikalx | E6EE98
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP  | @Raydikalx | 5C8144
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555#JP  | @Raydikalx | BB4A82
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.103.207:19999#JP  | @Raydikalx | F54808
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.103.207:19999#JP  | @Raydikalx | F54808
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@163.8.44.18:19999#JP  | @Raydikalx | E4117E
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.18:19999#JP  | @Raydikalx | BB82F8
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.27:19999#JP  | @Raydikalx | 6FB17E
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.9:19999#JP  | @Raydikalx | 7C09CB
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyVEFYVUUxVHhqMlREVUFWNk9Dd1d3@104.105.137.70:1081#JP  | @Raydikalx | C92F94
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp#JP  | @Raydikalx | 9585CB
@@ -703,7 +697,6 @@ vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&e
 vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@54.95.183.79:14105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#JP  | @Raydikalx | A1FFF4
 vless://de992a29-f171-457c-9ef3-ee6c74c55097@96.62.214.20:443?security=reality&flow=xtls-rprx-vision&pbk=D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA&sid=4c9c63a5f4c30175&fp=chrome&packet-encoding=xudp&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#JP  | @Raydikalx | B93109
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOjgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDdCNEVEOCIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoiYXV0byIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA3QjRFRDgiLCJzY3kiOiJhdXRvIn0=
-vmess://eyJhZGQiOiI4Mi40Ny4xNDguNiIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCAyNDJFREYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vless://31904E3E-F57B-41D1-BDB2-CB6D3A496232@jp5-r.link-t7.com:10035?security=reality&type=grpc&mode=gun&serviceName=update&sni=s0.awsstatic.com&fp=chrome&sid=686c0ef0&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.0MB%2Fs
 ss://YWVzLTI1Ni1jZmI6N2VhZGM2ZGJlMmFl@121.46.230.137:65443#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C5.9MB%2Fs
 trojan://BxceQaOe@13.113.192.229:2595?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.113.192.229
