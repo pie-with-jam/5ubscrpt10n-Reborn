@@ -1,3 +1,8 @@
+vless://83f76cc0-ebcd-4805-a408-f6c8e30ff3ee@45.94.23.46:16923?sni=api-maps.yandex.ru&type=grpc&serviceName=neurex&fp=firefox&security=tls# By EbraSha
+vless://83f76cc0-ebcd-4805-a408-f6c8e30ff3ee@84.201.167.108:443?encryption=none&type=grpc&serviceName=hu&security=reality&sni=bank.ozon.ru&fp=firefox&pbk=_QeslG3rHGM7DoM99pYC8-jpc16pM2MbNZ6NRMoxmHA&sid=10ffb85da1c2d986# By EbraSha
+vless://83f76cc0-ebcd-4805-a408-f6c8e30ff3ee@84.201.167.108:443?type=grpc&security=reality&encryption=none&sni=bank.ozon.ru&fp=firefox&pbk=_QeslG3rHGM7DoM99pYC8-jpc16pM2MbNZ6NRMoxmHA&sid=10ffb85da1c2d986&headerType=none&serviceName=hu&mode=gun# By EbraSha
+vless://83f76cc0-ebcd-4805-a408-f6c8e30ff3ee@89.222.123.211:16923?sni=api-maps.yandex.ru&type=grpc&serviceName=neurex&fp=firefox&security=tls# By EbraSha
+vless://83f79baf-b03f-4fa3-be3e-f32ae64142a0@irani.yousefbn.com:6969?security=none&encryption=none&host=---@External_Net---@External_Net---@External_Net---@External_Net---@External_Net&headerType=http&type=tcp# By EbraSha
 vless://83f79baf-b03f-4fa3-be3e-f32ae64142a0@irani.yousefbn.com:8585?security=none&encryption=none&host=---@External_Net---@External_Net---@External_Net---@External_Net---@External_Net&headerType=http&type=tcp# By EbraSha
 vless://83f8cde1-3cac-4240-9dd6-2fea949bbb5c@195.158.230.246:80?flow=&host=telewebion.com&path=%2Fnekagsm&type=ws# By EbraSha
 vless://83f8cde1-3cac-4240-9dd6-2fea949bbb5c@tlsm36.gsmvx.com:80?security=none&type=ws&headerType=&path=%2Fnekagsm&host=telewebion.com# By EbraSha
@@ -9993,8 +9998,3 @@ vless://9f012ecb-e50b-428f-bb52-ce0af7780117@www.parsvds.ir:8080?security=&type=
 vless://9f012ecb-e50b-428f-bb52-ce0af7780117@zula.ir:8080?security=&type=ws&path=/Telegram:@UnlimitedDev-Telegram:@UnlimitedDev?ed%3D8080&host=unlimiteddev-vpn.unlimiteddev.Community.&encryption=none# By EbraSha
 vless://9f01a1f2-9fd1-45f1-a1c5-435f55e6319c@am255.amin5646.ir:2082?mode=auto&path=%2Ftelegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY-telegram%2C%40BINEXTIFY%3Fed%3D2560&security=none&encryption=none&host=am290.amin5646.ir&type=xhttp# By EbraSha
 vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086/?type=raw&encryption=none# By EbraSha
-vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086/?type=tcp&encryption=none&flow=# By EbraSha
-vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=&encryption=none&headerType=none&type=tcp# By EbraSha
-vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&security=none&type=tcp# By EbraSha
-vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&path=%2f# By EbraSha
-vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&security=none&type=tcp&headerType=none# By EbraSha

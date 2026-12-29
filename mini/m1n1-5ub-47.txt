@@ -1,3 +1,8 @@
+vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086/?type=tcp&encryption=none&flow=# By EbraSha
+vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=&encryption=none&headerType=none&type=tcp# By EbraSha
+vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&security=none&type=tcp# By EbraSha
+vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&path=%2f# By EbraSha
+vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&security=none&type=tcp&headerType=none# By EbraSha
 vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?encryption=none&type=tcp&headerType=none# By EbraSha
 vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?security=&encryption=none&headerType=&type=tcp&sni=/# By EbraSha
 vless://9f0285ee-20ca-4953-bcdb-86a920652923@204.216.216.23:10086?security=&encryption=none&headerType=none&type=tcp# By EbraSha
@@ -9993,8 +9998,3 @@ vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/---@Externa
 vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/8WuhXm4QjK0L68Uf?ed=# By EbraSha
 vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/8WuhXm4QjK0L68Uf?ed=...?ed=2560&security=tls&alpn=h2,http/1.1&encryption=none&host=gghdfa.pages.dev&fp=chrome&type=ws&sni=gGHDFa.pAgeS.Dev# By EbraSha
 vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/8WuhXm4QjK0L68Uf?ed=2560&security=tls&alpn=h2,http/1.1&encryption=none&host=gghdfa.pages.dev&fp=chrome&type=ws&sni=gGHDFa.pAgeS.Dev# By EbraSha
-vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/8WuhXm4QjK0L68Uf?ed=2560&security=tls&encryption=none&host=gghdfa.pages.dev&fp=chrome&type=ws&sni=gGHDFa.pAgeS.Dev# By EbraSha
-vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?path=/Tel-@V2ray_Alpha/?ed=2560&security=tls&encryption=none&host=gghdfa.pages.dev&fp=chrome&type=ws&sni=gGHDFa.pAgeS.Dev# By EbraSha
-vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?security=tls&sni=gGHDFa.pAgeS.Dev&alpn=h2,http/1.1&fp=randomized&type=ws&path=/8WuhXm4QjK0L68Uf?ed%3D2560&host=gghdfa.pages.dev&packetEncoding=xudp&encryption=none# By EbraSha
-vless://a396b860-11b7-4af3-9950-146caf79735e@172.66.47.61:8443?type=ws&host=gghdfa.pages.dev&path=/8WuhXm4QjK0L68Uf?ed=2560&security=tls&fp=chrome&sni=gGHDFa.pAgeS.Dev# By EbraSha
-vless://a396bc99-8614-4452-92e3-3c9f81c54588@45.89.107.235:443/?type=ws&encryption=none&path=%2Fattzctws&security=tls# By EbraSha
