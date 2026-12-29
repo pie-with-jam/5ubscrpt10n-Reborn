@@ -253,6 +253,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@185.172.113.182:804#%F0%9F
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@103.75.118.27:989#%F0%9F%87%AF%F0%9F%87%B5JP-103.75.118.27-8191
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#JP_speednode_0046
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#JP_speednode_0047
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0586@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5JP_2%7C2.1MB/s
 vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#Japan+AWS
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDVANTQuMTk5LjE1LjcwOjQ0Mw==#%F0%9F%87%AF%F0%9F%87%B5_JP_%E6%97%A5%E6%9C%AC_6
 ss://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#Japan+AWS
@@ -554,7 +555,6 @@ vless://551bfb4b-7658-4126-a79b-4da0e11e9c92@132.145.119.56:21467?type=ws&securi
 vless://81d425a5-d456-4e0a-bf77-e6b5904e5a69@dl1.viramiss.ir:2096?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00&pbk=OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0&fp=chrome&type=xhttp&sni=Aparat.com&sid=a3d8fe580e902db4# JP | 54.238.86.97
 vless://81d425a5-d456-4e0a-bf77-e6b5904e5a69@dl1.viraku.ir:2096?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00&pbk=OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0&fp=chrome&type=xhttp&sni=Aparat.com&sid=4c911aceb97e2860# JP | 54.238.86.97
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=/ws&packetEncoding=xudp# JP | 45.76.100.165
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1SlAtXHVkODNkXHVkZTgwQFZQTmluZTEiLCAiYWRkIjogIjVwYmlhOGp2LmNuLWluLm5ldCIsICJwb3J0IjogIjUzMDUyIiwgInR5cGUiOiAibm9uZSIsICJpZCI6ICI2OTFkMjQwNS04YWEzLTRjMmItYmM5Yi0wMzI1NTc4NzZmMmUiLCAiYWlkIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAiaG9zdCI6ICI1cGJpYThqdi5jbi1pbi5uZXQiLCAidGxzIjogIiJ9
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#JP  | @Raydikalx | 04EB8D
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#JP  | @Raydikalx | 1F1F05
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP  | @Raydikalx | 3BCB69
@@ -604,11 +604,9 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP  | @Raydikalx | 376B2F
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#JP  | @Raydikalx | AE8501
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.77:5555#JP  | @Raydikalx | 897FE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#JP  | @Raydikalx | 99E83C
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#JP  | @Raydikalx | F666C6
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.2.13:5555#JP  | @Raydikalx | D68081
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#JP  | @Raydikalx | C11BCA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP  | @Raydikalx | A6BF46
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#JP  | @Raydikalx | 53FD8D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.196.11:5555#JP  | @Raydikalx | 220E71
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#JP  | @Raydikalx | 409BAE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#JP  | @Raydikalx | 1CD8CC
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP  | @Raydikalx | 4AAAE2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP  | @Raydikalx | 7650AA
@@ -617,16 +615,13 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#JP  | @Raydikalx | B3A7A1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#JP  | @Raydikalx | 88BAA7
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP  | @Raydikalx | CEDBEE
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#JP  | @Raydikalx | EBC150
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#JP  | @Raydikalx | EC4CA8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#JP  | @Raydikalx | 4C16E1
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555#JP  | @Raydikalx | BB4A82
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP  | @Raydikalx | 87B79C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP  | @Raydikalx | 715FDC
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#JP  | @Raydikalx | 51D70B
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#JP  | @Raydikalx | F13930
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#JP  | @Raydikalx | E81DC0
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#JP  | @Raydikalx | 6A3E30
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP  | @Raydikalx | B58132
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#JP  | @Raydikalx | EC5E49
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#JP  | @Raydikalx | 8D3961
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#JP  | @Raydikalx | 24274E
@@ -665,8 +660,8 @@ vless://f6c628d0-209d-48cd-bf99-627e96138b8e@140.245.91.236:52923?security=none&
 vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOjgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDdCNEVEOCIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoiYXV0byIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBSYXlkaWthbHggfCA3QjRFRDgiLCJzY3kiOiJhdXRvIn0=
 vless://31904E3E-F57B-41D1-BDB2-CB6D3A496232@jp5-r.link-t7.com:10035?security=reality&type=grpc&mode=gun&serviceName=update&sni=s0.awsstatic.com&fp=chrome&sid=686c0ef0&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.0MB%2Fs
 ss://YWVzLTI1Ni1jZmI6N2VhZGM2ZGJlMmFl@121.46.230.137:65443#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C5.9MB%2Fs
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0586@prem-n1.go-cdn.dev:34038?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=prem.pythoncdn.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5JP_2%7C2.1MB%2Fs
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0592@prem-n1.go-cdn.dev:34038?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=prem.pythoncdn.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C3.1MB%2Fs
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0592@prem-n1.go-cdn.dev:34038?security=tls&type=tcp&packetEncoding=none&sni=prem.pythoncdn.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C2.3MB%2Fs
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0491@prem-n1.go-cdn.dev:34038?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=prem.pythoncdn.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C1.1MB%2Fs
 trojan://BxceQaOe@13.113.192.229:2595?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.113.192.229
 trojan://BxceQaOe@13.192.163.115:381?sni=t.me%252Fripaojiedian&peer=t.me%252Fripaojiedian&security=tls#JP   TROJAN-TCP-TLS - AMAZON-02  13.192.163.115
 trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?sni=kuame.missionsec.us&peer=kuame.missionsec.us&security=tls#JP   TROJAN-TCP-TLS - Klayer LLC  93.93.246.88
@@ -5761,3 +5756,4 @@ vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vmess://ewogICAgImFkZCI6ICIxMzguMi40OS4yMzAiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIiLAogICAgImlkIjogImExMmU0OTZlLWY4OWEtNDM0YS04MDExLTEwODg0NmYwZTQxMiIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi8iLAogICAgInBvcnQiOiAxMDAyMSwKICAgICJwcyI6ICLwn4ev8J+HtUpQLTEzOC4yLjQ5LjIzMC0xNTc4IiwKICAgICJ0bHMiOiAiIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=
 vmess://ewogICAgImFkZCI6ICJmdWxsYWNjZXNzdG9qYXBhbm5ldHN1Ym5vZGUxLmF6dXJld2Vic2l0ZXMubmV0IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiZnVsbGFjY2Vzc3RvamFwYW5uZXRzdWJub2RlMS5henVyZXdlYnNpdGVzLm5ldCIsCiAgICAiaWQiOiAiMjc0ZjExYzYtZjY5Yi00MGI5LTg5NjYtZjM5ZTA2ZTk3YmU3IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3dzIiwKICAgICJwb3J0IjogNDQzLAogICAgInBzIjogIvCfh6/wn4e1SlAtNDAuNzQuMTAwLjEyOS0wMjM1IiwKICAgICJ0bHMiOiAidGxzIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwKICAgICJzbmkiOiAiZnVsbGFjY2Vzc3RvamFwYW5uZXRzdWJub2RlMS5henVyZXdlYnNpdGVzLm5ldCIKfQ==
 trojan://8r<[9'l6hAO#8ZQi@64.176.36.61:443?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-64.176.36.61-3319
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0586@prem-n1.go-cdn.dev:34038?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=prem.pythoncdn.com&type=tcp&headerType=none&host=prem-n1.go-cdn.dev&path=%2F#JP_2%7C2.1MB%2Fs
