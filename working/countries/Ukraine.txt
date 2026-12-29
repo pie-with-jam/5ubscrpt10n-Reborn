@@ -258,7 +258,6 @@ vless://2bb8b13c-b3f0-2552-da05-d0929bfb36db@104.245.240.4:443?mode=auto&path=/&
 vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@193.111.204.137:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=atlas.yoopiyo.ru&fp=chrome&pbk=eL9defEy7VWkb1HQCauRuRXqlqWe_7EbNOcWLslZdAE&sid=d8c1be9ca81152cf&type=tcp&headerType=none#UA_1452_@Surfboardv2ray
 vless://708b554d-f505-4925-82d7-0cb488e440b6@212.87.190.1:9443?encryption=none&security=reality&sni=s6xnqbaju7.mail.ru&pbk=yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc&sid=773766fc725cf7f2&type=xhttp&mode=auto&host=s6xnqbaju7.mail.ru&path=/xhttp#UA_2156_@Surfboardv2ray
 vless://b685d3b7-0179-4302-b811-a1a847c5a15b@212.87.190.2:443?security=reality&encryption=none&pbk=yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=s6xnqbaju7.mail.ru&sid=773766fc725cf7f2#UA_2900_@Surfboardv2ray
-vmess://eyJ2IjoiMiIsInBzIjoiVUEg8J+HuvCfh6YgfCBAUmF5ZGlrYWx4IHwgNTVFRDkxIiwiYWRkIjoiMTc4Ljk0LjIzNy44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@5.188.6.8:989#%F0%9F%87%BA%F0%9F%87%A6UA-5.188.6.8-0740
 vless://f775978b-6e22-41a8-ae5e-5f9779e6745f@45.80.111.198:443?encryption=none&security=tls&sni=juzibaipiao.5112233.xyz&type=ws&host=juzibaipiao.5112233.xyz&path=%2f%3fed%3d2048#%f0%9f%87%ba%f0%9f%87%a6+UA+%e4%b9%8c%e5%85%8b%e5%85%b0+75
 vless://f775978b-6e22-41a8-ae5e-5f9779e6745f@45.80.111.38:2096?encryption=none&security=tls&type=ws&sni=juzibaipiao.5112233.xyz&host=juzibaipiao.5112233.xyz&path=%2f%3fed%3d2048#%F0%9F%87%BA%F0%9F%87%A6_UA_%E4%B9%8C%E5%85%8B%E5%85%B0_15
@@ -457,3 +456,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYRjBrbHc3ODcwdlhuM3VRSXhlMTlRQDE5NC41NC44MC4
 ss://904704c1-b571-47e5-e57f-a3b97017f4b9@195.28.182.4:43407?encryption=none&security=none&type=tcp&headerType=http&host=telewebion.com#[3966][UA][0][SS][None][xrayproxy][2023-05-21][2026-07-25 02:07]
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@5.188.6.8:989#%F0%9F%87%BA%F0%9F%87%A6UA-5.188.6.8-8016
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzaHdvZ2hSaWE=@195.28.182.217:51348#%F0%9F%87%BA%F0%9F%87%A6UA-195.28.182.217-8280
+vmess://eyJ2IjoiMiIsInBzIjoiVUEg8J+HuvCfh6YgfCBAUmF5ZGlrYWx4IHwgNTVFRDkxIiwiYWRkIjoiMTc4Ljk0LjIzNy44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
