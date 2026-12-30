@@ -156,13 +156,16 @@ vless://18eef0d3-35b3-4a5f-97a1-7b5264530dd8@35.201.230.136:443?security=reality
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@140.235.39.19:443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%B9%F0%9F%87%BCTW_44%7C121KB%2Fs%7CF003-260618%2001
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HufCfh7xfVFdf5Lit5Zu95Y+w5rm+IiwiYWRkIjoiNjU0MTY4NDE2MzU1NDQxLm95bGZteHouY24iLCJwb3J0IjoiNDQzIiwiaWQiOiJkOTBlNDA3Ny1iYzdlLTQxNGQtYTY1MC03MGJmMWJhYWU0ZDYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6IiJ9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0MjkwNTc0NjIzOTU@35.221.149.53:30354# TW | 35.221.149.53
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.18:19999#TW  | @Raydikalx | D0DF0B
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.9:19999#TW  | @Raydikalx | 9B21B3
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0MjkwNTc0NjIzOTU@35.221.149.53:30354#TW  | @Raydikalx | F00F41
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.152.189:50099#TW  | @Raydikalx | 882AEA
-vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#TW  | @Raydikalx | 8D9A17
+vless://027a77be-3507-48c5-bf61-ff4c38cdb5e0@35.229.169.241:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.intel.com&allowInsecure=1&fp=chrome&security=reality&pbk=x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE&sid=4f7bc5f8990f34c1&packetEncoding=xudp#TW  | @Raydikalx | FDC946
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0289@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#TW  | @Raydikalx | 7C1CFF
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0616@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#TW  | @Raydikalx | 2E9880
 vless://e99235e6-0ee7-4594-a773-f81babf69c23@151.242.189.2:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=vps.gwaa.cc&allowInsecure=1&packetEncoding=xudp#TW  | @Raydikalx | 27B534
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999#TW  | @Raydikalx | D0DF0B
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.9:19999#TW  | @Raydikalx | 9B21B3
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?allowInsecure=1&type=tcp#TW  | @Raydikalx | 50C8F7
-vless://027a77be-3507-48c5-bf61-ff4c38cdb5e0@35.229.169.241:443?flow=xtls-rprx-vision&fp=chrome&pbk=x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE&security=reality&sid=4f7bc5f8990f34c1&sni=www.intel.com#TW  | @Raydikalx | FDC946
 vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#TW  | @Raydikalx | 8D9A17
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.200.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#TW  | @Raydikalx | 771277
 vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&sni=www.apple.com&host=www.apple.com#TW  | @Raydikalx | D7D642
