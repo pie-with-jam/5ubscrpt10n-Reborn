@@ -21,7 +21,7 @@ vless://443dd82b-68b9-40a6-aefd-094ad8c63ec0@190.93.246.241:2096/?type=grpc&encr
 vless://485c1f72-90bd-4eb1-a692-c3d5eeccec12@190.93.246.241:2096/?type=grpc&encryption=none&flow=&serviceName=%40VPNCUSTOMIZE&security=tls&sni=QvssvpfpV2ray-Soyosha-IranCCrl-mcisk-mtn-mciaoaovpn.SNAPP.monster&alpn=h2#[3058][CR][0][VLESS][None][freeconfigv2][2023-09-28][2026-12-28 03:42]
 vless://a97f8442-5a28-4547-9382-47cae8318564@190.93.246.241:443/?type=grpc&encryption=none&flow=&serviceName=%40VPNCUSTOMIZE&security=tls&sni=conflgforV2rayng.vpncustomize.Website&alpn=h2#[8942][CR][0][VLESS][None][freeconfigv2][2023-11-01][2026-12-28 03:42]
 trojan://bpb-trojan@190.93.244.202:443?path=/tr?ed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#[646][CR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@138.59.16.146:989#%F0%9F%87%A8%F0%9F%87%B7CR-138.59.16.146-8160
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@138.59.16.146:989#%F0%9F%87%A8%F0%9F%87%B7CR-138.59.16.146-8170
 vless://48198295-b7ba-4b5c-8d85-085d55a6c869@190.93.246.129:443?allowInsecure=0&sni=aw.ylks.xyz&type=ws&host=aw.ylks.xyz&path=/?ed=2048security=tls#15|CR_speednode_0006
 vless://48198295-b7ba-4b5c-8d85-085d55a6c869@190.93.244.38:443?allowInsecure=0&sni=aw.ylks.xyz&type=ws&host=aw.ylks.xyz&path=/?ed=2048security=tls#15|CR_speednode_0007
 vless://48198295-b7ba-4b5c-8d85-085d55a6c869@190.93.247.124:443?allowInsecure=0&sni=ax.ylks.xyz&type=ws&host=ax.ylks.xyz&path=/?ed=2048security=tls#15|CR_speednode_0008
@@ -35,7 +35,7 @@ vless://a13df940-020c-465f-bc89-ee5279b5cd6a@190.93.244.18:443?allowInsecure=0&s
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@190.93.246.60:443?allowInsecure=0&sni=lw.kpcloud.eu.org&type=ws&host=lw.kpcloud.eu.org&path=/?ed=2048security=tls#15|CR_speednode_0016
 vless://f0d584bc-342f-4443-ba24-79e4d0e504b1@190.93.246.152:8880?allowInsecure=1&sni=late-tooth.granzinhannah.workers.dev&type=ws&host=late-tooth.granzinhannah.workers.dev&path=/@AZARBAYJAB1@AZARBAYJAB1?ed=2560fp=chrome#15|CR_speednode_0017
 vless://f0d584bc-342f-4443-ba24-79e4d0e504b1@190.93.246.152:8880?allowInsecure=0&sni=late-tooth.granzinhannah.workers.dev&alpn=h3,h2,http/1.1&type=ws&host=late-tooth.granzinhannah.workers.dev&path=/?ed=2560fp=chrome#15|CR_speednode_0018
-vmess://eyJhZGQiOiAiMTkwLjkzLjI0NS4yIiwgImFpZCI6IDAsICJob3N0IjogImxnMS50cnVtcDIwMjMudXMiLCAiaWQiOiAiNDBkNDk2YTYtY2VlYi00MDk2LWJhZWItNGNjNTJiMjA1NjIxIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9FQ1RDSjBERiIsICJwb3J0IjogNDQzLCAicHMiOiAiWzIyMTA1NF0gLSDwn4eo8J+HtyBDb3N0YSBSaWNhIHwgQGZyZWVuZXR0aXIiLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@138.59.16.146:989#%F0%9F%87%A8%F0%9F%87%B7CR-138.59.16.146-8160
 trojan://bpb-trojan@190.93.244.202:443?path=/tr?ed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#CR  | @Raydikalx | 66119D
 vless://9983627b-bb13-483d-b789-05024496a239@190.93.244.215:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#CR  | @Raydikalx | D95B28
 vless://e0782d4d-246a-4832-88e1-6d7e73c8eb22@190.93.244.170:2082?path=/@v2ngnet-@-v2ngnet@v2ngnet-@v2ngnet-@v2ngnet-@v2ngnet?ed=2048&security=&encryption=none&host=v2ngnet.nanvrfood.ir&type=httpupgrade#[37702][CR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
