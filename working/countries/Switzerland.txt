@@ -804,12 +804,9 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplOEtnUzhmRDB5RHFZRnBnTjRHNXBpQ090OWFGeXFBMw=
 vless://54ee5e59-55a3-4599-83ff-0c67b3f411b2@131.123.34.145:8081?security=none&type=ws&path=/vless-test&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%ADCH_10%7C1.9MB%2Fs%7CS004-260618%2001
 vless://721bacfe-ff09-4e63-a735-686015bc1351@ch-plr-xh-pilot.tcp-reset-club.net:8443?security=reality&type=xhttp&path=/assets/v2/pkg&packetEncoding=xudp&sni=s3.netavex.com&fp=chrome&sid=e0&pbk=Gu_QdtOX6E8pZcYvDWgHKA5dxcit7hrpU27sizCEWXg&mode=stream-one&encryption=none#%F0%9F%87%A8%F0%9F%87%ADCH_11%7C2.4MB%2Fs%7CB007-260618%2001
 vless://c18b978e-1c4e-415c-8bea-07942b563a64@107.189.2.206:8443?security=tls&type=ws&path=/&host=shuma.ccwu.cc&packetEncoding=xudp&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%A8%F0%9F%87%ADCH_12%7C1.1MB%2Fs%7CF003-260618%2001
+vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=safari#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%5B%2ACIDR%5D
 vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=android#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%5B%2ACIDR%5D
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=chrome#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%5B%2ACIDR%5D
 vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=firefox#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%5B%2ACIDR%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.78:19999#CH-@VPNine1
-vless://d199d953-be71-4e19-807b-7df54286733f@45.95.232.233:27020?fp=chrome&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#[219958] -  Switzerland | @freenettir
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.18:19999#%F0%9F%87%A8%F0%9F%87%ADCH-178.94.213.18-0322
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@134.195.199.25:19999# CH | 134.195.199.25
 vless://Masir_Sefid@37.156.44.205:443?security=reality&encryption=none&pbk=mK5Qt9W3gFxKZZpyc2lnDGxSSpdiE-0bFI4dqJXyEVI&headerType=none&fp=chrome&spx=/x9v13tGqXqfOiWp&type=tcp&sni=store.steampowered.com&sid=082b5cbbd0d4f2fa# CH | 37.156.44.205
 vless://Masir_Sefid@37.156.44.205:8443?security=reality&encryption=none&pbk=mK5Qt9W3gFxKZZpyc2lnDGxSSpdiE-0bFI4dqJXyEVI&headerType=none&fp=chrome&spx=/x9v13tGqXqfOiWp&type=tcp&sni=store.steampowered.com&sid=082b5cbbd0d4f2fa# CH | 37.156.44.205
@@ -1114,6 +1111,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.177:19999?udp=1#%F0%9F%87%A8%F0%9F%87%ADCH_21%7C537KB%2Fs%7CB007-260618%20%5Bf215035479de%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.233.63:19999?udp=1#%F0%9F%87%A8%F0%9F%87%ADCH_20%7C519KB%2Fs%7CF003-260618%20%5Bf836c852c84c%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.233.72:19999?udp=1#%F0%9F%87%A8%F0%9F%87%ADCH_10%7C534KB%2Fs%7CF003-260618%20%5Bfdd8b8b4e018%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.18:19999#%F0%9F%87%A8%F0%9F%87%ADCH-178.94.213.18-0322
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.147:19999#%F0%9F%87%A8%F0%9F%87%ADCH-23.166.88.147-2468
 vless://423b1d79-08c4-403f-9d5e-c541f791b55f@31.76.4.103:443?security=reality&encryption=none&pbk=b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=eu-central.cendora.ru&sid=00bca5982f82d083#[10756][CH][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]
 vless://ecee63a4-a4a9-4c77-a589-5142c4cddeae@94.156.203.153:29880?security=none&type=tcp&headerType=none&encryption=none#[40938][CH][0][VLESS][None][shopingv2ray][2023-11-17][2026-08-16 00:34]
