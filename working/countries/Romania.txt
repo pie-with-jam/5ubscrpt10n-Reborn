@@ -67,7 +67,7 @@ vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@77.74.123.165:8443?security=tls&enc
 vless://c26fe2f0-5c69-000B-8a1a-bf116ceb9215@c-1.mrcloudi.ir:443?path=/?ed=2560&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=jsv-p-de1.donick.ir#[10090][RO][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
 vless://db8c3c80-a025-46f9-bffb-fde63c2e3ac1@38.79.154.34:2020?security=reality&encryption=none&pbk=KWlccWTLW11wEojieRNfg6zezd3KMxPpAkwZ11VNhSM&headerType=none&fp=chrome&spx=%2Fzv8M17VMppA3e9S&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=7e82#[10986][RO][0][VLESS][None][prrofile_purple][2026-07-05][2026-12-31 04:05]
 vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#[11942][RO][0][VLESS][None][oneclickvpnkeys][2026-12-27][2026-12-31 04:05]
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@194.14.217.115:989#%F0%9F%87%B7%F0%9F%87%B4RO-194.14.217.115-8226
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@194.14.217.115:989#%F0%9F%87%B7%F0%9F%87%B4RO-194.14.217.115-8206
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%B4%5Bwww.v2nodes.com%5D%20vless-RO-1...
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?sni=de10-ru.node.aleque-cdn.net&alpn=h2%2Chttp/1.1&type=ws&host=de10-ru.node.aleque-cdn.net&path=/entry/aleque/de10fp=firefox&security=tls#%F0%9F%87%B7%F0%9F%87%B4RO_2%7C3.2MB/s
 vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&security=reality&sid=15a718e184b318cd&sni=buchacloud.msemse.ru&type=tcp#RO_630_@Surfboardv2ray
@@ -555,3 +555,4 @@ ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%f0%9f%87%b7%f0%
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.18:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%201
 vmess://eyJ2IjpudWxsLCJwcyI6IvCfh7fwn4e0IFJPIDIiLCJhZGQiOiIxNzIuMTExLjEzMC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.9:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%203
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cDEvTW91bXI4R2tvRlRQSzNVODNpcS9SbndWNWRXQXdTdU9UUU9EUCtPbz0=@185.126.237.96:49684#%f0%9f%87%b7%f0%9f%87%b4%20RO%204
